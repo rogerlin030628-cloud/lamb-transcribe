@@ -2,12 +2,15 @@
 <html lang="zh-Hant"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#0f766e">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="小羊聽寫">
   <meta name="description" content="小羊聽寫｜專為聚會信息與工作會議打造的語音逐字稿精修 PWA 工具">
-  <title>小羊聽寫｜語音逐字稿精修 v1.4.1</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
+  <title>小羊聽寫｜語音逐字稿精修 v1.4.3</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -46,54 +49,52 @@
       animation: pulse-dot 1.2s ease-in-out infinite;
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.right-3{right:0.75rem}.top-0{top:0px}.top-16{top:4rem}.z-30{z-index:30}.z-50{z-index:50}.z-\[60\]{z-index:60}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-56{max-height:14rem}.max-h-\[90vh\]{max-height:90vh}.min-h-\[1rem\]{min-height:1rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-60{width:15rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[calc\(100\%-1\.5rem\)\]{width:calc(100% - 1.5rem)}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[100px\]{min-width:100px}.min-w-\[150px\]{min-width:150px}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-x-5{column-gap:1.25rem}.gap-y-2\.5{row-gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-400\/30{border-color:rgb(129 140 248 / 0.3)}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50\/30{background-color:rgb(255 251 235 / 0.3)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-500\/25{background-color:rgb(99 102 241 / 0.25)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-slate-900\/95{background-color:rgb(15 23 42 / 0.95)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-indigo-500{--tw-gradient-from:#6366f1 var(--tw-gradient-from-position);--tw-gradient-to:rgb(99 102 241 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-sky-400{--tw-gradient-to:#38bdf8 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-24{padding-bottom:6rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.accent-indigo-600{accent-color:#4f46e5}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-indigo-400:hover{--tw-border-opacity:1;border-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-50\/40:hover{background-color:rgb(238 242 255 / 0.4)}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:right-5{right:1.25rem}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-16{height:4rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:flex-col{flex-direction:column}.md\:pb-8{padding-bottom:2rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style><link rel="manifest" href="blob:null/b3465b46-c41f-4072-979b-3cc4c93fedf2"></head>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.right-3{right:0.75rem}.top-0{top:0px}.top-16{top:4rem}.z-30{z-index:30}.z-50{z-index:50}.z-\[60\]{z-index:60}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-56{max-height:14rem}.max-h-60{max-height:15rem}.max-h-\[85vh\]{max-height:85vh}.min-h-\[1rem\]{min-height:1rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-56{width:14rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[calc\(100\%-1\.5rem\)\]{width:calc(100% - 1.5rem)}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[100px\]{min-width:100px}.min-w-\[150px\]{min-width:150px}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-\[140px\]{max-width:140px}.max-w-lg{max-width:32rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-x-5{column-gap:1.25rem}.gap-y-2\.5{row-gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110 / var(--tw-border-opacity, 1))}.border-teal-800{--tw-border-opacity:1;border-color:rgb(17 94 89 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50\/30{background-color:rgb(255 251 235 / 0.3)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.bg-teal-800{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.bg-teal-900{--tw-bg-opacity:1;background-color:rgb(19 78 74 / var(--tw-bg-opacity, 1))}.bg-teal-950\/60{background-color:rgb(4 47 46 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-400{--tw-gradient-to:#34d399 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-24{padding-bottom:6rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-100\/90{color:rgb(204 251 241 / 0.9)}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-950{--tw-text-opacity:1;color:rgb(4 47 46 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.accent-teal-600{accent-color:#0d9488}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-50\/40:hover{background-color:rgb(240 253 250 / 0.4)}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-800:hover{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:right-5{right:1.25rem}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-16{height:4rem}.sm\:max-w-none{max-width:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:flex-col{flex-direction:column}.md\:pb-8{padding-bottom:2rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
 <body class="min-h-screen flex flex-col bg-slate-100 text-slate-900">
 
-  <!-- 頂部固定導覽列 -->
-  <header class="sticky top-0 z-30 bg-slate-900 text-white border-b border-slate-800 shadow-sm">
+  <!-- 頂部固定導覽列（緊湊單列 + 手機不爆版） -->
+  <header class="sticky top-0 z-30 bg-teal-900 text-white border-b border-teal-800 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-2">
       <!-- 左側 Logo 與標題 -->
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-sky-400 flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
-          <!-- 極簡小羊 + 音波 SVG -->
+      <div class="flex items-center gap-2 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-400 flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
           <svg viewBox="0 0 36 36" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M10.5 18C10.5 13.858 13.858 10.5 18 10.5C22.142 10.5 25.5 13.858 25.5 18C25.5 22.142 22.142 25.5 18 25.5C13.858 25.5 10.5 22.142 10.5 18Z" fill="white" fill-opacity="0.95"></path>
             <circle cx="11" cy="14" r="3" fill="white" fill-opacity="0.85"></circle>
             <circle cx="25" cy="14" r="3" fill="white" fill-opacity="0.85"></circle>
             <circle cx="15" cy="11" r="2.6" fill="white" fill-opacity="0.9"></circle>
             <circle cx="21" cy="11" r="2.6" fill="white" fill-opacity="0.9"></circle>
-            <circle cx="15.5" cy="18.2" r="1.2" fill="#0f172a"></circle>
-            <circle cx="20.5" cy="18.2" r="1.2" fill="#0f172a"></circle>
-            <path d="M16.4 21C17.2 21.8 18.8 21.8 19.6 21" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"></path>
-            <path d="M5 18H7M29 18H31M6.5 14L7.8 15M29.5 14L28.2 15" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"></path>
+            <circle cx="15.5" cy="18.2" r="1.2" fill="#0f766e"></circle>
+            <circle cx="20.5" cy="18.2" r="1.2" fill="#0f766e"></circle>
+            <path d="M16.4 21C17.2 21.8 18.8 21.8 19.6 21" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M5 18H7M29 18H31M6.5 14L7.8 15M29.5 14L28.2 15" stroke="#99f6e4" stroke-width="1.8" stroke-linecap="round"></path>
           </svg>
         </div>
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-black tracking-tight truncate">小羊聽寫</h1>
-            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-indigo-500/25 text-indigo-200 border border-indigo-400/30 shrink-0">v1.4.1</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.3</span>
           </div>
-          <button id="btnApiStatus" type="button" class="flex items-center gap-1.5 text-[11px] text-slate-300 hover:text-white cursor-pointer">
+          <button id="btnApiStatus" type="button" class="flex items-center gap-1.5 text-[11px] text-teal-100/90 hover:text-white cursor-pointer max-w-[140px] sm:max-w-none">
             <span id="apiDot" class="w-2 h-2 rounded-full shrink-0 bg-emerald-400"></span>
             <span id="apiStatusText" class="truncate">已就緒・gemini-3.5-flash-lite</span>
           </button>
         </div>
       </div>
 
-      <!-- 右側模式切換與按鈕 -->
+      <!-- 右側模式切換與操作按鈕 -->
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <!-- 模式切換 -->
-        <div class="hidden sm:inline-flex items-center bg-slate-800 border border-slate-700 rounded-xl p-0.5">
-          <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer bg-indigo-500 text-white shadow-sm">聚會信息</button>
-          <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer text-slate-300 hover:text-white">工作會議</button>
+        <div class="hidden sm:inline-flex items-center bg-teal-950/60 border border-teal-700 rounded-xl p-0.5">
+          <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer bg-teal-500 text-white shadow-sm">聚會信息</button>
+          <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer text-teal-200 hover:text-white">工作會議</button>
         </div>
 
-        <button id="btnOpenInstall" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-100 cursor-pointer">
+        <button id="btnOpenInstall" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-teal-800 hover:bg-teal-700 border border-teal-700 text-xs font-bold text-white cursor-pointer">
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           <span>安裝</span>
         </button>
 
-        <button id="btnOpenSettings" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-bold text-white cursor-pointer">
+        <button id="btnOpenSettings" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-xs font-bold text-white shadow-sm cursor-pointer">
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"></path><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 010 4h-.09c-.66 0-1.25.4-1.51 1z"></path></svg>
           <span>設定</span>
         </button>
@@ -101,11 +102,11 @@
     </div>
 
     <!-- 手機版模式切換列 -->
-    <div class="sm:hidden border-t border-slate-800 bg-slate-900/95 px-3 py-1.5 flex items-center justify-between gap-2">
-      <span class="text-[11px] font-semibold text-slate-400">整理模式</span>
-      <div class="inline-flex items-center bg-slate-800 border border-slate-700 rounded-lg p-0.5">
-        <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer bg-indigo-500 text-white shadow-sm">聚會信息</button>
-        <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer text-slate-300 hover:text-white">工作會議</button>
+    <div class="sm:hidden border-t border-teal-800 bg-teal-950/60 px-3 py-1.5 flex items-center justify-between gap-2">
+      <span class="text-[11px] font-semibold text-teal-200">整理模式</span>
+      <div class="inline-flex items-center bg-teal-900 border border-teal-700 rounded-lg p-0.5">
+        <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer bg-teal-500 text-white shadow-sm">聚會信息</button>
+        <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer text-teal-200 hover:text-white">工作會議</button>
       </div>
     </div>
   </header>
@@ -113,31 +114,31 @@
   <!-- 主版面容器 -->
   <div class="flex-1 w-full max-w-7xl mx-auto flex flex-col md:flex-row gap-4 p-3 sm:p-5">
 
-    <!-- 桌機左側固定欄 -->
-    <aside class="hidden md:flex md:flex-col w-60 shrink-0 gap-4">
+    <!-- 桌機左側固定導覽欄 (w-56) -->
+    <aside class="hidden md:flex md:flex-col w-56 shrink-0 gap-4">
       <nav class="bg-white border border-slate-200 rounded-2xl p-2 shadow-sm space-y-1" aria-label="功能導覽">
-        <button type="button" data-nav="upload" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer bg-slate-900 text-white shadow-sm">
-          <span class="w-6 text-center">🎙️</span><span>1. 錄音上傳</span>
+        <button type="button" data-nav="upload" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer bg-teal-800 text-white shadow-sm">
+          <span class="w-5 text-center">🎙️</span><span>1. 錄音上傳</span>
         </button>
         <button type="button" data-nav="segments" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer text-slate-600 hover:bg-slate-100">
-          <span class="w-6 text-center">🧩</span><span>2. 分段清單</span>
+          <span class="w-5 text-center">🧩</span><span>2. 分段清單</span>
         </button>
         <button type="button" data-nav="editor" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer text-slate-600 hover:bg-slate-100">
-          <span class="w-6 text-center">✍️</span><span>3. 單段精修</span>
+          <span class="w-5 text-center">✍️</span><span>3. 單段逐字稿</span>
         </button>
         <button type="button" data-nav="merged" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer text-slate-600 hover:bg-slate-100">
-          <span class="w-6 text-center">📄</span><span>4. 完整稿</span>
+          <span class="w-5 text-center">📄</span><span>4. 完整合併稿</span>
         </button>
         <button type="button" data-nav="summary" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer text-slate-600 hover:bg-slate-100">
-          <span class="w-6 text-center">✨</span><span>5. 整場總結</span>
+          <span class="w-5 text-center">✨</span><span>5. 整場總結</span>
         </button>
       </nav>
 
       <!-- 快速狀態卡 -->
       <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-2.5">
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between gap-2">
           <span class="text-xs font-bold text-slate-500">目前音檔狀態</span>
-          <span id="sideModeBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">聚會信息</span>
+          <span id="sideModeBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full border bg-teal-50 text-teal-700 border-teal-200">聚會信息</span>
         </div>
         <p id="sideFileName" class="text-sm font-black text-slate-900 truncate">尚未載入音檔</p>
         <div class="grid grid-cols-2 gap-2 pt-1">
@@ -152,7 +153,7 @@
         </div>
         <div class="text-[11px] text-slate-500 flex items-center justify-between pt-1 border-t border-slate-100">
           <span>已完成</span>
-          <span id="sideDoneCount" class="font-bold text-emerald-700">0 / 0</span>
+          <span id="sideDoneCount" class="font-bold text-teal-700">0 / 0</span>
         </div>
       </div>
     </aside>
@@ -173,17 +174,14 @@
             </button>
           </div>
 
-          <!-- 上傳與錄音雙欄 -->
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            <!-- 檔案上傳區 -->
-            <label for="audioFileInput" class="block border-2 border-dashed border-slate-300 hover:border-indigo-400 bg-slate-50 hover:bg-indigo-50/40 rounded-2xl p-6 text-center transition cursor-pointer">
+            <label for="audioFileInput" class="block border-2 border-dashed border-slate-300 hover:border-teal-500 bg-slate-50 hover:bg-teal-50/40 rounded-2xl p-6 text-center transition cursor-pointer">
               <input id="audioFileInput" type="file" accept=".mp3,.m4a,.wav,.aac,.ogg,audio/*" class="hidden">
-              <div class="w-12 h-12 mx-auto rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-2xl mb-3">📁</div>
+              <div class="w-12 h-12 mx-auto rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl mb-3">📁</div>
               <p class="text-sm font-black text-slate-900">點擊上傳音檔（可重複新增多檔）</p>
               <p class="text-xs text-slate-500 mt-1">支援 .mp3、.m4a、.wav、.aac、.ogg</p>
             </label>
 
-            <!-- 現場錄音區 -->
             <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col items-center justify-center text-center gap-3">
               <div class="flex items-center gap-2">
                 <span id="recDot" class="hidden w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse-dot"></span>
@@ -201,7 +199,6 @@
             </div>
           </div>
 
-          <!-- 已載入語音檔清單 / 切換器 -->
           <div class="space-y-2.5 pt-2 border-t border-slate-100">
             <div class="flex items-center justify-between">
               <h3 class="text-sm font-black text-slate-900">已載入語音檔清單</h3>
@@ -210,11 +207,10 @@
             <div id="audioFilesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div class="col-span-full text-center py-6 text-xs text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl">尚未載入任何語音檔，請上傳檔案、現場錄音或點擊「載入範例（95 分鐘）」。</div></div>
           </div>
 
-          <!-- 切片設定 -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-slate-100">
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
               <label for="segmentMinutes" class="block text-[11px] font-bold text-slate-500 mb-1">每段切片長度</label>
-              <select id="segmentMinutes" class="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <select id="segmentMinutes" class="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
                 <option value="10">10 分鐘（最穩）</option>
                 <option value="15" selected="">15 分鐘（推薦預設）</option>
                 <option value="30">30 分鐘（舊版）</option>
@@ -222,10 +218,10 @@
             </div>
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
               <label for="overlapSeconds" class="block text-[11px] font-bold text-slate-500 mb-1">重疊緩衝（秒）</label>
-              <input id="overlapSeconds" type="number" min="0" max="60" value="15" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <input id="overlapSeconds" type="number" min="0" max="60" value="15" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
             </div>
             <div class="flex items-end">
-              <button id="btnApplyReslice" type="button" class="w-full py-2.5 px-3 rounded-xl text-xs font-bold bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 cursor-pointer">
+              <button id="btnApplyReslice" type="button" class="w-full py-2.5 px-3 rounded-xl text-xs font-bold bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 cursor-pointer">
                 套用並重新切片
               </button>
             </div>
@@ -250,7 +246,7 @@
               <p class="text-xs sm:text-sm text-slate-500 mt-0.5">每段會獨立執行真實切片並呼叫 Gemini API，字數合理區間依中文 150～320 字/分鐘估算。</p>
             </div>
             <div class="flex flex-wrap gap-2">
-              <button id="btnBatchRaw" type="button" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm cursor-pointer">
+              <button id="btnBatchRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer">
                 批次產出原始逐字稿
               </button>
               <button id="btnBatchRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer">
@@ -259,7 +255,6 @@
             </div>
           </div>
 
-          <!-- 統計摘要列 -->
           <div class="grid grid-cols-3 gap-3">
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
               <p class="text-[11px] font-bold text-slate-500">總段數</p>
@@ -267,32 +262,29 @@
             </div>
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
               <p class="text-[11px] font-bold text-slate-500">已轉錄</p>
-              <p id="statTranscribedSegs" class="text-lg font-black text-emerald-700 mt-0.5">0</p>
+              <p id="statTranscribedSegs" class="text-lg font-black text-teal-700 mt-0.5">0</p>
             </div>
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
               <p class="text-[11px] font-bold text-slate-500">總字數</p>
-              <p id="statTotalWords" class="text-lg font-black text-indigo-700 mt-0.5">0</p>
+              <p id="statTotalWords" class="text-lg font-black text-slate-900 mt-0.5">0</p>
             </div>
           </div>
 
-          <!-- 分段卡片清單 -->
           <div id="segmentCardsList" class="grid grid-cols-1 lg:grid-cols-2 gap-3"><div class="col-span-full text-center py-8 text-xs text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl">尚無分段資料，請先至「錄音上傳」載入音檔或點擊範例。</div></div>
         </div>
       </section>
 
-      <!-- 分頁 3：單段精修 -->
+      <!-- 分頁 3：單段逐字稿 -->
       <section id="view-editor" class="view-section hidden space-y-4">
         <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
-          <!-- 橫向分段切換膠囊列 -->
           <div class="space-y-2">
             <div class="flex items-center justify-between gap-2">
-              <h2 class="text-lg sm:text-xl font-black text-slate-900">3. 單段精修工作區</h2>
+              <h2 class="text-lg sm:text-xl font-black text-slate-900">3. 單段逐字稿工作區</h2>
               <span id="singleStatusPill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">待處理</span>
             </div>
             <div id="segmentPillBar" class="flex items-center gap-1.5 overflow-x-auto pb-1 custom-scroll"><span class="text-xs text-slate-400">尚無分段</span></div>
           </div>
 
-          <!-- 時間範圍與切片音訊預覽 -->
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -304,7 +296,7 @@
               </button>
             </div>
             <audio id="singleAudioPlayer" controls="" class="w-full h-10"></audio>
-            <p id="singleAudioHint" class="text-[11px] text-slate-500">切片時會自動轉為 16kHz 單聲道 16-bit PCM WAV；若單段大於 18MB 則自動改走 Gemini Files API 上傳。</p>
+            <p class="text-[11px] text-slate-500">切片時會自動轉為 16kHz 單聲道 16-bit PCM WAV；若單段大於 18MB 則自動改走 Gemini Files API 上傳。</p>
           </div>
 
           <!-- 階段一：原始逐字稿 -->
@@ -319,11 +311,11 @@
                 </div>
               </div>
               <div class="flex flex-wrap gap-2">
-                <button id="btnSegTranscribeRaw" type="button" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm cursor-pointer">
+                <button id="btnSegTranscribeRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer">
                   產出原始逐字稿
                 </button>
                 <button id="btnSegScanDup" type="button" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-bold cursor-pointer">
-                  偵測重複句（簡易掃描）
+                  偵測重複句
                 </button>
               </div>
             </div>
@@ -331,7 +323,7 @@
             <div id="wordHealthAlert" class="hidden rounded-xl px-3.5 py-2.5 text-xs font-medium leading-relaxed border"></div>
             <div id="dupScanAlert" class="hidden rounded-xl px-3.5 py-2.5 text-xs font-medium leading-relaxed border bg-sky-50 border-sky-200 text-sky-900"></div>
 
-            <textarea id="rawTextarea" rows="8" placeholder="點擊上方「產出原始逐字稿」或直接在此貼上文字..." class="w-full rounded-xl border border-slate-200 bg-slate-50 focus:bg-white p-3.5 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+            <textarea id="rawTextarea" rows="8" placeholder="點擊上方「產出原始逐字稿」或直接在此貼上文字..." class="w-full rounded-xl border border-slate-200 bg-slate-50 focus:bg-white p-3.5 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
           </div>
 
           <!-- 階段二：精修逐字稿 -->
@@ -343,72 +335,66 @@
               </div>
               <div class="flex flex-wrap gap-2">
                 <button id="btnSegRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer">
-                  ✨ 決定精修（套用主恢復用語與規則）
+                  ✨ 決定精修
                 </button>
                 <button id="btnSegReplace" type="button" class="px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold cursor-pointer">
-                  套用硬性替換檢查
+                  套用硬性替換
                 </button>
               </div>
             </div>
-
-            <div class="flex items-center gap-2 text-xs text-slate-600">
-              <span id="refinedWordCount" class="font-bold">0 字</span>
-            </div>
+            <div class="text-xs text-slate-600"><span id="refinedWordCount" class="font-bold">0 字</span></div>
             <textarea id="refinedTextarea" rows="8" placeholder="尚未精修。點擊「決定精修」即可由階段一原始稿產生精修版..." class="w-full rounded-xl border border-amber-200 bg-white p-3.5 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
           </div>
         </div>
       </section>
 
-      <!-- 分頁 4：完整稿 -->
+      <!-- 分頁 4：完整合併稿 -->
       <section id="view-merged" class="view-section hidden space-y-4">
         <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <h2 class="text-lg sm:text-xl font-black text-slate-900">4. 完整合併逐字稿</h2>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">自動串接所有分段內容，並可套用去重與硬性替換規則。</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">自動串接所有分段內容，並可套用智慧去重與硬性替換規則。</p>
             </div>
             <div class="flex flex-wrap gap-2">
               <button id="btnCopyMerged" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">
                 複製完整 Markdown
               </button>
-              <button id="btnDownloadMerged" type="button" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">
+              <button id="btnDownloadMerged" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer">
                 下載 .txt
               </button>
             </div>
           </div>
 
-          <!-- 合併選項 -->
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs font-bold text-slate-700">
+            <select id="mergeSourceMode" class="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold">
+              <option value="refinedFirst">優先使用精修稿（無則用原始稿）</option>
+              <option value="rawOnly">僅合併原始稿</option>
+            </select>
             <label class="inline-flex items-center gap-1.5 cursor-pointer">
-              <select id="mergeSourceMode" class="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold">
-                <option value="refinedFirst">優先使用精修稿（無則用原始稿）</option>
-                <option value="rawOnly">僅合併原始稿</option>
-              </select>
-            </label>
-            <label class="inline-flex items-center gap-1.5 cursor-pointer">
-              <input id="optKeepHeaders" type="checkbox" checked="" class="w-4 h-4 rounded accent-indigo-600">
+              <input id="optKeepHeaders" type="checkbox" checked="" class="w-4 h-4 rounded accent-teal-600">
               <span>保留分段標題</span>
             </label>
             <label class="inline-flex items-center gap-1.5 cursor-pointer">
-              <input id="optApplyReplace" type="checkbox" checked="" class="w-4 h-4 rounded accent-indigo-600">
+              <input id="optApplyReplace" type="checkbox" checked="" class="w-4 h-4 rounded accent-teal-600">
               <span>套用硬性替換</span>
             </label>
             <label class="inline-flex items-center gap-1.5 cursor-pointer">
-              <input id="optStripEndTime" type="checkbox" checked="" class="w-4 h-4 rounded accent-indigo-600">
+              <input id="optStripEndTime" type="checkbox" checked="" class="w-4 h-4 rounded accent-teal-600">
               <span>移除結尾 [結束時間 MM:SS]</span>
             </label>
             <label class="inline-flex items-center gap-1.5 cursor-pointer">
-              <input id="optSmartDedup" type="checkbox" checked="" class="w-4 h-4 rounded accent-indigo-600">
+              <input id="optSmartDedup" type="checkbox" checked="" class="w-4 h-4 rounded accent-teal-600">
               <span>智慧去重（重複說明/提示只留一次）</span>
             </label>
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
             <span id="mergedWordCount" class="font-bold text-slate-800">共 0 字</span>
-            <span id="mergedDedupInfo" class="font-semibold text-emerald-700"></span>
+            <span id="mergedDedupInfo" class="font-semibold text-teal-700"></span>
           </div>
 
-          <textarea id="mergedTextarea" rows="16" readonly="" placeholder="尚無可合併的逐字稿內容..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm leading-relaxed text-slate-800 font-normal focus:outline-none"></textarea>
+          <textarea id="mergedTextarea" rows="16" readonly="" placeholder="尚無可合併的逐字稿內容..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm leading-relaxed text-slate-800 focus:outline-none"></textarea>
         </div>
       </section>
 
@@ -421,7 +407,7 @@
               <p id="summaryModeDesc" class="text-xs sm:text-sm text-slate-500 mt-0.5">目前模式：聚會信息與負擔傳輸（產出 800～1,500 字總覽 + 每日屬靈實行重點）</p>
             </div>
             <div class="flex flex-wrap gap-2">
-              <button id="btnGenSummary" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm cursor-pointer">
+              <button id="btnGenSummary" type="button" class="px-4 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer">
                 ✨ 產生整場總結
               </button>
               <button id="btnCopySummary" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">
@@ -433,7 +419,21 @@
             </div>
           </div>
 
-          <textarea id="summaryTextarea" rows="16" placeholder="請先完成分段轉錄並點擊「產生整場總結」..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-4 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          <textarea id="summaryTextarea" rows="14" placeholder="請先完成分段轉錄並點擊「產生整場總結」..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-4 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+
+          <!-- 可編輯的 System Instruction 預覽 -->
+          <details class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs">
+            <summary class="font-black text-slate-800 cursor-pointer select-none">檢視目前模式 System Instruction 預覽</summary>
+            <pre id="systemPromptPreview" class="mt-2.5 whitespace-pre-wrap text-[11px] leading-relaxed text-slate-600 font-mono bg-white border border-slate-200 rounded-xl p-3 max-h-60 overflow-y-auto custom-scroll">你是一位熟悉主恢復（The Lord's Recovery）用語、恢復本聖經及職事書報措辭的「屬靈文字編輯與專案會議秘書」。請嚴格遵照以下規則精修逐字稿：
+1. 語言與格式：一律使用繁體中文，加上清楚的標題與分段。
+2. 講員標記：辨識並標記講員／發言者。
+3. 去蕪存菁：去除無意義的口頭禪、贅字，保留講員原本語氣與重點。
+4. 不確定標記：音質不清處標註 [?? 疑似內容]，請勿猜測編造。
+5. 分段收尾：在最後標註本段結束時間戳記（格式：[結束時間 MM:SS]）。
+
+【總結模式：聚會信息與負擔傳輸】
+產出 800～1,500 字的內容總覽，並條列出「每日屬靈實行重點」。</pre>
+          </details>
         </div>
       </section>
 
@@ -443,17 +443,17 @@
   <!-- 手機版底部固定 5 分頁導覽列 -->
   <nav class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-slate-200 safe-pb shadow-lg" aria-label="手機導覽列">
     <div class="grid grid-cols-5 h-16">
-      <button type="button" data-nav="upload" class="nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer text-indigo-600">
+      <button type="button" data-nav="upload" class="nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer text-teal-700">
         <span class="text-base leading-none">🎙️</span><span>錄音上傳</span>
       </button>
       <button type="button" data-nav="segments" class="nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer text-slate-500">
         <span class="text-base leading-none">🧩</span><span>分段清單</span>
       </button>
       <button type="button" data-nav="editor" class="nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer text-slate-500">
-        <span class="text-base leading-none">✍️</span><span>單段精修</span>
+        <span class="text-base leading-none">✍️</span><span>單段逐字稿</span>
       </button>
       <button type="button" data-nav="merged" class="nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer text-slate-500">
-        <span class="text-base leading-none">📄</span><span>完整稿</span>
+        <span class="text-base leading-none">📄</span><span>完整合併稿</span>
       </button>
       <button type="button" data-nav="summary" class="nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer text-slate-500">
         <span class="text-base leading-none">✨</span><span>整場總結</span>
@@ -462,20 +462,20 @@
   </nav>
 
   <!-- 全域非阻塞 Toast 通知 -->
-  <div id="toastContainer" class="fixed top-16 right-3 sm:right-5 z-[60] flex flex-col gap-2 max-w-xs w-[calc(100%-1.5rem)] pointer-events-none"></div>
+  <div id="toastContainer" class="fixed top-16 right-3 sm:right-5 z-[60] flex flex-col gap-2 max-w-xs w-[calc(100%-1.5rem)] pointer-events-none"><div class="bg-teal-900 text-white px-3.5 py-2.5 rounded-xl shadow-lg text-xs font-bold leading-snug pointer-events-auto transition-opacity duration-300">正在依序下載全部 5 個 PWA 部署檔…</div></div>
 
   <!-- ========================================================= -->
   <!-- 嚴格隔離的 Modal（位於 <main> 之外，雙重隱藏） -->
   <!-- ========================================================= -->
 
   <!-- 設定視窗 (#settingsModal) -->
-  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
-    <div class="bg-white w-full max-w-2xl max-h-[90vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="bg-white w-full max-w-2xl max-h-[85vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-100 flex items-start justify-between gap-3 shrink-0">
         <div>
           <div class="flex items-center gap-2">
             <h3 id="settingsModalTitle" class="text-base sm:text-lg font-black text-slate-900">小羊聽寫｜設定與精修規則</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">v1.4.1</span>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">v1.4.3</span>
           </div>
           <p class="text-[11px] text-slate-500 mt-0.5">更新日期：2026-12-19｜API Key 僅儲存在本機瀏覽器 localStorage</p>
         </div>
@@ -489,16 +489,16 @@
           <div>
             <label for="apiKeyInput" class="block text-xs font-bold text-slate-600 mb-1">Gemini API Key</label>
             <div class="flex gap-2">
-              <input id="apiKeyInput" type="password" placeholder="AIza..." autocomplete="off" class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <input id="apiKeyInput" type="password" placeholder="AIza..." autocomplete="off" class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-teal-500">
               <button id="btnToggleKey" type="button" class="px-3 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer shrink-0">顯示</button>
-              <button id="btnTestApi" type="button" class="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer shrink-0">測試連線</button>
+              <button id="btnTestApi" type="button" class="px-3 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer shrink-0">測試連線</button>
             </div>
             <p id="apiTestResult" class="text-xs mt-1.5 min-h-[1rem]"></p>
           </div>
 
           <div>
             <label for="modelSelect" class="block text-xs font-bold text-slate-600 mb-1">模型選擇（已移除舊版 2.0 / 2.5）</label>
-            <select id="modelSelect" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <select id="modelSelect" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
               <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite（預設・最快最穩）</option>
               <option value="gemini-3.8-flash">gemini-3.8-flash（均衡主力）</option>
               <option value="gemini-4-hydrogen">gemini-4-hydrogen（新版多模態主力）</option>
@@ -511,16 +511,15 @@
             <p class="text-[11px] text-slate-500 mt-1">若選用 <code>gemini-transcribe-1</code>，純文字精修與整場總結會自動回退使用 <code>gemini-3.5-flash-lite</code>。</p>
           </div>
 
-          <!-- API 穩定參數 -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200">
             <div>
               <label for="rawTempInput" class="block text-xs font-bold text-slate-600 mb-1">階段一 Temperature（建議 0）</label>
-              <input id="rawTempInput" type="number" min="0" max="1" step="0.05" value="0" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500">
-              <p class="text-[10px] text-slate-500 mt-1">maxOutputTokens 固定為 32768；階段二固定 0.2。</p>
+              <input id="rawTempInput" type="number" min="0" max="1" step="0.05" value="0" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <p class="text-[10px] text-slate-500 mt-1">maxOutputTokens 固定 32768；階段二固定 0.2。</p>
             </div>
             <div class="flex items-center">
               <label class="inline-flex items-start gap-2 cursor-pointer select-none text-xs font-bold text-slate-700">
-                <input id="optTimeAnchor" type="checkbox" checked="" class="w-4 h-4 mt-0.5 rounded accent-indigo-600">
+                <input id="optTimeAnchor" type="checkbox" checked="" class="w-4 h-4 mt-0.5 rounded accent-teal-600">
                 <span>每 2 分鐘插入 <code>[MM:SS]</code> 時間錨點<span class="block text-[10px] font-normal text-slate-500 mt-0.5">強迫對齊音檔進度，降低漏轉與摘要機率。</span></span>
               </label>
             </div>
@@ -530,7 +529,7 @@
         <!-- 基礎精修規則 -->
         <div class="space-y-2">
           <label for="baseRulesInput" class="block text-sm font-black text-slate-900">系統精修規則（System Instruction）</label>
-          <textarea id="baseRulesInput" rows="6" class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-3 text-xs leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          <textarea id="baseRulesInput" rows="6" class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-3 text-xs leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
         </div>
 
         <!-- 硬性替換清單（緊湊標籤雲） -->
@@ -538,7 +537,7 @@
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <h4 class="text-sm font-black text-slate-900">硬性替換清單</h4>
-              <span id="replaceCountBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700">3 筆</span>
+              <span id="replaceCountBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-teal-100 text-teal-800">3 筆</span>
             </div>
             <div class="flex flex-wrap gap-1.5">
               <button id="btnExportReplaceJson" type="button" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-[11px] font-bold text-slate-700 cursor-pointer">匯出 .json</button>
@@ -551,31 +550,28 @@
           </div>
 
           <div class="flex flex-wrap gap-2">
-            <input id="replaceFromInput" type="text" placeholder="原詞（例如：做）" class="flex-1 min-w-[100px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <input id="replaceFromInput" type="text" placeholder="原詞（例如：做）" class="flex-1 min-w-[100px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
             <span class="self-center text-slate-400 font-bold">→</span>
-            <input id="replaceToInput" type="text" placeholder="改為（例如：作）" class="flex-1 min-w-[100px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <input id="replaceToInput" type="text" placeholder="改為（例如：作）" class="flex-1 min-w-[100px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
             <button id="btnAddReplace" type="button" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">新增/更新</button>
           </div>
 
-          <!-- 搜尋與匯入模式 -->
           <div class="flex flex-wrap items-center gap-2">
-            <input id="replaceSearchInput" type="text" placeholder="搜尋已加入的替換詞..." class="flex-1 min-w-[150px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <input id="replaceSearchInput" type="text" placeholder="搜尋已加入的替換詞..." class="flex-1 min-w-[150px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
             <select id="importReplaceMode" class="bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs font-bold text-slate-700">
               <option value="merge">匯入時：合併</option>
               <option value="overwrite">匯入時：覆蓋全部</option>
             </select>
           </div>
 
-          <!-- 緊湊標籤雲 -->
-          <div id="replaceChipCloud" class="flex flex-wrap gap-1.5 max-h-56 overflow-y-auto custom-scroll p-2 bg-white border border-slate-200 rounded-xl"><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-[11px] font-bold text-indigo-900"><button type="button" data-rep-action="edit" data-rep-idx="0" class="cursor-pointer hover:underline">做 → 作</button><button type="button" data-rep-action="del" data-rep-idx="0" class="text-indigo-400 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-[11px] font-bold text-indigo-900"><button type="button" data-rep-action="edit" data-rep-idx="1" class="cursor-pointer hover:underline">終點 → 中點</button><button type="button" data-rep-action="del" data-rep-idx="1" class="text-indigo-400 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-[11px] font-bold text-indigo-900"><button type="button" data-rep-action="edit" data-rep-idx="2" class="cursor-pointer hover:underline">重點 → 中點</button><button type="button" data-rep-action="del" data-rep-idx="2" class="text-indigo-400 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span></div>
+          <div id="replaceChipCloud" class="flex flex-wrap gap-1.5 max-h-56 overflow-y-auto custom-scroll p-2 bg-white border border-slate-200 rounded-xl"><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900"><button type="button" data-rep-action="edit" data-rep-idx="0" class="cursor-pointer hover:underline">做 → 作</button><button type="button" data-rep-action="del" data-rep-idx="0" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900"><button type="button" data-rep-action="edit" data-rep-idx="1" class="cursor-pointer hover:underline">終點 → 中點</button><button type="button" data-rep-action="del" data-rep-idx="1" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900"><button type="button" data-rep-action="edit" data-rep-idx="2" class="cursor-pointer hover:underline">重點 → 中點</button><button type="button" data-rep-action="del" data-rep-idx="2" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span></div>
 
-          <!-- 批次貼上匯入 -->
           <details class="text-xs">
-            <summary class="font-bold text-indigo-700 cursor-pointer select-none">＋ 批次貼上匯入（每行「舊詞→新詞」或 JSON）</summary>
+            <summary class="font-bold text-teal-700 cursor-pointer select-none">＋ 批次貼上匯入（每行「舊詞→新詞」或 JSON）</summary>
             <div class="mt-2 space-y-2">
               <textarea id="replacePasteInput" rows="3" placeholder="做→作
-終點→中點" class="w-full rounded-xl border border-slate-200 bg-white p-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
-              <button id="btnPasteImportReplace" type="button" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">執行貼上匯入</button>
+終點→中點" class="w-full rounded-xl border border-slate-200 bg-white p-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+              <button id="btnPasteImportReplace" type="button" class="px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer">執行貼上匯入</button>
             </div>
           </details>
         </div>
@@ -584,7 +580,7 @@
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p class="text-xs font-black text-slate-900">專案備份與還原（.json）</p>
-            <p class="text-[11px] text-slate-500">含版本號 v1.4.1、所有分段逐字稿、總結與規則設定（不含 API Key）。</p>
+            <p class="text-[11px] text-slate-500">含版本號 v1.4.3、所有分段逐字稿、總結與規則設定（不含 API Key）。</p>
           </div>
           <div class="flex gap-2">
             <button id="btnBackupProject" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer">匯出備份</button>
@@ -599,45 +595,50 @@
   </div>
 
   <!-- 安裝視窗 (#installModal) -->
-  <div id="installModal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5" style="display: flex;" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
-    <div class="bg-white w-full max-w-lg max-h-[90vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+  <div id="installModal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5" style="display: flex;" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="bg-white w-full max-w-lg max-h-[85vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-100 flex items-start justify-between gap-3 shrink-0">
         <div>
           <div class="flex items-center gap-2">
             <h3 id="installModalTitle" class="text-base sm:text-lg font-black text-slate-900">安裝「小羊聽寫」</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">v1.4.1</span>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">v1.4.3</span>
           </div>
-          <p class="text-[11px] text-slate-500 mt-0.5">GitHub Pages 部署名：<code>lamb-transcribe</code></p>
+          <p class="text-[11px] text-slate-500 mt-0.5">GitHub Pages 部署名：<code>lamb-transcribe</code>（正式靜態 PWA）</p>
         </div>
         <button id="btnCloseInstall" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer shrink-0">✕</button>
       </div>
 
       <div class="p-5 overflow-y-auto custom-scroll space-y-4 text-xs leading-relaxed text-slate-700">
-        <button id="btnNativeInstall" type="button" class="hidden w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-black shadow-sm cursor-pointer">
+        <button id="btnNativeInstall" type="button" class="hidden w-full py-3 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-black shadow-sm cursor-pointer">
           立即安裝「小羊聽寫」到手機
         </button>
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-          <p class="font-black text-slate-900">v1.4.1 更新重點（2026-12-19）</p>
-          <p>• 修復介面巢狀與重疊問題，強化雙欄桌機／底部導覽手機版體驗。</p>
-          <p>• 嚴格隔離設定與安裝視窗，所有瀏覽器 API 皆以 try/catch 保護。</p>
-          <p>• 預設 15 分鐘切片、Stage 1 鎖定 temperature: 0、2 分鐘時間錨點與字數異常偵測。</p>
+          <p class="font-black text-slate-900">v1.4.3 修復重點（2026-12-19）</p>
+          <p>• 補齊 Tailwind CSS 載入與完整 JavaScript 轉錄／精修函式，確保所有介面與按鈕 100% 正常運作。</p>
+          <p>• 使用正式靜態 <code>./manifest.json</code> 與實體 PNG 圖示，相容 Android Chrome WebAPK 安裝。</p>
+          <p>• 完整保留 15 分鐘切片、Stage 1 鎖定 temperature: 0、2 分鐘時間錨點與字數異常偵測。</p>
         </div>
 
-        <div class="space-y-2">
-          <p class="font-black text-slate-900">一鍵下載 GitHub Pages 部署檔（3 檔）</p>
-          <div class="grid grid-cols-3 gap-2">
+        <div class="space-y-2.5">
+          <p class="font-black text-slate-900">一鍵下載 GitHub Pages 靜態部署檔（共 5 檔）</p>
+          <button id="btnDlAllPwa" type="button" class="w-full py-2.5 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-black shadow-sm cursor-pointer">
+            ⬇ 全部下載（5 個檔案）
+          </button>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
             <button id="btnDlIndex" type="button" class="py-2 px-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold cursor-pointer">index.html</button>
-            <button id="btnDlManifest" type="button" class="py-2 px-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold cursor-pointer">manifest.json</button>
+            <button id="btnDlManifest" type="button" class="py-2 px-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold cursor-pointer">manifest.json</button>
             <button id="btnDlSw" type="button" class="py-2 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">sw.js</button>
+            <button id="btnDlIcon192" type="button" class="py-2 px-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold cursor-pointer">icon-192.png</button>
+            <button id="btnDlIcon512" type="button" class="py-2 px-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold cursor-pointer">icon-512.png</button>
           </div>
-          <p class="text-[11px] text-slate-500">將下載的三個檔案上傳至 GitHub 公開倉庫 <code>lamb-transcribe</code> 並開啟 Pages，開啟 HTTPS 網址即可安裝。</p>
         </div>
 
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1.5">
-          <p class="font-black text-slate-900">手機安裝教學</p>
-          <p><strong>Android Chrome</strong>：開啟網址後點擊右上角選單「安裝應用程式」或畫面上的「立即安裝」。</p>
-          <p><strong>iOS Safari</strong>：開啟網址後點擊底部「分享」圖示 →「加入主畫面」。</p>
+        <div class="bg-teal-50/70 border border-teal-200 rounded-2xl p-3.5 space-y-1.5">
+          <p class="font-black text-teal-950">GitHub Pages 3 步驟上傳提醒</p>
+          <p><strong>1. 上傳全部 5 檔到倉庫根目錄</strong>：確認 <code>index.html</code>、<code>manifest.json</code>、<code>sw.js</code>、<code>icon-192.png</code>、<code>icon-512.png</code> 都在 <code>lamb-transcribe</code> 最外層。</p>
+          <p><strong>2. 等待部署綠燈</strong>：開啟 Settings → Pages（Branch: <code>main</code> / <code>/(root)</code>），等待 1～2 分鐘。</p>
+          <p><strong>3. Android Chrome 安裝</strong>：用 Chrome 開啟 <code>https://&lt;你的帳號&gt;.github.io/lamb-transcribe/</code>，點擊「立即安裝」或右上角 ⋮ →「安裝應用程式」。</p>
         </div>
       </div>
     </div>
@@ -650,10 +651,10 @@
     (function () {
       'use strict';
 
-      var APP_VERSION = 'v1.4.1';
+      var APP_VERSION = 'v1.4.3';
       var BUILD_DATE = '2026-12-19';
-      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.1';
-      var STORAGE_KEY = 'lamb_transcribe_v141';
+      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.3';
+      var STORAGE_KEY = 'lamb_transcribe_v143';
       var API_KEY_STORAGE = 'stt_app_gemini_api_key';
       var MODEL_STORAGE = 'stt_app_gemini_model';
       var RAW_TEMP_STORAGE = 'stt_app_raw_temperature';
@@ -688,7 +689,6 @@
         { from: '重點', to: '中點' }
       ];
 
-      // 應用程式狀態
       var state = {
         mode: 'spiritual',
         activeView: 'upload',
@@ -699,15 +699,14 @@
         baseRules: DEFAULT_BASE_RULES,
         replaceRules: DEFAULT_REPLACE_RULES.slice(),
         activeAudioId: '',
-        audioFiles: [], // { id, name, durationSec, sizeBytes, isDemo, segments: [] }
+        audioFiles: [],
         activeSegmentIndex: 0,
         summaryText: { spiritual: '', meeting: '' }
       };
 
-      // 記憶體中快取（不寫入 localStorage）
-      var audioBlobMap = {};        // audioId -> File/Blob
-      var decodedBufferMap = {};    // audioId -> AudioBuffer
-      var slicedWavCache = {};      // audioId + '_' + segIndex -> { blob, url }
+      var audioBlobMap = {};
+      var decodedBufferMap = {};
+      var slicedWavCache = {};
       var deferredInstallPrompt = null;
       var mediaRecorder = null;
       var recordChunks = [];
@@ -734,7 +733,7 @@
           var el = document.createElement('div');
           var color = type === 'error'
             ? 'bg-rose-600 text-white'
-            : (type === 'warn' ? 'bg-amber-600 text-white' : 'bg-slate-900 text-white');
+            : (type === 'warn' ? 'bg-amber-600 text-white' : 'bg-teal-900 text-white');
           el.className = color + ' px-3.5 py-2.5 rounded-xl shadow-lg text-xs font-bold leading-snug pointer-events-auto transition-opacity duration-300';
           el.textContent = String(msg || '');
           box.appendChild(el);
@@ -766,16 +765,55 @@
         };
       }
 
-      // 全域非阻塞錯誤攔截
-      window.addEventListener('error', function (ev) {
-        console.error('Global error:', ev.error || ev.message);
-        showToast('系統訊息：' + (ev.message || '發生未預期錯誤'), 'error');
-      });
+      window.onerror = function (msg, url, line, col, err) {
+        console.error('Global error:', err || msg);
+        showToast('系統訊息：' + (msg || '發生未預期錯誤'), 'error');
+        return false;
+      };
       window.addEventListener('unhandledrejection', function (ev) {
         console.error('Unhandled rejection:', ev.reason);
         var msg = (ev.reason && ev.reason.message) ? ev.reason.message : String(ev.reason || '非同步錯誤');
         showToast('系統訊息：' + msg, 'error');
       });
+
+      function copyText(text) {
+        var val = String(text || '');
+        if (!val.trim()) {
+          showToast('目前沒有可複製的內容', 'warn');
+          return;
+        }
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = val;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          if (ok) showToast('已複製到剪貼簿');
+          else showToast('請手動全選複製', 'warn');
+        } catch (e) {
+          showToast('複製失敗：' + e.message, 'error');
+        }
+      }
+
+      function downloadFile(filename, content, mimeType) {
+        try {
+          var blob = new Blob([content], { type: mimeType || 'text/plain;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        } catch (e) {
+          showToast('下載失敗：' + e.message, 'error');
+        }
+      }
 
       function formatTime(sec) {
         var s = Math.max(0, Math.floor(Number(sec) || 0));
@@ -848,7 +886,7 @@
 
       function loadState() {
         try {
-          var raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('lamb_transcribe_v140') || localStorage.getItem('lamb_transcribe_v135');
+          var raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('lamb_transcribe_v141') || localStorage.getItem('lamb_transcribe_v140') || localStorage.getItem('lamb_transcribe_v135');
           if (raw) {
             var parsed = JSON.parse(raw);
             if (parsed && typeof parsed === 'object') {
@@ -875,12 +913,9 @@
           console.warn('loadState error:', e);
         }
 
-        // API Settings + 自動遷移舊版 2.0/2.5 模型
         try {
-          var keyEl = $('apiKeyInput');
-          if (keyEl) keyEl.value = getApiKey();
-          var modelEl = $('modelSelect');
-          if (modelEl) modelEl.value = getModel();
+          if ($('apiKeyInput')) $('apiKeyInput').value = getApiKey();
+          if ($('modelSelect')) $('modelSelect').value = getModel();
           var savedTemp = localStorage.getItem(RAW_TEMP_STORAGE);
           if (savedTemp !== null && savedTemp !== '') {
             var t = parseFloat(savedTemp);
@@ -933,13 +968,13 @@
         for (var i = 0; i < btns.length; i++) {
           var active = btns[i].getAttribute('data-mode') === state.mode;
           btns[i].className = 'mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ' +
-            (active ? 'bg-indigo-500 text-white shadow-sm' : 'text-slate-300 hover:text-white');
+            (active ? 'bg-teal-500 text-white shadow-sm' : 'text-teal-200 hover:text-white');
         }
         var badge = $('sideModeBadge');
         if (badge) {
           badge.textContent = state.mode === 'spiritual' ? '聚會信息' : '工作會議';
-          badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full ' +
-            (state.mode === 'spiritual' ? 'bg-indigo-50 text-indigo-700' : 'bg-amber-50 text-amber-700');
+          badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full border ' +
+            (state.mode === 'spiritual' ? 'bg-teal-50 text-teal-700 border-teal-200' : 'bg-amber-50 text-amber-700 border-amber-200');
         }
         var desc = $('summaryModeDesc');
         if (desc) {
@@ -947,6 +982,8 @@
             ? '目前模式：聚會信息與負擔傳輸（產出 800～1,500 字總覽 + 每日屬靈實行重點）'
             : '目前模式：工作會議（整理決議事項、待辦事項與待確認議題）';
         }
+        var pre = $('systemPromptPreview');
+        if (pre) pre.textContent = buildRefineSystemPrompt();
       }
 
       function switchView(view) {
@@ -963,14 +1000,14 @@
         for (var j = 0; j < dBtns.length; j++) {
           var dActive = dBtns[j].getAttribute('data-nav') === view;
           dBtns[j].className = 'nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer ' +
-            (dActive ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-600 hover:bg-slate-100');
+            (dActive ? 'bg-teal-800 text-white shadow-sm' : 'text-slate-600 hover:bg-slate-100');
         }
 
         var mBtns = document.querySelectorAll('.nav-mobile');
         for (var k = 0; k < mBtns.length; k++) {
           var mActive = mBtns[k].getAttribute('data-nav') === view;
           mBtns[k].className = 'nav-mobile flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold cursor-pointer ' +
-            (mActive ? 'text-indigo-600' : 'text-slate-500');
+            (mActive ? 'text-teal-700' : 'text-slate-500');
         }
 
         if (view === 'segments') renderSegmentList();
@@ -979,7 +1016,6 @@
         if (view === 'summary') renderSummaryUI();
       }
 
-      // 產生分段結構
       function buildSegments(totalSec, segMin, ovSec, prevSegs) {
         var dur = Math.max(0, Number(totalSec) || 0);
         if (!dur) return [];
@@ -1018,31 +1054,29 @@
 
       function renderAudioFileList() {
         var box = $('audioFilesList');
-        var cnt = $('audioFilesCount');
-        cnt.textContent = state.audioFiles.length + ' 個檔案';
+        $('audioFilesCount').textContent = state.audioFiles.length + ' 個檔案';
         if (!state.audioFiles.length) {
           box.innerHTML = '<div class="col-span-full text-center py-6 text-xs text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl">尚未載入任何語音檔，請上傳檔案、現場錄音或點擊「載入範例（95 分鐘）」。</div>';
           return;
         }
         box.innerHTML = state.audioFiles.map(function (item) {
           var isAct = item.id === state.activeAudioId;
-          return '<div class="rounded-2xl border p-3.5 transition ' + (isAct ? 'bg-indigo-50/70 border-indigo-300 shadow-sm' : 'bg-slate-50 border-slate-200') + '">' +
+          return '<div class="rounded-2xl border p-3.5 transition ' + (isAct ? 'bg-teal-50/70 border-teal-300 shadow-sm' : 'bg-slate-50 border-slate-200') + '">' +
             '<div class="flex items-start justify-between gap-2">' +
               '<div class="min-w-0">' +
                 '<div class="flex items-center gap-1.5">' +
                   '<p class="text-xs font-black text-slate-900 truncate">' + escapeHtml(item.name) + '</p>' +
-                  (isAct ? '<span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-indigo-600 text-white">使用中</span>' : '') +
+                  (isAct ? '<span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-teal-700 text-white">使用中</span>' : '') +
                 '</div>' +
                 '<p class="text-[11px] font-mono text-slate-500 mt-1">' + formatTime(item.durationSec) + ' ・ ' + formatBytes(item.sizeBytes) + ' ・ ' + item.segments.length + ' 段</p>' +
               '</div>' +
               '<button type="button" data-audio-action="remove" data-audio-id="' + escapeHtml(item.id) + '" class="w-6 h-6 rounded-lg bg-white hover:bg-rose-50 border border-slate-200 text-slate-400 hover:text-rose-600 text-xs font-bold cursor-pointer shrink-0">✕</button>' +
             '</div>' +
-            (!isAct ? '<button type="button" data-audio-action="select" data-audio-id="' + escapeHtml(item.id) + '" class="mt-2.5 w-full py-1.5 rounded-xl bg-white hover:bg-indigo-50 border border-slate-200 text-xs font-bold text-indigo-700 cursor-pointer">使用此音檔</button>' : '') +
+            (!isAct ? '<button type="button" data-audio-action="select" data-audio-id="' + escapeHtml(item.id) + '" class="mt-2.5 w-full py-1.5 rounded-xl bg-white hover:bg-teal-50 border border-slate-200 text-xs font-bold text-teal-700 cursor-pointer">使用此音檔</button>' : '') +
           '</div>';
         }).join('');
       }
 
-      // 評估字數異常（150～320 字/分鐘）
       function evaluateWordHealth(seg, chars) {
         var durSec = Math.max(0, (Number(seg.endSec) || 0) - (Number(seg.startSec) || 0));
         if (!durSec || chars <= 0) return null;
@@ -1116,7 +1150,7 @@
 
           var statusPill = 'bg-slate-200 text-slate-700';
           var statusLabel = '待處理';
-          if (seg.status === 'processing') { statusPill = 'bg-indigo-100 text-indigo-800'; statusLabel = '處理中'; }
+          if (seg.status === 'processing') { statusPill = 'bg-teal-100 text-teal-800'; statusLabel = '處理中'; }
           else if (seg.status === 'error') { statusPill = 'bg-rose-100 text-rose-800'; statusLabel = '失敗'; }
           else if (hasRef) { statusPill = 'bg-amber-100 text-amber-800'; statusLabel = '已精修'; }
           else if (hasRaw) { statusPill = 'bg-emerald-100 text-emerald-800'; statusLabel = '已有原始稿'; }
@@ -1138,7 +1172,7 @@
               '<button type="button" data-seg-action="view" data-idx="' + idx + '" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 cursor-pointer shrink-0">查看/編輯</button>' +
             '</div>' +
             '<div class="flex gap-2">' +
-              '<button type="button" data-seg-action="raw" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">產出原始稿</button>' +
+              '<button type="button" data-seg-action="raw" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer">產出原始稿</button>' +
               '<button type="button" data-seg-action="refine" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold cursor-pointer">精修</button>' +
             '</div>' +
           '</div>';
@@ -1168,7 +1202,7 @@
         bar.innerHTML = active.segments.map(function (s, idx) {
           var isAct = idx === state.activeSegmentIndex;
           return '<button type="button" data-pill-idx="' + idx + '" class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold border transition cursor-pointer ' +
-            (isAct ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100') + '">第 ' + s.index + ' 段</button>';
+            (isAct ? 'bg-teal-800 text-white border-teal-800' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100') + '">第 ' + s.index + ' 段</button>';
         }).join('');
 
         var seg = active.segments[state.activeSegmentIndex];
@@ -1204,7 +1238,7 @@
         $('dupScanAlert').classList.add('hidden');
 
         var pill = $('singleStatusPill');
-        if (seg.status === 'processing') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800'; pill.textContent = '處理中'; }
+        if (seg.status === 'processing') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800'; pill.textContent = '處理中'; }
         else if (seg.status === 'error') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800'; pill.textContent = '失敗'; }
         else if (seg.refinedText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800'; pill.textContent = '已精修'; }
         else if (seg.rawText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800'; pill.textContent = '已有原始稿'; }
@@ -1220,7 +1254,6 @@
         }
       }
 
-      // 硬性替換
       function applyHardReplacements(text) {
         var out = String(text || '');
         state.replaceRules.forEach(function (r) {
@@ -1231,7 +1264,6 @@
         return out;
       }
 
-      // 智慧合併與去重
       function buildMergedTranscript() {
         var active = getActiveAudio();
         if (!active || !active.segments.length) return { text: '', removedLines: 0 };
@@ -1291,9 +1323,10 @@
 
       function renderSummaryUI() {
         $('summaryTextarea').value = state.summaryText[state.mode] || '';
+        var pre = $('systemPromptPreview');
+        if (pre) pre.textContent = buildRefineSystemPrompt();
       }
 
-      // 替換清單標籤雲
       function renderReplaceChipCloud() {
         var box = $('replaceChipCloud');
         var q = ($('replaceSearchInput').value || '').trim().toLowerCase();
@@ -1310,16 +1343,15 @@
           return;
         }
         box.innerHTML = list.map(function (item) {
-          return '<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-[11px] font-bold text-indigo-900">' +
+          return '<span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900">' +
             '<button type="button" data-rep-action="edit" data-rep-idx="' + item.idx + '" class="cursor-pointer hover:underline">' +
               escapeHtml(item.from) + ' → ' + escapeHtml(item.to) +
             '</button>' +
-            '<button type="button" data-rep-action="del" data-rep-idx="' + item.idx + '" class="text-indigo-400 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button>' +
+            '<button type="button" data-rep-action="del" data-rep-idx="' + item.idx + '" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button>' +
           '</span>';
         }).join('');
       }
 
-      // Web Audio 切片 -> 16kHz Mono 16-bit PCM WAV
       function encodeWav16kMono(samples, sourceRate) {
         var targetRate = 16000;
         var ratio = sourceRate / targetRate;
@@ -1540,6 +1572,7 @@
         return state.baseRules + modeRule;
       }
 
+      // 階段一：產出原始逐字稿
       async function transcribeSegmentRaw(idx) {
         var active = getActiveAudio();
         if (!active || !active.segments[idx]) return;
@@ -1548,140 +1581,196 @@
         renderSegmentList();
         renderSingleEditor();
         try {
-          var prep = await prepareAudioPart(active, seg);
-          var prompt = prep.isFallback
-            ? '請只轉錄【' + formatTime(seg.startSec) + ' 至 ' + formatTime(seg.endSec) + '】時間範圍（第 ' + seg.index + ' 段），逐句完整轉寫、嚴禁摘要，直接輸出本文。'
-            : '這份音檔已是第 ' + seg.index + ' 段獨立切片（' + formatTime(seg.startSec) + ' – ' + formatTime(seg.endSec) + '）。請逐句完整轉錄為繁體中文逐字稿，嚴禁摘要或重複上一句，直接輸出本文。';
-          seg.rawText = (await callGemini(buildRawSystemPrompt(), prompt, prep.part, {
+          var prepared = await prepareAudioPart(active, seg);
+          if (prepared.isFallback) {
+            showToast('此音檔無法在瀏覽器切片，已送出完整音檔並指定時間範圍', 'warn');
+          }
+          var prompt = '請完整轉錄這段音訊（第 ' + seg.index + ' 段，範圍 ' + formatTime(seg.startSec) + ' – ' + formatTime(seg.endSec) + '）。直接輸出逐字稿本文。';
+          var text = await callGemini(buildRawSystemPrompt(), prompt, prepared.part, {
             temperature: state.rawTemperature,
             maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
-          })).trim();
+          });
+          seg.rawText = text.trim();
           seg.status = 'done';
-          showToast('第 ' + seg.index + ' 段原始逐字稿完成！');
+          saveState();
+          updateSideCard();
+          renderSegmentList();
+          renderSingleEditor();
+          renderMergedView();
+          showToast('第 ' + seg.index + ' 段原始逐字稿已完成！');
         } catch (err) {
           seg.status = 'error';
-          showToast('第 ' + seg.index + ' 段轉錄失敗：' + err.message, 'error');
+          saveState();
+          renderSegmentList();
+          renderSingleEditor();
+          throw err;
         }
-        saveState();
-        updateSideCard();
-        renderSegmentList();
-        renderSingleEditor();
-        renderMergedView();
       }
 
+      // 階段二：精修逐字稿
       async function refineSegment(idx) {
         var active = getActiveAudio();
         if (!active || !active.segments[idx]) return;
         var seg = active.segments[idx];
-        if (!seg.rawText.trim()) {
-          showToast('請先產出或貼上階段一「原始逐字稿」', 'warn');
+        if (!seg.rawText || !seg.rawText.trim()) {
+          showToast('請先產出或貼上第 ' + seg.index + ' 段的原始逐字稿', 'warn');
           return;
         }
         seg.status = 'processing';
         renderSegmentList();
         renderSingleEditor();
         try {
-          var prompt = '請將以下第 ' + seg.index + ' 段（' + formatTime(seg.startSec) + ' – ' + formatTime(seg.endSec) + '）原始逐字稿精修，直接輸出精修後本文：\n\n' + seg.rawText;
-          seg.refinedText = (await callGemini(buildRefineSystemPrompt(), prompt, null, {
+          var prompt = '請依照系統規則精修以下第 ' + seg.index + ' 段的原始逐字稿（保留原意與重要細節，直接輸出精修後正文）：\n\n' + seg.rawText;
+          var text = await callGemini(buildRefineSystemPrompt(), prompt, null, {
             temperature: 0.2,
             maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
-          })).trim();
+          });
+          seg.refinedText = applyHardReplacements(text.trim());
           seg.status = 'done';
-          showToast('第 ' + seg.index + ' 段精修完成！');
+          saveState();
+          updateSideCard();
+          renderSegmentList();
+          renderSingleEditor();
+          renderMergedView();
+          showToast('第 ' + seg.index + ' 段精修已完成！');
         } catch (err) {
           seg.status = 'error';
-          showToast('第 ' + seg.index + ' 段精修失敗：' + err.message, 'error');
-        }
-        saveState();
-        updateSideCard();
-        renderSegmentList();
-        renderSingleEditor();
-        renderMergedView();
-      }
-
-      // 下載與複製工具
-      function downloadFile(name, content, mime) {
-        var blob = new Blob([content], { type: mime || 'text/plain;charset=utf-8' });
-        var url = URL.createObjectURL(blob);
-        var a = document.createElement('a');
-        a.href = url;
-        a.download = name;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-      }
-
-      function copyText(text) {
-        var ta = document.createElement('textarea');
-        ta.value = text;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        var ok = false;
-        try { ok = document.execCommand('copy'); } catch (e) {}
-        document.body.removeChild(ta);
-        if (ok) showToast('已複製到剪貼簿！');
-        else showToast('複製失敗，請手動選取複製', 'warn');
-      }
-
-      // 動態產生真實 PNG App Icon（Canvas）
-      function generateIconPng(size) {
-        try {
-          var c = document.createElement('canvas');
-          c.width = size;
-          c.height = size;
-          var ctx = c.getContext('2d');
-          var grad = ctx.createLinearGradient(0, 0, size, size);
-          grad.addColorStop(0, '#4f46e5');
-          grad.addColorStop(1, '#38bdf8');
-          ctx.fillStyle = grad;
-          ctx.fillRect(0, 0, size, size);
-          ctx.fillStyle = '#ffffff';
-          ctx.beginPath();
-          ctx.arc(size * 0.5, size * 0.52, size * 0.28, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.fillStyle = '#0f172a';
-          ctx.beginPath();
-          ctx.arc(size * 0.42, size * 0.50, size * 0.035, 0, Math.PI * 2);
-          ctx.arc(size * 0.58, size * 0.50, size * 0.035, 0, Math.PI * 2);
-          ctx.fill();
-          return c.toDataURL('image/png');
-        } catch (e) {
-          return '';
+          saveState();
+          renderSegmentList();
+          renderSingleEditor();
+          throw err;
         }
       }
 
-      function getManifestObject() {
-        var icon192 = generateIconPng(192);
-        var icon512 = generateIconPng(512);
-        var icons = [];
-        if (icon192) icons.push({ src: icon192, sizes: '192x192', type: 'image/png' });
-        if (icon512) icons.push({ src: icon512, sizes: '512x512', type: 'image/png' });
+      // 繪製實體 PNG App 圖示（僅供一鍵下載 icon-192.png / icon-512.png）
+      function renderAppIconCanvas(size) {
+        var c = document.createElement('canvas');
+        c.width = size;
+        c.height = size;
+        var ctx = c.getContext('2d');
+        var s = size / 100;
+
+        ctx.fillStyle = '#0f766e';
+        ctx.fillRect(0, 0, size, size);
+
+        ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+        ctx.lineWidth = Math.max(2, 3.2 * s);
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.arc(50 * s, 50 * s, 38 * s, Math.PI * 0.82, Math.PI * 1.18);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(50 * s, 50 * s, 38 * s, -Math.PI * 0.18, Math.PI * 0.18);
+        ctx.stroke();
+
+        ctx.fillStyle = '#ffffff';
+        var puffs = [
+          [50, 52, 22],
+          [34, 46, 10],
+          [66, 46, 10],
+          [38, 33, 9.5],
+          [50, 29, 10],
+          [62, 33, 9.5]
+        ];
+        puffs.forEach(function (p) {
+          ctx.beginPath();
+          ctx.arc(p[0] * s, p[1] * s, p[2] * s, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        ctx.fillStyle = '#0f766e';
+        ctx.beginPath();
+        ctx.arc(43 * s, 51 * s, 3 * s, 0, Math.PI * 2);
+        ctx.arc(57 * s, 51 * s, 3 * s, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.strokeStyle = '#0f766e';
+        ctx.lineWidth = Math.max(2, 2.8 * s);
+        ctx.beginPath();
+        ctx.arc(50 * s, 55.5 * s, 5.5 * s, 0.2 * Math.PI, 0.8 * Math.PI);
+        ctx.stroke();
+
+        return c;
+      }
+
+      function downloadIconPng(size, filename) {
+        var c = renderAppIconCanvas(size);
+        if (!c.toBlob) throw new Error('此瀏覽器不支援 canvas.toBlob 匯出 PNG');
+        c.toBlob(function (blob) {
+          if (!blob) {
+            showToast('產生 ' + filename + ' 失敗', 'error');
+            return;
+          }
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          showToast('已下載 ' + filename);
+        }, 'image/png');
+      }
+
+      function getStaticManifestObject() {
         return {
-          name: '小羊聽寫｜語音逐字稿精修',
+          name: '小羊聽寫',
           short_name: '小羊聽寫',
           start_url: './',
+          scope: './',
           display: 'standalone',
-          background_color: '#0f172a',
-          theme_color: '#0f172a',
-          icons: icons
+          theme_color: '#0f766e',
+          background_color: '#f8fafc',
+          icons: [
+            { src: './icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
+            { src: './icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
+          ]
         };
       }
 
-      function initPwa() {
-        try {
-          var manifestJson = JSON.stringify(getManifestObject());
-          var blob = new Blob([manifestJson], { type: 'application/manifest+json' });
-          var link = document.createElement('link');
-          link.rel = 'manifest';
-          link.href = URL.createObjectURL(blob);
-          document.head.appendChild(link);
-        } catch (e) {
-          console.warn('Manifest blob init skipped:', e);
-        }
+      function getServiceWorkerSource() {
+        return [
+          "const CACHE_NAME = '" + SW_CACHE_NAME + "';",
+          "const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];",
+          "self.addEventListener('install', (e) => {",
+          "  e.waitUntil(",
+          "    caches.open(CACHE_NAME)",
+          "      .then((cache) => Promise.all(ASSETS.map((url) => cache.add(url).catch(() => null))))",
+          "      .then(() => self.skipWaiting())",
+          "  );",
+          "});",
+          "self.addEventListener('activate', (e) => {",
+          "  e.waitUntil(",
+          "    caches.keys()",
+          "      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))",
+          "      .then(() => self.clients.claim())",
+          "  );",
+          "});",
+          "self.addEventListener('fetch', (e) => {",
+          "  if (e.request.method !== 'GET' || e.request.url.includes('generativelanguage.googleapis.com')) return;",
+          "  const accept = e.request.headers.get('accept') || '';",
+          "  const isHtml = e.request.mode === 'navigate' || accept.includes('text/html');",
+          "  if (isHtml) {",
+          "    e.respondWith(",
+          "      fetch(e.request)",
+          "        .then((res) => {",
+          "          const copy = res.clone();",
+          "          caches.open(CACHE_NAME).then((c) => c.put(e.request, copy)).catch(() => null);",
+          "          return res;",
+          "        })",
+          "        .catch(() => caches.match(e.request).then((r) => r || caches.match('./index.html')))",
+          "    );",
+          "    return;",
+          "  }",
+          "  e.respondWith(",
+          "    caches.match(e.request).then((cached) => cached || fetch(e.request))",
+          "  );",
+          "});"
+        ].join('\n');
+      }
 
+      function initPwa() {
         window.addEventListener('beforeinstallprompt', function (e) {
           e.preventDefault();
           deferredInstallPrompt = e;
@@ -1690,8 +1779,9 @@
         });
 
         try {
-          if ('serviceWorker' in navigator && location.protocol === 'https:') {
-            navigator.serviceWorker.register('./sw.js').catch(function () {});
+          var isHttpsOrLocal = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+          if ('serviceWorker' in navigator && isHttpsOrLocal) {
+            navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function () {});
           }
         } catch (e) {
           console.warn('SW register skipped:', e);
@@ -1713,7 +1803,6 @@
       }
 
       async function readAudioDuration(file) {
-        // 先嘗試 HTML5 <audio>
         var dur = await new Promise(function (resolve) {
           try {
             var u = URL.createObjectURL(file);
@@ -1738,7 +1827,6 @@
         });
         if (dur > 0) return dur;
 
-        // 退回使用 Web Audio API decodeAudioData
         try {
           var AudioCtx = window.AudioContext || window.webkitAudioContext;
           if (!AudioCtx) return 0;
@@ -1832,34 +1920,29 @@
         switchView(state.activeView);
       }
 
-      // 初始化與事件綁定
       document.addEventListener('DOMContentLoaded', safeAction(function () {
         loadState();
         syncAllUI();
         initPwa();
 
-        // 頂部模式切換
         document.querySelectorAll('.mode-btn').forEach(function (btn) {
           btn.addEventListener('click', safeAction(function () {
             setMode(btn.getAttribute('data-mode'));
           }));
         });
 
-        // 導覽按鈕（桌機與手機）
         document.querySelectorAll('[data-nav]').forEach(function (btn) {
           btn.addEventListener('click', safeAction(function () {
             switchView(btn.getAttribute('data-nav'));
           }));
         });
 
-        // Modal 開關
         $('btnOpenSettings').addEventListener('click', safeAction(function () { openModal('settingsModal'); }));
         $('btnApiStatus').addEventListener('click', safeAction(function () { openModal('settingsModal'); }));
         $('btnCloseSettings').addEventListener('click', safeAction(function () { closeModal('settingsModal'); }));
         $('btnOpenInstall').addEventListener('click', safeAction(function () { openModal('installModal'); }));
         $('btnCloseInstall').addEventListener('click', safeAction(function () { closeModal('installModal'); }));
 
-        // 點擊半透明背景或 Escape 關閉 Modal
         ['settingsModal', 'installModal'].forEach(function (id) {
           var m = $(id);
           m.addEventListener('click', safeAction(function (ev) {
@@ -1873,11 +1956,10 @@
           }
         });
 
-        // 分頁 1：上傳、錄音、範例、切片
         $('audioFileInput').addEventListener('change', safeAction(async function (ev) {
           var input = ev.target;
           var file = input.files && input.files[0];
-          input.value = ''; // 重置以允許再次選取同檔
+          input.value = '';
           if (!file) return;
           await addAudioBlobEntry(file, file.name);
         }));
@@ -1996,7 +2078,6 @@
 
         $('btnGoSegments').addEventListener('click', safeAction(function () { switchView('segments'); }));
 
-        // 分頁 2：分段清單事件委派與批次處理
         $('segmentCardsList').addEventListener('click', safeAction(async function (ev) {
           var btn = ev.target.closest('[data-seg-action]');
           if (!btn) return;
@@ -2029,7 +2110,6 @@
           }
         }));
 
-        // 分頁 3：單段精修
         $('segmentPillBar').addEventListener('click', safeAction(function (ev) {
           var btn = ev.target.closest('[data-pill-idx]');
           if (!btn) return;
@@ -2092,7 +2172,6 @@
           showToast('已套用硬性替換檢查！');
         }));
 
-        // 分頁 4：完整稿
         ['mergeSourceMode', 'optKeepHeaders', 'optApplyReplace', 'optStripEndTime', 'optSmartDedup'].forEach(function (id) {
           $(id).addEventListener('change', safeAction(renderMergedView));
         });
@@ -2101,7 +2180,6 @@
           downloadFile('小羊聽寫_完整逐字稿.txt', $('mergedTextarea').value, 'text/plain;charset=utf-8');
         }));
 
-        // 分頁 5：整場總結
         $('btnGenSummary').addEventListener('click', safeAction(async function () {
           var merged = buildMergedTranscript().text;
           if (!merged.trim()) return showToast('請先產出分段逐字稿', 'warn');
@@ -2126,7 +2204,6 @@
           downloadFile('小羊聽寫_整場總結.txt', $('summaryTextarea').value, 'text/plain;charset=utf-8');
         }));
 
-        // 設定 Modal
         $('apiKeyInput').addEventListener('input', safeAction(saveApiSettings));
         $('modelSelect').addEventListener('change', safeAction(saveApiSettings));
         $('rawTempInput').addEventListener('input', safeAction(saveApiSettings));
@@ -2134,6 +2211,8 @@
         $('baseRulesInput').addEventListener('input', safeAction(function () {
           state.baseRules = $('baseRulesInput').value;
           saveState();
+          var pre = $('systemPromptPreview');
+          if (pre) pre.textContent = buildRefineSystemPrompt();
         }));
 
         $('btnToggleKey').addEventListener('click', safeAction(function () {
@@ -2157,7 +2236,6 @@
           }
         }));
 
-        // 硬性替換清單操作
         $('btnAddReplace').addEventListener('click', safeAction(function () {
           var f = ($('replaceFromInput').value || '').trim();
           var t = ($('replaceToInput').value || '').trim();
@@ -2208,7 +2286,6 @@
           $('replacePasteInput').value = '';
         }));
 
-        // 專案備份與還原
         $('btnBackupProject').addEventListener('click', safeAction(function () {
           var data = {
             version: APP_VERSION,
@@ -2237,7 +2314,6 @@
           showToast('專案備份還原成功！');
         }));
 
-        // 安裝 Modal
         $('btnNativeInstall').addEventListener('click', safeAction(async function () {
           if (!deferredInstallPrompt) return;
           deferredInstallPrompt.prompt();
@@ -2253,14 +2329,35 @@
         }));
 
         $('btnDlManifest').addEventListener('click', safeAction(function () {
-          downloadFile('manifest.json', JSON.stringify(getManifestObject(), null, 2), 'application/manifest+json;charset=utf-8');
+          downloadFile('manifest.json', JSON.stringify(getStaticManifestObject(), null, 2), 'application/manifest+json;charset=utf-8');
           showToast('已下載 manifest.json');
         }));
 
         $('btnDlSw').addEventListener('click', safeAction(function () {
-          var sw = "const CACHE_NAME='" + SW_CACHE_NAME + "';const ASSETS=['./','./index.html','./manifest.json'];self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||e.request.url.includes('generativelanguage.googleapis.com'))return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});";
-          downloadFile('sw.js', sw, 'application/javascript;charset=utf-8');
+          downloadFile('sw.js', getServiceWorkerSource(), 'application/javascript;charset=utf-8');
           showToast('已下載 sw.js（' + SW_CACHE_NAME + '）');
+        }));
+
+        $('btnDlIcon192').addEventListener('click', safeAction(function () {
+          downloadIconPng(192, 'icon-192.png');
+        }));
+
+        $('btnDlIcon512').addEventListener('click', safeAction(function () {
+          downloadIconPng(512, 'icon-512.png');
+        }));
+
+        $('btnDlAllPwa').addEventListener('click', safeAction(function () {
+          var tasks = [
+            function () { $('btnDlIndex').click(); },
+            function () { $('btnDlManifest').click(); },
+            function () { $('btnDlSw').click(); },
+            function () { $('btnDlIcon192').click(); },
+            function () { $('btnDlIcon512').click(); }
+          ];
+          tasks.forEach(function (fn, i) {
+            setTimeout(safeAction(fn), i * 250);
+          });
+          showToast('正在依序下載全部 5 個 PWA 部署檔…');
         }));
       }));
     })();
