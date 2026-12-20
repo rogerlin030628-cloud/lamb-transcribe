@@ -10,7 +10,7 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
-  <title>小羊聽寫｜語音逐字稿精修 v1.4.3</title>
+  <title>小羊聽寫｜語音逐字稿精修 v1.4.4</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -23,9 +23,10 @@
   <style>
     html, body {
       font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: #f1f5f9;
+      background-color: #f0fdfa;
       color: #0f172a;
       overflow-x: hidden;
+      max-width: 100vw;
     }
     .safe-pb {
       padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
@@ -43,22 +44,22 @@
     }
     @keyframes pulse-dot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
+      50% { opacity: 0.35; }
     }
     .animate-pulse-dot {
       animation: pulse-dot 1.2s ease-in-out infinite;
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.right-3{right:0.75rem}.top-0{top:0px}.top-16{top:4rem}.z-30{z-index:30}.z-50{z-index:50}.z-\[60\]{z-index:60}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-56{max-height:14rem}.max-h-60{max-height:15rem}.max-h-\[85vh\]{max-height:85vh}.min-h-\[1rem\]{min-height:1rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-56{width:14rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[calc\(100\%-1\.5rem\)\]{width:calc(100% - 1.5rem)}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[100px\]{min-width:100px}.min-w-\[150px\]{min-width:150px}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-\[140px\]{max-width:140px}.max-w-lg{max-width:32rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-x-5{column-gap:1.25rem}.gap-y-2\.5{row-gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110 / var(--tw-border-opacity, 1))}.border-teal-800{--tw-border-opacity:1;border-color:rgb(17 94 89 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50\/30{background-color:rgb(255 251 235 / 0.3)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.bg-teal-800{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.bg-teal-900{--tw-bg-opacity:1;background-color:rgb(19 78 74 / var(--tw-bg-opacity, 1))}.bg-teal-950\/60{background-color:rgb(4 47 46 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-400{--tw-gradient-to:#34d399 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-24{padding-bottom:6rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-100\/90{color:rgb(204 251 241 / 0.9)}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-950{--tw-text-opacity:1;color:rgb(4 47 46 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.accent-teal-600{accent-color:#0d9488}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-50\/40:hover{background-color:rgb(240 253 250 / 0.4)}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-800:hover{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:right-5{right:1.25rem}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-16{height:4rem}.sm\:max-w-none{max-width:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:flex-col{flex-direction:column}.md\:pb-8{padding-bottom:2rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
-<body class="min-h-screen flex flex-col bg-slate-100 text-slate-900">
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.bottom-20{bottom:5rem}.left-1\/2{left:50%}.top-0{top:0px}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.z-\[70\]{z-index:70}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-56{max-height:14rem}.max-h-60{max-height:15rem}.max-h-\[90dvh\]{max-height:90dvh}.min-h-\[1rem\]{min-height:1rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-56{width:14rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.w-max{width:max-content}.min-w-0{min-width:0px}.min-w-\[140px\]{min-width:140px}.min-w-\[220px\]{min-width:220px}.min-w-\[95px\]{min-width:95px}.max-w-7xl{max-width:80rem}.max-w-\[140px\]{max-width:140px}.max-w-\[calc\(100\%-1\.5rem\)\]{max-width:calc(100% - 1.5rem)}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-x-5{column-gap:1.25rem}.gap-y-2\.5{row-gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110 / var(--tw-border-opacity, 1))}.border-teal-800{--tw-border-opacity:1;border-color:rgb(17 94 89 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50\/30{background-color:rgb(255 251 235 / 0.3)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.bg-teal-800{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.bg-teal-900{--tw-bg-opacity:1;background-color:rgb(19 78 74 / var(--tw-bg-opacity, 1))}.bg-teal-950\/60{background-color:rgb(4 47 46 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-400{--tw-gradient-to:#34d399 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-28{padding-bottom:7rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-100\/90{color:rgb(204 251 241 / 0.9)}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-950{--tw-text-opacity:1;color:rgb(4 47 46 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.accent-teal-600{accent-color:#0d9488}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-50\/40:hover{background-color:rgb(240 253 250 / 0.4)}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-800:hover{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/30:hover{background-color:rgb(255 255 255 / 0.3)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166 / var(--tw-ring-opacity, 1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-60:disabled{opacity:0.6}@media (min-width: 640px){.sm\:flex{display:flex}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-16{height:4rem}.sm\:h-6{height:1.5rem}.sm\:h-9{height:2.25rem}.sm\:w-6{width:1.5rem}.sm\:w-9{width:2.25rem}.sm\:max-w-\[260px\]{max-width:260px}.sm\:flex-1{flex:1 1 0%}.sm\:shrink-0{flex-shrink:0}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:bottom-6{bottom:1.5rem}.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:flex-col{flex-direction:column}.md\:pb-12{padding-bottom:3rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen flex flex-col bg-slate-100 text-slate-900 overflow-x-hidden">
 
-  <!-- 頂部固定導覽列（緊湊單列 + 手機不爆版） -->
+  <!-- 頂部固定導覽列（緊湊單列，適配 360px 手機不爆版） -->
   <header class="sticky top-0 z-30 bg-teal-900 text-white border-b border-teal-800 shadow-sm">
-    <div class="max-w-7xl mx-auto px-3 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-2">
+    <div class="max-w-7xl mx-auto px-3 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-2 min-w-0">
       <!-- 左側 Logo 與標題 -->
       <div class="flex items-center gap-2 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-400 flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
-          <svg viewBox="0 0 36 36" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-400 flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+          <svg viewBox="0 0 36 36" class="w-5 h-5 sm:w-6 sm:h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M10.5 18C10.5 13.858 13.858 10.5 18 10.5C22.142 10.5 25.5 13.858 25.5 18C25.5 22.142 22.142 25.5 18 25.5C13.858 25.5 10.5 22.142 10.5 18Z" fill="white" fill-opacity="0.95"></path>
             <circle cx="11" cy="14" r="3" fill="white" fill-opacity="0.85"></circle>
             <circle cx="25" cy="14" r="3" fill="white" fill-opacity="0.85"></circle>
@@ -73,9 +74,9 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-black tracking-tight truncate">小羊聽寫</h1>
-            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.3</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.4</span>
           </div>
-          <button id="btnApiStatus" type="button" class="flex items-center gap-1.5 text-[11px] text-teal-100/90 hover:text-white cursor-pointer max-w-[140px] sm:max-w-none">
+          <button id="btnApiStatus" type="button" class="flex items-center gap-1.5 text-[11px] text-teal-100/90 hover:text-white cursor-pointer max-w-[140px] sm:max-w-[260px]">
             <span id="apiDot" class="w-2 h-2 rounded-full shrink-0 bg-emerald-400"></span>
             <span id="apiStatusText" class="truncate">已就緒・gemini-3.5-flash-lite</span>
           </button>
@@ -85,17 +86,17 @@
       <!-- 右側模式切換與操作按鈕 -->
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <div class="hidden sm:inline-flex items-center bg-teal-950/60 border border-teal-700 rounded-xl p-0.5">
-          <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer bg-teal-500 text-white shadow-sm">聚會信息</button>
-          <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer text-teal-200 hover:text-white">工作會議</button>
+          <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap bg-teal-500 text-white shadow-sm">聚會信息</button>
+          <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap text-teal-200 hover:text-white">工作會議</button>
         </div>
 
-        <button id="btnOpenInstall" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-teal-800 hover:bg-teal-700 border border-teal-700 text-xs font-bold text-white cursor-pointer">
-          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        <button id="btnOpenInstall" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-teal-800 hover:bg-teal-700 border border-teal-700 text-xs font-bold text-white cursor-pointer whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           <span>安裝</span>
         </button>
 
-        <button id="btnOpenSettings" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-xs font-bold text-white shadow-sm cursor-pointer">
-          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"></path><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 010 4h-.09c-.66 0-1.25.4-1.51 1z"></path></svg>
+        <button id="btnOpenSettings" type="button" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-xs font-bold text-white shadow-sm cursor-pointer whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"></path><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 010 4h-.09c-.66 0-1.25.4-1.51 1z"></path></svg>
           <span>設定</span>
         </button>
       </div>
@@ -103,18 +104,18 @@
 
     <!-- 手機版模式切換列 -->
     <div class="sm:hidden border-t border-teal-800 bg-teal-950/60 px-3 py-1.5 flex items-center justify-between gap-2">
-      <span class="text-[11px] font-semibold text-teal-200">整理模式</span>
+      <span class="text-[11px] font-semibold text-teal-200 whitespace-nowrap">整理模式</span>
       <div class="inline-flex items-center bg-teal-900 border border-teal-700 rounded-lg p-0.5">
-        <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer bg-teal-500 text-white shadow-sm">聚會信息</button>
-        <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer text-teal-200 hover:text-white">工作會議</button>
+        <button type="button" data-mode="spiritual" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap bg-teal-500 text-white shadow-sm">聚會信息</button>
+        <button type="button" data-mode="meeting" class="mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap text-teal-200 hover:text-white">工作會議</button>
       </div>
     </div>
   </header>
 
   <!-- 主版面容器 -->
-  <div class="flex-1 w-full max-w-7xl mx-auto flex flex-col md:flex-row gap-4 p-3 sm:p-5">
+  <div class="flex-1 w-full max-w-7xl mx-auto flex flex-col md:flex-row gap-4 p-3 sm:p-5 min-w-0">
 
-    <!-- 桌機左側固定導覽欄 (w-56) -->
+    <!-- 桌機左側固定導覽欄 -->
     <aside class="hidden md:flex md:flex-col w-56 shrink-0 gap-4">
       <nav class="bg-white border border-slate-200 rounded-2xl p-2 shadow-sm space-y-1" aria-label="功能導覽">
         <button type="button" data-nav="upload" class="nav-desktop w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-bold transition cursor-pointer bg-teal-800 text-white shadow-sm">
@@ -138,7 +139,7 @@
       <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-2.5">
         <div class="flex items-center justify-between gap-2">
           <span class="text-xs font-bold text-slate-500">目前音檔狀態</span>
-          <span id="sideModeBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full border bg-teal-50 text-teal-700 border-teal-200">聚會信息</span>
+          <span id="sideModeBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full border whitespace-nowrap bg-teal-50 text-teal-700 border-teal-200">聚會信息</span>
         </div>
         <p id="sideFileName" class="text-sm font-black text-slate-900 truncate">尚未載入音檔</p>
         <div class="grid grid-cols-2 gap-2 pt-1">
@@ -158,18 +159,18 @@
       </div>
     </aside>
 
-    <!-- 主工作區（手機版預留底部導覽空間 pb-24） -->
-    <main id="mainWorkspace" class="flex-1 min-w-0 pb-24 md:pb-8 space-y-4">
+    <!-- 主工作區（手機版預留底部導覽與 Toast 空間 pb-28） -->
+    <main id="mainWorkspace" class="flex-1 min-w-0 pb-28 md:pb-12 space-y-4">
 
       <!-- 分頁 1：錄音上傳 -->
       <section id="view-upload" class="view-section space-y-4">
-        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-5">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-5 min-w-0 overflow-hidden">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <h2 class="text-lg sm:text-xl font-black text-slate-900">1. 錄音上傳與現場錄音</h2>
               <p class="text-xs sm:text-sm text-slate-500 mt-0.5">支援上傳多個音檔或現場錄製，並於前端自動切成 16kHz 單聲道 WAV 獨立送出。</p>
             </div>
-            <button id="btnLoadDemo" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold border border-slate-200 cursor-pointer shrink-0">
+            <button id="btnLoadDemo" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold border border-slate-200 cursor-pointer shrink-0 whitespace-nowrap">
               載入範例（95 分鐘）
             </button>
           </div>
@@ -189,10 +190,10 @@
               </div>
               <p id="recTimer" class="text-3xl font-mono font-black tracking-tight text-slate-800">00:00</p>
               <div class="flex items-center gap-2">
-                <button id="btnRecStart" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm cursor-pointer">
+                <button id="btnRecStart" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
                   開始錄音
                 </button>
-                <button id="btnRecStop" type="button" disabled="" class="px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed">
+                <button id="btnRecStop" type="button" disabled="" class="px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed whitespace-nowrap">
                   停止並儲存
                 </button>
               </div>
@@ -201,61 +202,61 @@
 
           <div class="space-y-2.5 pt-2 border-t border-slate-100">
             <div class="flex items-center justify-between">
-              <h3 class="text-sm font-black text-slate-900">已載入語音檔清單</h3>
+              <h3 class="text-sm font-black text-slate-900">已載入語音檔清單 / 切換器</h3>
               <span id="audioFilesCount" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">0 個檔案</span>
             </div>
             <div id="audioFilesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div class="col-span-full text-center py-6 text-xs text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl">尚未載入任何語音檔，請上傳檔案、現場錄音或點擊「載入範例（95 分鐘）」。</div></div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-slate-100">
-            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 min-w-0">
               <label for="segmentMinutes" class="block text-[11px] font-bold text-slate-500 mb-1">每段切片長度</label>
-              <select id="segmentMinutes" class="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <select id="segmentMinutes" class="w-full max-w-full min-w-0 bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
                 <option value="10">10 分鐘（最穩）</option>
                 <option value="15" selected="">15 分鐘（推薦預設）</option>
                 <option value="30">30 分鐘（舊版）</option>
               </select>
             </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 min-w-0">
               <label for="overlapSeconds" class="block text-[11px] font-bold text-slate-500 mb-1">重疊緩衝（秒）</label>
               <input id="overlapSeconds" type="number" min="0" max="60" value="15" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
             </div>
             <div class="flex items-end">
-              <button id="btnApplyReslice" type="button" class="w-full py-2.5 px-3 rounded-xl text-xs font-bold bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 cursor-pointer">
+              <button id="btnApplyReslice" type="button" class="w-full py-2.5 px-3 rounded-xl text-xs font-bold bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 cursor-pointer whitespace-nowrap">
                 套用並重新切片
               </button>
             </div>
             <div class="flex items-end">
-              <button id="btnGoSegments" type="button" class="w-full py-2.5 px-4 rounded-xl text-sm font-bold bg-slate-900 hover:bg-slate-800 text-white cursor-pointer">
+              <button id="btnGoSegments" type="button" class="w-full py-2.5 px-4 rounded-xl text-sm font-bold bg-slate-900 hover:bg-slate-800 text-white cursor-pointer whitespace-nowrap">
                 前往分段清單 →
               </button>
             </div>
           </div>
           <p class="text-[11px] text-slate-500">
-            建議採用 <strong>10～15 分鐘</strong> 切片搭配 <strong>Temperature = 0</strong>，可顯著降低長音檔漏轉、自動摘要或重複迴圈的機率。
+            建議採用 <strong>10～15 分鐘</strong> 切片搭配 <strong>Temperature = 0</strong>；階段二精修會自動依段落切分成 <strong>≤ 1,800 字</strong> 分批送出，避免長段落被過度刪減。
           </p>
         </div>
       </section>
 
       <!-- 分頁 2：分段清單 -->
       <section id="view-segments" class="view-section hidden space-y-4">
-        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 min-w-0 overflow-hidden">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <h2 class="text-lg sm:text-xl font-black text-slate-900">2. 分段清單與批次處理</h2>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">每段會獨立執行真實切片並呼叫 Gemini API，字數合理區間依中文 150～320 字/分鐘估算。</p>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">每段會獨立切片轉錄；字數合理區間依中文 150～320 字/分鐘估算。</p>
             </div>
             <div class="flex flex-wrap gap-2">
-              <button id="btnBatchRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer">
-                批次產出原始逐字稿
+              <button id="btnBatchRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
+                一鍵產出全部原始稿
               </button>
-              <button id="btnBatchRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer">
+              <button id="btnBatchRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
                 ✨ 一鍵精修全部段落
               </button>
             </div>
           </div>
 
-          <div class="grid grid-cols-3 gap-3">
+          <div class="grid grid-cols-3 gap-2 sm:gap-3">
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
               <p class="text-[11px] font-bold text-slate-500">總段數</p>
               <p id="statTotalSegs" class="text-lg font-black text-slate-900 mt-0.5">0</p>
@@ -276,11 +277,11 @@
 
       <!-- 分頁 3：單段逐字稿 -->
       <section id="view-editor" class="view-section hidden space-y-4">
-        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 min-w-0 overflow-hidden">
           <div class="space-y-2">
             <div class="flex items-center justify-between gap-2">
               <h2 class="text-lg sm:text-xl font-black text-slate-900">3. 單段逐字稿工作區</h2>
-              <span id="singleStatusPill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">待處理</span>
+              <span id="singleStatusPill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 whitespace-nowrap">待處理</span>
             </div>
             <div id="segmentPillBar" class="flex items-center gap-1.5 overflow-x-auto pb-1 custom-scroll"><span class="text-xs text-slate-400">尚無分段</span></div>
           </div>
@@ -291,7 +292,7 @@
                 <span id="singleRange" class="font-mono font-bold bg-white border border-slate-200 text-slate-800 px-2.5 py-1 rounded-lg">00:00 – 15:00</span>
                 <span id="singleDuration" class="text-slate-500 font-semibold">15 分鐘</span>
               </div>
-              <button id="btnPrepareSliceAudio" type="button" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 cursor-pointer">
+              <button id="btnPrepareSliceAudio" type="button" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 cursor-pointer whitespace-nowrap">
                 載入本段切片試聽
               </button>
             </div>
@@ -300,7 +301,7 @@
           </div>
 
           <!-- 階段一：原始逐字稿 -->
-          <div class="border border-slate-200 rounded-2xl p-4 space-y-3 bg-white">
+          <div class="border border-slate-200 rounded-2xl p-4 space-y-3 bg-white min-w-0">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
               <div>
                 <h3 class="text-sm font-black text-slate-900">階段一：原始逐字稿（faithful raw）</h3>
@@ -311,10 +312,10 @@
                 </div>
               </div>
               <div class="flex flex-wrap gap-2">
-                <button id="btnSegTranscribeRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer">
+                <button id="btnSegTranscribeRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
                   產出原始逐字稿
                 </button>
-                <button id="btnSegScanDup" type="button" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-bold cursor-pointer">
+                <button id="btnSegScanDup" type="button" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-bold cursor-pointer whitespace-nowrap">
                   偵測重複句
                 </button>
               </div>
@@ -326,50 +327,75 @@
             <textarea id="rawTextarea" rows="8" placeholder="點擊上方「產出原始逐字稿」或直接在此貼上文字..." class="w-full rounded-xl border border-slate-200 bg-slate-50 focus:bg-white p-3.5 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
           </div>
 
-          <!-- 階段二：精修逐字稿 -->
-          <div class="border border-amber-200 rounded-2xl p-4 space-y-3 bg-amber-50/30">
+          <!-- 階段二：精修逐字稿（逐字不濃縮） -->
+          <div class="border border-amber-200 rounded-2xl p-4 space-y-3 bg-amber-50/30 min-w-0">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <div>
-                <h3 class="text-sm font-black text-slate-900">階段二：精修逐字稿（套用主恢復用語與規則）</h3>
-                <p class="text-[11px] text-slate-500 mt-0.5">確認階段一原始稿完整後，再執行精修去除贅字、加上標題並統一屬靈用詞（temperature: 0.2）。</p>
+              <div class="min-w-0">
+                <h3 class="text-sm font-black text-slate-900">階段二：精修逐字稿（逐字不濃縮）</h3>
+                <p class="text-[11px] text-slate-600 mt-0.5">只做標點分段、去口頭禪與套用主恢復用語，<strong>嚴禁摘要或刪除論述</strong>。超過 2,000 字自動分批（≤1,800 字/批）精修。</p>
               </div>
-              <div class="flex flex-wrap gap-2">
-                <button id="btnSegRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer">
+              <div class="flex flex-wrap gap-2 shrink-0">
+                <button id="btnSegRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
                   ✨ 決定精修
                 </button>
-                <button id="btnSegReplace" type="button" class="px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold cursor-pointer">
+                <button id="btnSegReplace" type="button" class="px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold cursor-pointer whitespace-nowrap">
                   套用硬性替換
                 </button>
               </div>
             </div>
-            <div class="text-xs text-slate-600"><span id="refinedWordCount" class="font-bold">0 字</span></div>
-            <textarea id="refinedTextarea" rows="8" placeholder="尚未精修。點擊「決定精修」即可由階段一原始稿產生精修版..." class="w-full rounded-xl border border-amber-200 bg-white p-3.5 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="refinedWordCount" class="font-bold text-slate-700">0 字</span>
+                <span id="retentionBadge" class="hidden text-[11px] font-bold px-2 py-0.5 rounded-full"></span>
+                <span id="refineProgressText" class="text-[11px] font-bold text-amber-700"></span>
+              </div>
+              <label class="inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-700 cursor-pointer select-none">
+                <input id="optKeepTimeAnchorRefine" type="checkbox" checked="" class="w-3.5 h-3.5 rounded accent-teal-600">
+                <span>精修時保留 [MM:SS] 時間錨點</span>
+              </label>
+            </div>
+
+            <!-- 過度刪減紅色警告橫幅 -->
+            <div id="retentionWarningBanner" class="hidden rounded-xl p-3.5 border border-rose-300 bg-rose-50 text-rose-900 text-xs space-y-2.5">
+              <p id="retentionWarningText" class="font-bold leading-relaxed"></p>
+              <div class="flex flex-wrap gap-2">
+                <button id="btnRestoreRawToRefined" type="button" class="px-3 py-1.5 rounded-lg bg-white hover:bg-rose-100 border border-rose-300 text-rose-800 font-bold cursor-pointer whitespace-nowrap">
+                  複製/還原原始稿
+                </button>
+                <button id="btnRetryStrictRefine" type="button" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-bold cursor-pointer whitespace-nowrap">
+                  嚴格不刪減分批重試（≤1,200字/批）
+                </button>
+              </div>
+            </div>
+
+            <textarea id="refinedTextarea" rows="8" placeholder="尚未精修。點擊「決定精修」即可由階段一原始稿逐句精修（絕不覆蓋原始稿）..." class="w-full rounded-xl border border-amber-200 bg-white p-3.5 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
           </div>
         </div>
       </section>
 
       <!-- 分頁 4：完整合併稿 -->
       <section id="view-merged" class="view-section hidden space-y-4">
-        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 min-w-0 overflow-hidden">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <h2 class="text-lg sm:text-xl font-black text-slate-900">4. 完整合併逐字稿</h2>
               <p class="text-xs sm:text-sm text-slate-500 mt-0.5">自動串接所有分段內容，並可套用智慧去重與硬性替換規則。</p>
             </div>
             <div class="flex flex-wrap gap-2">
-              <button id="btnCopyMerged" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">
+              <button id="btnCopyMerged" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap">
                 複製完整 Markdown
               </button>
-              <button id="btnDownloadMerged" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer">
+              <button id="btnDownloadMerged" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap">
                 下載 .txt
               </button>
             </div>
           </div>
 
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs font-bold text-slate-700">
-            <select id="mergeSourceMode" class="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold">
-              <option value="refinedFirst">優先使用精修稿（無則用原始稿）</option>
-              <option value="rawOnly">僅合併原始稿</option>
+            <select id="mergeSourceMode" class="bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold max-w-full">
+              <option value="refinedFirst">優先採用精修稿（無則用原始稿）</option>
+              <option value="rawOnly">全部改用原始稿</option>
             </select>
             <label class="inline-flex items-center gap-1.5 cursor-pointer">
               <input id="optKeepHeaders" type="checkbox" checked="" class="w-4 h-4 rounded accent-teal-600">
@@ -400,20 +426,20 @@
 
       <!-- 分頁 5：整場總結 -->
       <section id="view-summary" class="view-section hidden space-y-4">
-        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 min-w-0 overflow-hidden">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <h2 class="text-lg sm:text-xl font-black text-slate-900">5. 整場總結</h2>
               <p id="summaryModeDesc" class="text-xs sm:text-sm text-slate-500 mt-0.5">目前模式：聚會信息與負擔傳輸（產出 800～1,500 字總覽 + 每日屬靈實行重點）</p>
             </div>
             <div class="flex flex-wrap gap-2">
-              <button id="btnGenSummary" type="button" class="px-4 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer">
+              <button id="btnGenSummary" type="button" class="px-4 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
                 ✨ 產生整場總結
               </button>
-              <button id="btnCopySummary" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">
+              <button id="btnCopySummary" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap">
                 複製總結
               </button>
-              <button id="btnDownloadSummary" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-xs font-bold cursor-pointer">
+              <button id="btnDownloadSummary" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-xs font-bold cursor-pointer whitespace-nowrap">
                 下載 .txt
               </button>
             </div>
@@ -421,19 +447,26 @@
 
           <textarea id="summaryTextarea" rows="14" placeholder="請先完成分段轉錄並點擊「產生整場總結」..." class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-4 text-sm leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
 
-          <!-- 可編輯的 System Instruction 預覽 -->
-          <details class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs">
-            <summary class="font-black text-slate-800 cursor-pointer select-none">檢視目前模式 System Instruction 預覽</summary>
-            <pre id="systemPromptPreview" class="mt-2.5 whitespace-pre-wrap text-[11px] leading-relaxed text-slate-600 font-mono bg-white border border-slate-200 rounded-xl p-3 max-h-60 overflow-y-auto custom-scroll">你是一位熟悉主恢復（The Lord's Recovery）用語、恢復本聖經及職事書報措辭的「屬靈文字編輯與專案會議秘書」。請嚴格遵照以下規則精修逐字稿：
-1. 語言與格式：一律使用繁體中文，加上清楚的標題與分段。
-2. 講員標記：辨識並標記講員／發言者。
-3. 去蕪存菁：去除無意義的口頭禪、贅字，保留講員原本語氣與重點。
-4. 不確定標記：音質不清處標註 [?? 疑似內容]，請勿猜測編造。
-5. 分段收尾：在最後標註本段結束時間戳記（格式：[結束時間 MM:SS]）。
+          <!-- 三種獨立 Prompt 預覽 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2.5 text-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-black text-slate-800">檢視目前使用的 System Prompt（三階段完全獨立）</span>
+              <div class="inline-flex bg-white border border-slate-200 rounded-lg p-0.5">
+                <button type="button" data-prompt-tab="raw" class="prompt-tab-btn px-2.5 py-1 rounded-md text-[11px] font-bold cursor-pointer text-slate-600 hover:bg-slate-100">階段一原始</button>
+                <button type="button" data-prompt-tab="refine" class="prompt-tab-btn px-2.5 py-1 rounded-md text-[11px] font-bold cursor-pointer bg-teal-700 text-white">階段二精修</button>
+                <button type="button" data-prompt-tab="summary" class="prompt-tab-btn px-2.5 py-1 rounded-md text-[11px] font-bold cursor-pointer text-slate-600 hover:bg-slate-100">整場總結</button>
+              </div>
+            </div>
+            <pre id="systemPromptPreview" class="whitespace-pre-wrap text-[11px] leading-relaxed text-slate-600 font-mono bg-white border border-slate-200 rounded-xl p-3 max-h-60 overflow-y-auto custom-scroll">你是一位熟悉主恢復（The Lord's Recovery）用語、恢復本聖經及職事書報措辭的「逐字稿精修編輯」。
+1. 逐句精修、嚴禁摘要：本任務是「逐字逐句編輯單段逐字稿」，嚴禁摘要、濃縮、概括、刪除舉例／見證／經文引用／論述細節或合併成大綱。
+2. 保留篇幅：請保留原文約 85%～100% 的實質內容與字數，僅移除無意義口頭禪（如「嗯、啊、那個、呃、就是說」）、明顯結巴重複詞與環境雜音。
+3. 語言與排版：一律使用繁體中文，加上清楚的標點符號、分段與講員／發言者標記。
+4. 強制用字統一：所有「做」統一改為「作」；綱要中的「終點」或「重點」統一改為「中點」；經文與屬靈術語對齊恢復本聖經及職事書報。
+5. 不確定標記：若有不確定或聽不清之處，保留 [?? 疑似內容]，禁止自行刪除整句。
+6. 直接輸出精修後正文，不要加上任何開場白、結語或說明。
 
-【總結模式：聚會信息與負擔傳輸】
-產出 800～1,500 字的內容總覽，並條列出「每日屬靈實行重點」。</pre>
-          </details>
+【保留時間錨點】請保留原文中的 [MM:SS] 時間錨點，避免漏段。</pre>
+          </div>
         </div>
       </section>
 
@@ -461,79 +494,89 @@
     </div>
   </nav>
 
-  <!-- 全域非阻塞 Toast 通知 -->
-  <div id="toastContainer" class="fixed top-16 right-3 sm:right-5 z-[60] flex flex-col gap-2 max-w-xs w-[calc(100%-1.5rem)] pointer-events-none"><div class="bg-teal-900 text-white px-3.5 py-2.5 rounded-xl shadow-lg text-xs font-bold leading-snug pointer-events-auto transition-opacity duration-300">正在依序下載全部 5 個 PWA 部署檔…</div></div>
+  <!-- 單一底部非阻塞 Toast（不遮擋頂部導覽列與 Modal 關閉鈕，支援點擊關閉） -->
+  <div id="toast" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-[70] max-w-[calc(100%-1.5rem)] w-max min-w-[220px] px-4 py-2.5 rounded-2xl shadow-xl text-xs font-bold text-white flex items-center justify-between gap-3 cursor-pointer transition-opacity duration-200 bg-teal-900" style="display: flex;" role="status" aria-live="polite">
+    <span id="toastText" class="leading-snug">下載中 1/5：index.html</span>
+    <button id="toastCloseBtn" type="button" class="shrink-0 w-5 h-5 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center text-xs font-black leading-none cursor-pointer" aria-label="關閉提示">×</button>
+  </div>
 
   <!-- ========================================================= -->
-  <!-- 嚴格隔離的 Modal（位於 <main> 之外，雙重隱藏） -->
+  <!-- 嚴格隔離的 Modal（位於 <body> 最底層、完全獨立於 <main>） -->
   <!-- ========================================================= -->
 
   <!-- 設定視窗 (#settingsModal) -->
-  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
-    <div class="bg-white w-full max-w-2xl max-h-[85vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
-      <div class="px-5 py-4 border-b border-slate-100 flex items-start justify-between gap-3 shrink-0">
-        <div>
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm items-center justify-center p-3 sm:p-5" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="bg-white w-full max-w-lg max-h-[90dvh] rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden overflow-x-hidden">
+      <div class="sticky top-0 z-10 bg-white px-4 sm:px-5 py-3.5 border-b border-slate-100 flex items-start justify-between gap-3 shrink-0">
+        <div class="min-w-0">
           <div class="flex items-center gap-2">
-            <h3 id="settingsModalTitle" class="text-base sm:text-lg font-black text-slate-900">小羊聽寫｜設定與精修規則</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">v1.4.3</span>
+            <h3 id="settingsModalTitle" class="text-base font-black text-slate-900 truncate">設定與精修規則</h3>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.4</span>
           </div>
-          <p class="text-[11px] text-slate-500 mt-0.5">更新日期：2026-12-19｜API Key 僅儲存在本機瀏覽器 localStorage</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">2026-12-19｜API Key 僅存於本機 localStorage</p>
         </div>
-        <button id="btnCloseSettings" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer shrink-0">✕</button>
+        <button id="btnCloseSettings" type="button" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-base font-bold cursor-pointer shrink-0 flex items-center justify-center" aria-label="關閉設定視窗">×</button>
       </div>
 
-      <div class="p-5 overflow-y-auto custom-scroll space-y-5 flex-1">
+      <div class="p-4 sm:p-5 overflow-y-auto overflow-x-hidden custom-scroll space-y-4 flex-1 min-w-0">
         <!-- Gemini API 設定 -->
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4 space-y-3 min-w-0 overflow-hidden">
           <h4 class="text-sm font-black text-slate-900">Gemini API 連線與模型</h4>
-          <div>
+          <div class="min-w-0">
             <label for="apiKeyInput" class="block text-xs font-bold text-slate-600 mb-1">Gemini API Key</label>
-            <div class="flex gap-2">
-              <input id="apiKeyInput" type="password" placeholder="AIza..." autocomplete="off" class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-teal-500">
-              <button id="btnToggleKey" type="button" class="px-3 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer shrink-0">顯示</button>
-              <button id="btnTestApi" type="button" class="px-3 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer shrink-0">測試連線</button>
+            <div class="flex flex-col gap-2 sm:flex-row sm:items-center min-w-0">
+              <input id="apiKeyInput" type="password" placeholder="AIza..." autocomplete="off" class="w-full sm:flex-1 min-w-0 px-3 py-2.5 text-sm font-mono bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <div class="grid grid-cols-2 gap-2 sm:flex sm:shrink-0">
+                <button id="btnToggleKey" type="button" class="px-3 py-2 text-sm font-medium rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 whitespace-nowrap cursor-pointer">顯示</button>
+                <button id="btnTestApi" type="button" class="px-3 py-2 text-sm font-semibold rounded-xl bg-teal-700 hover:bg-teal-800 text-white whitespace-nowrap cursor-pointer">測試連線</button>
+              </div>
             </div>
-            <p id="apiTestResult" class="text-xs mt-1.5 min-h-[1rem]"></p>
+            <p id="apiTestResult" class="text-xs mt-1.5 min-h-[1rem] break-words"></p>
           </div>
 
-          <div>
+          <div class="min-w-0">
             <label for="modelSelect" class="block text-xs font-bold text-slate-600 mb-1">模型選擇（已移除舊版 2.0 / 2.5）</label>
-            <select id="modelSelect" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
-              <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite（預設・最快最穩）</option>
-              <option value="gemini-3.8-flash">gemini-3.8-flash（均衡主力）</option>
-              <option value="gemini-4-hydrogen">gemini-4-hydrogen（新版多模態主力）</option>
+            <select id="modelSelect" class="w-full max-w-full min-w-0 truncate bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite（預設・最快最省）</option>
+              <option value="gemini-3.8-flash">gemini-3.8-flash（均衡主力・免費層）</option>
+              <option value="gemini-4-hydrogen">gemini-4-hydrogen（Gemini 4・免費層）</option>
               <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite（備援）</option>
-              <option value="gemini-3.1-pro-preview">gemini-3.1-pro-preview（進階總結）</option>
-              <option value="gemini-4-neon">gemini-4-neon（高強度分析）</option>
-              <option value="gemini-4-carbon">gemini-4-carbon（最強推理）</option>
-              <option value="gemini-transcribe-1">gemini-transcribe-1（專用轉錄）</option>
+              <option value="gemini-3.1-pro-preview">gemini-3.1-pro-preview（付費・長文總結）</option>
+              <option value="gemini-4-neon">gemini-4-neon（付費・高強度）</option>
+              <option value="gemini-4-carbon">gemini-4-carbon（付費・旗艦推理）</option>
+              <option value="gemini-transcribe-1">gemini-transcribe-1（專用轉錄・純文字自動回退3.5）</option>
             </select>
-            <p class="text-[11px] text-slate-500 mt-1">若選用 <code>gemini-transcribe-1</code>，純文字精修與整場總結會自動回退使用 <code>gemini-3.5-flash-lite</code>。</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200">
-            <div>
+            <div class="min-w-0">
               <label for="rawTempInput" class="block text-xs font-bold text-slate-600 mb-1">階段一 Temperature（建議 0）</label>
               <input id="rawTempInput" type="number" min="0" max="1" step="0.05" value="0" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
-              <p class="text-[10px] text-slate-500 mt-1">maxOutputTokens 固定 32768；階段二固定 0.2。</p>
+              <p class="text-[10px] text-slate-500 mt-1">階段二精修自動分批 ≤1,800 字，鎖定 temp 0.1。</p>
             </div>
-            <div class="flex items-center">
+            <div class="flex items-center min-w-0">
               <label class="inline-flex items-start gap-2 cursor-pointer select-none text-xs font-bold text-slate-700">
-                <input id="optTimeAnchor" type="checkbox" checked="" class="w-4 h-4 mt-0.5 rounded accent-teal-600">
-                <span>每 2 分鐘插入 <code>[MM:SS]</code> 時間錨點<span class="block text-[10px] font-normal text-slate-500 mt-0.5">強迫對齊音檔進度，降低漏轉與摘要機率。</span></span>
+                <input id="optTimeAnchor" type="checkbox" checked="" class="w-4 h-4 mt-0.5 rounded accent-teal-600 shrink-0">
+                <span>每 2 分鐘插入 <code>[MM:SS]</code> 時間錨點<span class="block text-[10px] font-normal text-slate-500 mt-0.5">強迫對齊音檔進度，降低漏轉機率。</span></span>
               </label>
             </div>
           </div>
         </div>
 
-        <!-- 基礎精修規則 -->
-        <div class="space-y-2">
-          <label for="baseRulesInput" class="block text-sm font-black text-slate-900">系統精修規則（System Instruction）</label>
-          <textarea id="baseRulesInput" rows="6" class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-3 text-xs leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+        <!-- 階段二精修規則（獨立於總結） -->
+        <div class="space-y-2 min-w-0">
+          <label for="refineRulesInput" class="block text-sm font-black text-slate-900">階段二「精修規則」（嚴禁包含總結指示）</label>
+          <textarea id="refineRulesInput" rows="5" class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-3 text-xs leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+        </div>
+
+        <!-- 分頁 5 總結規則（獨立於精修） -->
+        <div class="space-y-2 min-w-0">
+          <label for="summaryRulesInput" class="block text-sm font-black text-slate-900">分頁 5「整場總結規則」（僅用於整場總結）</label>
+          <textarea id="summaryRulesInput" rows="3" class="w-full rounded-2xl border border-slate-200 bg-slate-50 focus:bg-white p-3 text-xs leading-relaxed text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
         </div>
 
         <!-- 硬性替換清單（緊湊標籤雲） -->
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4 space-y-3 min-w-0 overflow-hidden">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <h4 class="text-sm font-black text-slate-900">硬性替換清單</h4>
@@ -550,17 +593,17 @@
           </div>
 
           <div class="flex flex-wrap gap-2">
-            <input id="replaceFromInput" type="text" placeholder="原詞（例如：做）" class="flex-1 min-w-[100px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+            <input id="replaceFromInput" type="text" placeholder="原詞（例如：做）" class="flex-1 min-w-[95px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
             <span class="self-center text-slate-400 font-bold">→</span>
-            <input id="replaceToInput" type="text" placeholder="改為（例如：作）" class="flex-1 min-w-[100px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
-            <button id="btnAddReplace" type="button" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">新增/更新</button>
+            <input id="replaceToInput" type="text" placeholder="改為（例如：作）" class="flex-1 min-w-[95px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+            <button id="btnAddReplace" type="button" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap">新增/更新</button>
           </div>
 
           <div class="flex flex-wrap items-center gap-2">
-            <input id="replaceSearchInput" type="text" placeholder="搜尋已加入的替換詞..." class="flex-1 min-w-[150px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+            <input id="replaceSearchInput" type="text" placeholder="搜尋已加入的替換詞..." class="flex-1 min-w-[140px] bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
             <select id="importReplaceMode" class="bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs font-bold text-slate-700">
-              <option value="merge">匯入時：合併</option>
-              <option value="overwrite">匯入時：覆蓋全部</option>
+              <option value="merge">匯入：合併</option>
+              <option value="overwrite">匯入：覆蓋全部</option>
             </select>
           </div>
 
@@ -577,52 +620,60 @@
         </div>
 
         <!-- 專案備份與還原 -->
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p class="text-xs font-black text-slate-900">專案備份與還原（.json）</p>
-            <p class="text-[11px] text-slate-500">含版本號 v1.4.3、所有分段逐字稿、總結與規則設定（不含 API Key）。</p>
+            <p class="text-[11px] text-slate-500">含版本號 v1.4.4、所有分段逐字稿、總結與規則（不含 API Key）。</p>
           </div>
           <div class="flex gap-2">
-            <button id="btnBackupProject" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer">匯出備份</button>
-            <label for="restoreProjectInput" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">
+            <button id="btnBackupProject" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer whitespace-nowrap">匯出備份</button>
+            <label for="restoreProjectInput" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap">
               還原備份
               <input id="restoreProjectInput" type="file" accept=".json" class="hidden">
             </label>
           </div>
+        </div>
+
+        <!-- 版本與更新紀錄 -->
+        <div class="bg-teal-50/70 border border-teal-200 rounded-2xl p-3.5 text-xs text-teal-950 space-y-1">
+          <p class="font-black">小羊聽寫 v1.4.4（2026-12-19）</p>
+          <p>• 分離「階段二精修」與「整場總結」提示詞，新增自動分批（≤1,800 字）與字數保留率警示。</p>
+          <p>• Toast 移至底部並支援自動消失與點擊關閉。</p>
+          <p>• 修復設定視窗手機版「測試連線」按鈕溢出，且安裝視窗不再於啟動時自動彈出。</p>
         </div>
       </div>
     </div>
   </div>
 
   <!-- 安裝視窗 (#installModal) -->
-  <div id="installModal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5" style="display: flex;" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
-    <div class="bg-white w-full max-w-lg max-h-[85vh] rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
-      <div class="px-5 py-4 border-b border-slate-100 flex items-start justify-between gap-3 shrink-0">
-        <div>
+  <div id="installModal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm items-center justify-center p-3 sm:p-5" style="display: flex;" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="bg-white w-full max-w-lg max-h-[90dvh] rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden overflow-x-hidden">
+      <div class="sticky top-0 z-10 bg-white px-4 sm:px-5 py-3.5 border-b border-slate-100 flex items-start justify-between gap-3 shrink-0">
+        <div class="min-w-0">
           <div class="flex items-center gap-2">
-            <h3 id="installModalTitle" class="text-base sm:text-lg font-black text-slate-900">安裝「小羊聽寫」</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">v1.4.3</span>
+            <h3 id="installModalTitle" class="text-base font-black text-slate-900 truncate">安裝「小羊聽寫」</h3>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.4</span>
           </div>
           <p class="text-[11px] text-slate-500 mt-0.5">GitHub Pages 部署名：<code>lamb-transcribe</code>（正式靜態 PWA）</p>
         </div>
-        <button id="btnCloseInstall" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer shrink-0">✕</button>
+        <button id="btnCloseInstall" type="button" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-base font-bold cursor-pointer shrink-0 flex items-center justify-center" aria-label="關閉安裝視窗">×</button>
       </div>
 
-      <div class="p-5 overflow-y-auto custom-scroll space-y-4 text-xs leading-relaxed text-slate-700">
+      <div class="p-4 sm:p-5 overflow-y-auto overflow-x-hidden custom-scroll space-y-4 text-xs leading-relaxed text-slate-700">
         <button id="btnNativeInstall" type="button" class="hidden w-full py-3 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-black shadow-sm cursor-pointer">
           立即安裝「小羊聽寫」到手機
         </button>
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-          <p class="font-black text-slate-900">v1.4.3 修復重點（2026-12-19）</p>
-          <p>• 補齊 Tailwind CSS 載入與完整 JavaScript 轉錄／精修函式，確保所有介面與按鈕 100% 正常運作。</p>
-          <p>• 使用正式靜態 <code>./manifest.json</code> 與實體 PNG 圖示，相容 Android Chrome WebAPK 安裝。</p>
-          <p>• 完整保留 15 分鐘切片、Stage 1 鎖定 temperature: 0、2 分鐘時間錨點與字數異常偵測。</p>
+          <p class="font-black text-slate-900">v1.4.4 修復重點（2026-12-19）</p>
+          <p>• 修復精修過度刪減：分離精修與總結 Prompt、自動分批（≤1,800 字）並加上保留率警告橫幅。</p>
+          <p>• 修復底部 Toast 提示卡住與手機版「測試連線」按鈕溢出。</p>
+          <p>• 安裝視窗僅在點擊「安裝」時開啟，不再於每次開啟 App 自動彈出。</p>
         </div>
 
         <div class="space-y-2.5">
           <p class="font-black text-slate-900">一鍵下載 GitHub Pages 靜態部署檔（共 5 檔）</p>
-          <button id="btnDlAllPwa" type="button" class="w-full py-2.5 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-black shadow-sm cursor-pointer">
+          <button id="btnDlAllPwa" type="button" class="w-full py-2.5 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-black shadow-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed" disabled="">
             ⬇ 全部下載（5 個檔案）
           </button>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -638,7 +689,7 @@
           <p class="font-black text-teal-950">GitHub Pages 3 步驟上傳提醒</p>
           <p><strong>1. 上傳全部 5 檔到倉庫根目錄</strong>：確認 <code>index.html</code>、<code>manifest.json</code>、<code>sw.js</code>、<code>icon-192.png</code>、<code>icon-512.png</code> 都在 <code>lamb-transcribe</code> 最外層。</p>
           <p><strong>2. 等待部署綠燈</strong>：開啟 Settings → Pages（Branch: <code>main</code> / <code>/(root)</code>），等待 1～2 分鐘。</p>
-          <p><strong>3. Android Chrome 安裝</strong>：用 Chrome 開啟 <code>https://&lt;你的帳號&gt;.github.io/lamb-transcribe/</code>，點擊「立即安裝」或右上角 ⋮ →「安裝應用程式」。</p>
+          <p><strong>3. Android Chrome 安裝</strong>：用 Chrome 開啟 <code>https://&lt;你的帳號&gt;.github.io/lamb-transcribe/</code>，點擊「安裝」或右上角 ⋮ →「安裝應用程式」。</p>
         </div>
       </div>
     </div>
@@ -651,10 +702,10 @@
     (function () {
       'use strict';
 
-      var APP_VERSION = 'v1.4.3';
+      var APP_VERSION = 'v1.4.4';
       var BUILD_DATE = '2026-12-19';
-      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.3';
-      var STORAGE_KEY = 'lamb_transcribe_v143';
+      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.4';
+      var STORAGE_KEY = 'lamb_transcribe_v144';
       var API_KEY_STORAGE = 'stt_app_gemini_api_key';
       var MODEL_STORAGE = 'stt_app_gemini_model';
       var RAW_TEMP_STORAGE = 'stt_app_raw_temperature';
@@ -673,14 +724,22 @@
       ];
       var VIEWS = ['upload', 'segments', 'editor', 'merged', 'summary'];
 
-      var DEFAULT_BASE_RULES = [
-        '你是一位熟悉主恢復（The Lord\'s Recovery）用語、恢復本聖經及職事書報措辭的「屬靈文字編輯與專案會議秘書」。',
-        '1. 語言與格式：一律使用繁體中文，加上清楚的標題與分段。',
-        '2. 講員標記：辨識並標記講員／發言者。',
-        '3. 去蕪存菁：去除無意義的口頭禪、贅字與環境雜音，但保留講員原本的語氣與重點。',
+      // 階段二精修規則（嚴格不含「整場總結」字眼）
+      var DEFAULT_REFINE_RULES = [
+        '你是一位熟悉主恢復（The Lord\'s Recovery）用語、恢復本聖經及職事書報措辭的「逐字稿精修編輯」。',
+        '1. 逐句精修、嚴禁摘要：本任務是「逐字逐句編輯單段逐字稿」，嚴禁摘要、濃縮、概括、刪除舉例／見證／經文引用／論述細節或合併成大綱。',
+        '2. 保留篇幅：請保留原文約 85%～100% 的實質內容與字數，僅移除無意義口頭禪（如「嗯、啊、那個、呃、就是說」）、明顯結巴重複詞與環境雜音。',
+        '3. 語言與排版：一律使用繁體中文，加上清楚的標點符號、分段與講員／發言者標記。',
         '4. 強制用字統一：所有「做」統一改為「作」；綱要中的「終點」或「重點」統一改為「中點」；經文與屬靈術語對齊恢復本聖經及職事書報。',
-        '5. 不確定標記：音質不清或聽不確定的字句請標註 [?? 疑似內容]，切勿編造。',
-        '6. 直接輸出正文，不要加上額外的開場白、結語或規則覆述。'
+        '5. 不確定標記：若有不確定或聽不清之處，保留 [?? 疑似內容]，禁止自行刪除整句。',
+        '6. 直接輸出精修後正文，不要加上任何開場白、結語或說明。'
+      ].join('\n');
+
+      // 分頁 5 整場總結規則（與階段二完全分離）
+      var DEFAULT_SUMMARY_RULES = [
+        '請根據完整逐字稿進行歸納整理，直接輸出繁體中文 Markdown。',
+        '聚會信息模式：產出 800～1,500 字的內容總覽，並條列出「每日屬靈實行重點」。',
+        '工作會議模式：整理結構化會議紀錄：1. 決議事項 2. 待辦事項 3. 待確認議題。'
       ].join('\n');
 
       var DEFAULT_REPLACE_RULES = [
@@ -692,11 +751,14 @@
       var state = {
         mode: 'spiritual',
         activeView: 'upload',
+        activePromptTab: 'refine',
         segmentMinutes: 15,
         overlapSeconds: 15,
         enableTimeAnchor: true,
+        keepTimeAnchorRefine: true,
         rawTemperature: 0,
-        baseRules: DEFAULT_BASE_RULES,
+        refineRules: DEFAULT_REFINE_RULES,
+        summaryRules: DEFAULT_SUMMARY_RULES,
         replaceRules: DEFAULT_REPLACE_RULES.slice(),
         activeAudioId: '',
         audioFiles: [],
@@ -712,6 +774,7 @@
       var recordChunks = [];
       var recordSeconds = 0;
       var recordTimerInterval = null;
+      var toastTimer = null;
 
       function $(id) {
         return document.getElementById(id);
@@ -726,23 +789,41 @@
           .replace(/'/g, '&#39;');
       }
 
-      function showToast(msg, type) {
+      // 單一底部 Toast，永遠清除舊計時器並保證自動隱藏
+      function hideToast() {
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+          toastTimer = null;
+        }
+        var el = $('toast');
+        if (!el) return;
+        el.classList.add('hidden');
+        el.style.display = 'none';
+      }
+
+      function showToast(message, type, durationMs) {
         try {
-          var box = $('toastContainer');
-          if (!box) return;
-          var el = document.createElement('div');
-          var color = type === 'error'
-            ? 'bg-rose-600 text-white'
-            : (type === 'warn' ? 'bg-amber-600 text-white' : 'bg-teal-900 text-white');
-          el.className = color + ' px-3.5 py-2.5 rounded-xl shadow-lg text-xs font-bold leading-snug pointer-events-auto transition-opacity duration-300';
-          el.textContent = String(msg || '');
-          box.appendChild(el);
-          setTimeout(function () {
-            el.style.opacity = '0';
-            setTimeout(function () {
-              if (el.parentNode) el.parentNode.removeChild(el);
-            }, 300);
-          }, 3200);
+          if (toastTimer) {
+            clearTimeout(toastTimer);
+            toastTimer = null;
+          }
+          var el = $('toast');
+          var txt = $('toastText');
+          if (!el || !txt) return;
+
+          var t = type || 'info';
+          var bg = 'bg-teal-900';
+          if (t === 'error') bg = 'bg-rose-600';
+          else if (t === 'warn') bg = 'bg-amber-600';
+          else if (t === 'success') bg = 'bg-emerald-700';
+
+          el.className = 'fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-[70] max-w-[calc(100%-1.5rem)] w-max min-w-[220px] px-4 py-2.5 rounded-2xl shadow-xl text-xs font-bold text-white flex items-center justify-between gap-3 cursor-pointer transition-opacity duration-200 ' + bg;
+          txt.textContent = String(message || '');
+          el.style.display = 'flex';
+
+          var ms = (typeof durationMs === 'number' && isFinite(durationMs)) ? durationMs : 2800;
+          if (ms <= 0 || ms > 15000) ms = 15000;
+          toastTimer = setTimeout(hideToast, ms);
         } catch (e) {
           console.warn('Toast error:', e);
         }
@@ -755,25 +836,23 @@
             if (res && typeof res.catch === 'function') {
               res.catch(function (err) {
                 console.error(err);
-                showToast((err && err.message) ? err.message : '操作發生錯誤', 'error');
+                showToast((err && err.message) ? err.message : '操作發生錯誤', 'error', 4000);
               });
             }
           } catch (err) {
             console.error(err);
-            showToast((err && err.message) ? err.message : '操作發生錯誤', 'error');
+            showToast((err && err.message) ? err.message : '操作發生錯誤', 'error', 4000);
           }
         };
       }
 
-      window.onerror = function (msg, url, line, col, err) {
-        console.error('Global error:', err || msg);
-        showToast('系統訊息：' + (msg || '發生未預期錯誤'), 'error');
+      window.onerror = function (msg) {
+        showToast('系統訊息：' + (msg || '發生未預期錯誤'), 'error', 4000);
         return false;
       };
       window.addEventListener('unhandledrejection', function (ev) {
-        console.error('Unhandled rejection:', ev.reason);
         var msg = (ev.reason && ev.reason.message) ? ev.reason.message : String(ev.reason || '非同步錯誤');
-        showToast('系統訊息：' + msg, 'error');
+        showToast('系統訊息：' + msg, 'error', 4000);
       });
 
       function copyText(text) {
@@ -792,7 +871,7 @@
           ta.select();
           var ok = document.execCommand('copy');
           document.body.removeChild(ta);
-          if (ok) showToast('已複製到剪貼簿');
+          if (ok) showToast('已複製到剪貼簿', 'success');
           else showToast('請手動全選複製', 'warn');
         } catch (e) {
           showToast('複製失敗：' + e.message, 'error');
@@ -870,8 +949,10 @@
             segmentMinutes: state.segmentMinutes,
             overlapSeconds: state.overlapSeconds,
             enableTimeAnchor: state.enableTimeAnchor,
+            keepTimeAnchorRefine: state.keepTimeAnchorRefine,
             rawTemperature: state.rawTemperature,
-            baseRules: state.baseRules,
+            refineRules: state.refineRules,
+            summaryRules: state.summaryRules,
             replaceRules: state.replaceRules,
             activeAudioId: state.activeAudioId,
             audioFiles: state.audioFiles,
@@ -886,7 +967,10 @@
 
       function loadState() {
         try {
-          var raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('lamb_transcribe_v141') || localStorage.getItem('lamb_transcribe_v140') || localStorage.getItem('lamb_transcribe_v135');
+          var raw = localStorage.getItem(STORAGE_KEY) ||
+            localStorage.getItem('lamb_transcribe_v143') ||
+            localStorage.getItem('lamb_transcribe_v141') ||
+            localStorage.getItem('lamb_transcribe_v140');
           if (raw) {
             var parsed = JSON.parse(raw);
             if (parsed && typeof parsed === 'object') {
@@ -895,8 +979,10 @@
               state.segmentMinutes = [10, 15, 30].indexOf(Number(parsed.segmentMinutes)) >= 0 ? Number(parsed.segmentMinutes) : 15;
               state.overlapSeconds = Math.max(0, Math.min(60, Number(parsed.overlapSeconds) || 15));
               state.enableTimeAnchor = parsed.enableTimeAnchor !== false;
+              state.keepTimeAnchorRefine = parsed.keepTimeAnchorRefine !== false;
               state.rawTemperature = (typeof parsed.rawTemperature === 'number' && isFinite(parsed.rawTemperature)) ? parsed.rawTemperature : 0;
-              state.baseRules = parsed.baseRules || DEFAULT_BASE_RULES;
+              state.refineRules = parsed.refineRules || DEFAULT_REFINE_RULES;
+              state.summaryRules = parsed.summaryRules || DEFAULT_SUMMARY_RULES;
               state.replaceRules = Array.isArray(parsed.replaceRules) && parsed.replaceRules.length ? parsed.replaceRules : DEFAULT_REPLACE_RULES.slice();
               state.audioFiles = Array.isArray(parsed.audioFiles) ? parsed.audioFiles : [];
               state.activeAudioId = parsed.activeAudioId || (state.audioFiles[0] ? state.audioFiles[0].id : '');
@@ -923,6 +1009,7 @@
           }
           if ($('rawTempInput')) $('rawTempInput').value = String(state.rawTemperature);
           if ($('optTimeAnchor')) $('optTimeAnchor').checked = state.enableTimeAnchor !== false;
+          if ($('optKeepTimeAnchorRefine')) $('optKeepTimeAnchorRefine').checked = state.keepTimeAnchorRefine !== false;
         } catch (e) {
           console.warn('API settings load error:', e);
         }
@@ -946,6 +1033,7 @@
         saveState();
         updateApiStatusUI();
         renderSingleEditor();
+        renderPromptPreview();
       }
 
       function updateApiStatusUI() {
@@ -954,6 +1042,25 @@
         var txt = $('apiStatusText');
         if (dot) dot.className = 'w-2 h-2 rounded-full shrink-0 ' + (hasKey ? 'bg-emerald-400' : 'bg-amber-400');
         if (txt) txt.textContent = hasKey ? ('已就緒・' + getModel()) : '尚未設定 API Key';
+      }
+
+      function openModal(id) {
+        var el = $(id);
+        if (!el) return;
+        el.classList.remove('hidden');
+        el.style.display = 'flex';
+      }
+
+      function closeModal(id) {
+        var el = $(id);
+        if (!el) return;
+        el.classList.add('hidden');
+        el.style.display = 'none';
+      }
+
+      function closeAllModals() {
+        closeModal('settingsModal');
+        closeModal('installModal');
       }
 
       function setMode(mode) {
@@ -967,13 +1074,13 @@
         var btns = document.querySelectorAll('.mode-btn');
         for (var i = 0; i < btns.length; i++) {
           var active = btns[i].getAttribute('data-mode') === state.mode;
-          btns[i].className = 'mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ' +
+          btns[i].className = 'mode-btn px-2.5 sm:px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap ' +
             (active ? 'bg-teal-500 text-white shadow-sm' : 'text-teal-200 hover:text-white');
         }
         var badge = $('sideModeBadge');
         if (badge) {
           badge.textContent = state.mode === 'spiritual' ? '聚會信息' : '工作會議';
-          badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full border ' +
+          badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full border whitespace-nowrap ' +
             (state.mode === 'spiritual' ? 'bg-teal-50 text-teal-700 border-teal-200' : 'bg-amber-50 text-amber-700 border-amber-200');
         }
         var desc = $('summaryModeDesc');
@@ -982,8 +1089,7 @@
             ? '目前模式：聚會信息與負擔傳輸（產出 800～1,500 字總覽 + 每日屬靈實行重點）'
             : '目前模式：工作會議（整理決議事項、待辦事項與待確認議題）';
         }
-        var pre = $('systemPromptPreview');
-        if (pre) pre.textContent = buildRefineSystemPrompt();
+        renderPromptPreview();
       }
 
       function switchView(view) {
@@ -1061,7 +1167,7 @@
         }
         box.innerHTML = state.audioFiles.map(function (item) {
           var isAct = item.id === state.activeAudioId;
-          return '<div class="rounded-2xl border p-3.5 transition ' + (isAct ? 'bg-teal-50/70 border-teal-300 shadow-sm' : 'bg-slate-50 border-slate-200') + '">' +
+          return '<div class="rounded-2xl border p-3.5 transition min-w-0 ' + (isAct ? 'bg-teal-50/70 border-teal-300 shadow-sm' : 'bg-slate-50 border-slate-200') + '">' +
             '<div class="flex items-start justify-between gap-2">' +
               '<div class="min-w-0">' +
                 '<div class="flex items-center gap-1.5">' +
@@ -1070,7 +1176,7 @@
                 '</div>' +
                 '<p class="text-[11px] font-mono text-slate-500 mt-1">' + formatTime(item.durationSec) + ' ・ ' + formatBytes(item.sizeBytes) + ' ・ ' + item.segments.length + ' 段</p>' +
               '</div>' +
-              '<button type="button" data-audio-action="remove" data-audio-id="' + escapeHtml(item.id) + '" class="w-6 h-6 rounded-lg bg-white hover:bg-rose-50 border border-slate-200 text-slate-400 hover:text-rose-600 text-xs font-bold cursor-pointer shrink-0">✕</button>' +
+              '<button type="button" data-audio-action="remove" data-audio-id="' + escapeHtml(item.id) + '" class="w-6 h-6 rounded-lg bg-white hover:bg-rose-50 border border-slate-200 text-slate-400 hover:text-rose-600 text-xs font-bold cursor-pointer shrink-0">×</button>' +
             '</div>' +
             (!isAct ? '<button type="button" data-audio-action="select" data-audio-id="' + escapeHtml(item.id) + '" class="mt-2.5 w-full py-1.5 rounded-xl bg-white hover:bg-teal-50 border border-slate-200 text-xs font-bold text-teal-700 cursor-pointer">使用此音檔</button>' : '') +
           '</div>';
@@ -1127,6 +1233,13 @@
         return dups.slice(0, 5);
       }
 
+      function calcRetentionRate(rawText, refinedText) {
+        var rLen = String(rawText || '').trim().length;
+        var fLen = String(refinedText || '').trim().length;
+        if (rLen <= 0 || fLen <= 0) return null;
+        return Math.round((fLen / rLen) * 100);
+      }
+
       function renderSegmentList() {
         var active = getActiveAudio();
         var box = $('segmentCardsList');
@@ -1155,25 +1268,32 @@
           else if (hasRef) { statusPill = 'bg-amber-100 text-amber-800'; statusLabel = '已精修'; }
           else if (hasRaw) { statusPill = 'bg-emerald-100 text-emerald-800'; statusLabel = '已有原始稿'; }
 
-          var health = evaluateWordHealth(seg, chars);
-          var healthHtml = health ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full ' + health.badge + '">' + health.label + ' ' + chars + '字</span>' : '';
+          var health = evaluateWordHealth(seg, countChars(seg.rawText));
+          var healthHtml = health ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full ' + health.badge + '">' + health.label + ' ' + countChars(seg.rawText) + '字</span>' : '';
+          var ret = calcRetentionRate(seg.rawText, seg.refinedText);
+          var retHtml = '';
+          if (ret !== null) {
+            var retClass = ret < 75 ? 'bg-rose-100 text-rose-800 border border-rose-300' : 'bg-emerald-50 text-emerald-800 border border-emerald-200';
+            retHtml = '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full ' + retClass + '">保留率 ' + ret + '%</span>';
+          }
           var durMin = Math.max(1, Math.round((seg.endSec - seg.startSec) / 60));
 
           return '<div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">' +
             '<div class="flex items-start justify-between gap-2">' +
-              '<div>' +
+              '<div class="min-w-0">' +
                 '<div class="flex flex-wrap items-center gap-1.5">' +
                   '<span class="font-black text-slate-900">第 ' + seg.index + ' 段</span>' +
                   '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full ' + statusPill + '">' + statusLabel + '</span>' +
                   healthHtml +
+                  retHtml +
                 '</div>' +
                 '<p class="text-xs font-mono text-slate-500 mt-1">' + formatTime(seg.startSec) + ' – ' + formatTime(seg.endSec) + '（約 ' + durMin + ' 分鐘）</p>' +
               '</div>' +
-              '<button type="button" data-seg-action="view" data-idx="' + idx + '" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 cursor-pointer shrink-0">查看/編輯</button>' +
+              '<button type="button" data-seg-action="view" data-idx="' + idx + '" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700 cursor-pointer shrink-0 whitespace-nowrap">查看/編輯</button>' +
             '</div>' +
             '<div class="flex gap-2">' +
-              '<button type="button" data-seg-action="raw" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer">產出原始稿</button>' +
-              '<button type="button" data-seg-action="refine" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold cursor-pointer">精修</button>' +
+              '<button type="button" data-seg-action="raw" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap">產出原始稿</button>' +
+              '<button type="button" data-seg-action="refine" data-idx="' + idx + '" class="flex-1 py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold cursor-pointer whitespace-nowrap">精修</button>' +
             '</div>' +
           '</div>';
         }).join('');
@@ -1181,6 +1301,32 @@
         $('statTotalSegs').textContent = String(active.segments.length);
         $('statTranscribedSegs').textContent = String(doneCnt);
         $('statTotalWords').textContent = String(totalWords);
+      }
+
+      function updateRetentionUI(seg) {
+        var rawLen = String(seg.rawText || '').trim().length;
+        var refLen = String(seg.refinedText || '').trim().length;
+        var badge = $('retentionBadge');
+        var banner = $('retentionWarningBanner');
+        var warnText = $('retentionWarningText');
+
+        var rate = calcRetentionRate(seg.rawText, seg.refinedText);
+        if (rate === null) {
+          badge.classList.add('hidden');
+          banner.classList.add('hidden');
+          return;
+        }
+        badge.textContent = '保留率 ' + rate + '%';
+        if (rate < 75 && rawLen >= 300) {
+          badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-300';
+          badge.classList.remove('hidden');
+          warnText.textContent = '警告：精修後字數保留率僅 ' + rate + '%（原文 ' + rawLen + ' 字 → 精修 ' + refLen + ' 字），內容可能被過度刪減！原始逐字稿已完整保留。';
+          banner.classList.remove('hidden');
+        } else {
+          badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200';
+          badge.classList.remove('hidden');
+          banner.classList.add('hidden');
+        }
       }
 
       function renderSingleEditor() {
@@ -1193,6 +1339,8 @@
           $('rawWordCount').textContent = '0 字';
           $('refinedWordCount').textContent = '0 字';
           $('rawWordBadge').classList.add('hidden');
+          $('retentionBadge').classList.add('hidden');
+          $('retentionWarningBanner').classList.add('hidden');
           $('wordHealthAlert').classList.add('hidden');
           $('dupScanAlert').classList.add('hidden');
           return;
@@ -1201,7 +1349,7 @@
 
         bar.innerHTML = active.segments.map(function (s, idx) {
           var isAct = idx === state.activeSegmentIndex;
-          return '<button type="button" data-pill-idx="' + idx + '" class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold border transition cursor-pointer ' +
+          return '<button type="button" data-pill-idx="' + idx + '" class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold border transition cursor-pointer whitespace-nowrap ' +
             (isAct ? 'bg-teal-800 text-white border-teal-800' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100') + '">第 ' + s.index + ' 段</button>';
         }).join('');
 
@@ -1235,14 +1383,16 @@
           badge.classList.add('hidden');
           alertEl.classList.add('hidden');
         }
+
+        updateRetentionUI(seg);
         $('dupScanAlert').classList.add('hidden');
 
         var pill = $('singleStatusPill');
-        if (seg.status === 'processing') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800'; pill.textContent = '處理中'; }
-        else if (seg.status === 'error') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800'; pill.textContent = '失敗'; }
-        else if (seg.refinedText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800'; pill.textContent = '已精修'; }
-        else if (seg.rawText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800'; pill.textContent = '已有原始稿'; }
-        else { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600'; pill.textContent = '待處理'; }
+        if (seg.status === 'processing') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 whitespace-nowrap'; pill.textContent = '處理中'; }
+        else if (seg.status === 'error') { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 whitespace-nowrap'; pill.textContent = '失敗'; }
+        else if (seg.refinedText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 whitespace-nowrap'; pill.textContent = '已精修'; }
+        else if (seg.rawText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'; pill.textContent = '已有原始稿'; }
+        else { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 whitespace-nowrap'; pill.textContent = '待處理'; }
 
         var cacheKey = active.id + '_' + seg.index;
         var player = $('singleAudioPlayer');
@@ -1321,10 +1471,23 @@
         $('mergedDedupInfo').textContent = res.removedLines > 0 ? ('已精簡移除 ' + res.removedLines + ' 行重複說明/提示') : '';
       }
 
+      function renderPromptPreview() {
+        var pre = $('systemPromptPreview');
+        if (!pre) return;
+        var tab = state.activePromptTab || 'refine';
+        document.querySelectorAll('.prompt-tab-btn').forEach(function (btn) {
+          var act = btn.getAttribute('data-prompt-tab') === tab;
+          btn.className = 'prompt-tab-btn px-2.5 py-1 rounded-md text-[11px] font-bold cursor-pointer ' +
+            (act ? 'bg-teal-700 text-white' : 'text-slate-600 hover:bg-slate-100');
+        });
+        if (tab === 'raw') pre.textContent = buildRawSystemPrompt();
+        else if (tab === 'summary') pre.textContent = buildSummarySystemPrompt();
+        else pre.textContent = buildRefineSystemPrompt(false);
+      }
+
       function renderSummaryUI() {
         $('summaryTextarea').value = state.summaryText[state.mode] || '';
-        var pre = $('systemPromptPreview');
-        if (pre) pre.textContent = buildRefineSystemPrompt();
+        renderPromptPreview();
       }
 
       function renderReplaceChipCloud() {
@@ -1486,24 +1649,20 @@
         try {
           sliced = await getOrSliceSegmentWav(audioEntry, seg);
         } catch (e) {
-          console.warn('Slice failed, fallback to full blob:', e);
+          console.warn('Slice failed:', e);
         }
-        var targetBlob = sliced ? sliced.blob : audioBlobMap[audioEntry.id];
-        if (!targetBlob) throw new Error('此音檔沒有原始音訊資料（範例檔僅供介面預覽）');
-        var mime = targetBlob.type || (sliced ? 'audio/wav' : 'audio/mpeg');
+        if (!sliced) {
+          throw new Error('無法在瀏覽器解碼此音檔進行切片（範例檔無音訊或編碼不支援）');
+        }
+        var targetBlob = sliced.blob;
+        var mime = targetBlob.type || 'audio/wav';
         if (targetBlob.size > INLINE_LIMIT_BYTES) {
-          showToast('切片超過 18MB，自動改用 Gemini Files API 上傳…');
+          showToast('切片超過 18MB，自動改用 Gemini Files API 上傳…', 'info', 4000);
           var uploaded = await uploadToGeminiFilesApi(targetBlob, mime, audioEntry.name + '_seg' + seg.index);
-          return {
-            part: { fileData: { mimeType: uploaded.mimeType || mime, fileUri: uploaded.uri } },
-            isFallback: !sliced
-          };
+          return { fileData: { mimeType: uploaded.mimeType || mime, fileUri: uploaded.uri } };
         }
         var b64 = await blobToBase64(targetBlob);
-        return {
-          part: { inlineData: { mimeType: mime, data: b64 } },
-          isFallback: !sliced
-        };
+        return { inlineData: { mimeType: mime, data: b64 } };
       }
 
       async function callGemini(systemPrompt, userPrompt, audioPart, opts) {
@@ -1519,7 +1678,7 @@
           contents: [{ parts: parts }],
           systemInstruction: { parts: [{ text: systemPrompt }] },
           generationConfig: {
-            temperature: (typeof o.temperature === 'number' && isFinite(o.temperature)) ? o.temperature : 0.2,
+            temperature: (typeof o.temperature === 'number' && isFinite(o.temperature)) ? o.temperature : 0.1,
             maxOutputTokens: o.maxOutputTokens || DEFAULT_MAX_OUTPUT_TOKENS
           }
         };
@@ -1542,7 +1701,7 @@
           lastErr = new Error('HTTP ' + res.status + '：' + errBody.slice(0, 120));
           if ((res.status === 429 || res.status === 503) && attempt < 2) {
             var waitMs = Math.pow(2, attempt + 1) * 1000;
-            showToast('遇 ' + res.status + '，' + (waitMs / 1000) + ' 秒後自動重試…', 'warn');
+            showToast('遇 ' + res.status + '，' + (waitMs / 1000) + ' 秒後自動重試…', 'warn', waitMs + 500);
             await new Promise(function (r) { setTimeout(r, waitMs); });
             continue;
           }
@@ -1551,6 +1710,7 @@
         throw lastErr;
       }
 
+      // 獨立 Prompt 1：階段一原始逐字稿
       function buildRawSystemPrompt() {
         var lines = [
           '你是一位精準且嚴謹的語音轉文字助理。請忠實將音訊轉寫為「繁體中文」逐字稿。',
@@ -1565,11 +1725,56 @@
         return lines.join('\n');
       }
 
-      function buildRefineSystemPrompt() {
-        var modeRule = state.mode === 'spiritual'
-          ? '\n\n【總結模式：聚會信息與負擔傳輸】\n產出 800～1,500 字的內容總覽，並條列出「每日屬靈實行重點」。'
-          : '\n\n【總結模式：工作會議】\n整理結構化會議紀錄：1. 決議事項 2. 待辦事項 3. 待確認議題。';
-        return state.baseRules + modeRule;
+      // 獨立 Prompt 2：階段二精修（嚴格禁止摘要或總結指示）
+      function buildRefineSystemPrompt(isStrict) {
+        var keepAnchor = state.keepTimeAnchorRefine !== false;
+        var extra = [
+          keepAnchor
+            ? '【保留時間錨點】請保留原文中的 [MM:SS] 時間錨點，避免漏段。'
+            : '【時間錨點】可視排版需要移除或保留 [MM:SS] 時間錨點，但不得刪除正文任何一句。'
+        ];
+        if (isStrict) {
+          extra.push('【嚴格不刪減模式】你必須幾乎逐句保留原文所有資訊、見證、經文與舉例，保留字數比例必須在 90% 以上！寧可多保留也絕對禁止刪減整句。');
+        }
+        return state.refineRules + '\n\n' + extra.join('\n');
+      }
+
+      // 獨立 Prompt 3：分頁 5 整場總結
+      function buildSummarySystemPrompt() {
+        var modeDetail = state.mode === 'spiritual'
+          ? '【目前模式：聚會信息與負擔傳輸】\n請產出 800～1,500 字的內容總覽，並條列出「每日屬靈實行重點」。'
+          : '【目前模式：工作會議】\n請整理結構化會議紀錄：1. 決議事項 2. 待辦事項 3. 待確認議題。';
+        return state.summaryRules + '\n\n' + modeDetail;
+      }
+
+      // 依段落／換行智慧切塊（用於階段二防偷懶）
+      function splitTextIntoChunks(text, maxChars) {
+        var clean = String(text || '').trim();
+        if (clean.length <= maxChars) return [clean];
+        var lines = clean.split('\n');
+        var chunks = [];
+        var buf = '';
+        for (var i = 0; i < lines.length; i++) {
+          var line = lines[i];
+          if ((buf.length + line.length + 1) <= maxChars) {
+            buf = buf ? (buf + '\n' + line) : line;
+          } else {
+            if (buf) chunks.push(buf);
+            if (line.length <= maxChars) {
+              buf = line;
+            } else {
+              // 單行過長時再按標點切分
+              var pos = 0;
+              while (pos < line.length) {
+                chunks.push(line.slice(pos, pos + maxChars));
+                pos += maxChars;
+              }
+              buf = '';
+            }
+          }
+        }
+        if (buf) chunks.push(buf);
+        return chunks;
       }
 
       // 階段一：產出原始逐字稿
@@ -1581,12 +1786,9 @@
         renderSegmentList();
         renderSingleEditor();
         try {
-          var prepared = await prepareAudioPart(active, seg);
-          if (prepared.isFallback) {
-            showToast('此音檔無法在瀏覽器切片，已送出完整音檔並指定時間範圍', 'warn');
-          }
+          var audioPart = await prepareAudioPart(active, seg);
           var prompt = '請完整轉錄這段音訊（第 ' + seg.index + ' 段，範圍 ' + formatTime(seg.startSec) + ' – ' + formatTime(seg.endSec) + '）。直接輸出逐字稿本文。';
-          var text = await callGemini(buildRawSystemPrompt(), prompt, prepared.part, {
+          var text = await callGemini(buildRawSystemPrompt(), prompt, audioPart, {
             temperature: state.rawTemperature,
             maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
           });
@@ -1597,7 +1799,7 @@
           renderSegmentList();
           renderSingleEditor();
           renderMergedView();
-          showToast('第 ' + seg.index + ' 段原始逐字稿已完成！');
+          showToast('第 ' + seg.index + ' 段原始逐字稿已完成！', 'success');
         } catch (err) {
           seg.status = 'error';
           saveState();
@@ -1607,8 +1809,8 @@
         }
       }
 
-      // 階段二：精修逐字稿
-      async function refineSegment(idx) {
+      // 階段二：精修逐字稿（自動分批 <=1800字；嚴格重試 <=1200字；絕不覆蓋 rawText）
+      async function refineSegment(idx, isStrict) {
         var active = getActiveAudio();
         if (!active || !active.segments[idx]) return;
         var seg = active.segments[idx];
@@ -1616,24 +1818,42 @@
           showToast('請先產出或貼上第 ' + seg.index + ' 段的原始逐字稿', 'warn');
           return;
         }
+        var maxChunk = isStrict ? 1200 : 1800;
+        var chunks = splitTextIntoChunks(seg.rawText, maxChunk);
+        var progEl = $('refineProgressText');
         seg.status = 'processing';
         renderSegmentList();
         renderSingleEditor();
+
         try {
-          var prompt = '請依照系統規則精修以下第 ' + seg.index + ' 段的原始逐字稿（保留原意與重要細節，直接輸出精修後正文）：\n\n' + seg.rawText;
-          var text = await callGemini(buildRefineSystemPrompt(), prompt, null, {
-            temperature: 0.2,
-            maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
-          });
-          seg.refinedText = applyHardReplacements(text.trim());
+          var sysPrompt = buildRefineSystemPrompt(!!isStrict);
+          var results = [];
+          for (var c = 0; c < chunks.length; c++) {
+            if (progEl) progEl.textContent = '精修中 ' + (c + 1) + '/' + chunks.length + '…';
+            var userPrompt = '請依照精修規則，逐句精修以下逐字稿片段（第 ' + (c + 1) + '/' + chunks.length + ' 批）。嚴禁摘要或刪除論述細節，保留原文 85%～100% 實質內容與字數，直接輸出精修後正文：\n\n' + chunks[c];
+            var out = await callGemini(sysPrompt, userPrompt, null, {
+              temperature: 0.1,
+              maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
+            });
+            results.push(out.trim());
+          }
+          seg.refinedText = applyHardReplacements(results.join('\n\n'));
           seg.status = 'done';
+          if (progEl) progEl.textContent = '';
           saveState();
           updateSideCard();
           renderSegmentList();
           renderSingleEditor();
           renderMergedView();
-          showToast('第 ' + seg.index + ' 段精修已完成！');
+
+          var rate = calcRetentionRate(seg.rawText, seg.refinedText);
+          if (rate !== null && rate < 75 && seg.rawText.length >= 300) {
+            showToast('注意：第 ' + seg.index + ' 段保留率僅 ' + rate + '%，建議檢視警告並重試', 'warn', 4500);
+          } else {
+            showToast('第 ' + seg.index + ' 段精修完成（保留率 ' + (rate || 100) + '%）！', 'success');
+          }
         } catch (err) {
+          if (progEl) progEl.textContent = '';
           seg.status = 'error';
           saveState();
           renderSegmentList();
@@ -1642,7 +1862,7 @@
         }
       }
 
-      // 繪製實體 PNG App 圖示（僅供一鍵下載 icon-192.png / icon-512.png）
+      // 繪製實體 PNG 圖示（僅供下載 icon-192.png / icon-512.png）
       function renderAppIconCanvas(size) {
         var c = document.createElement('canvas');
         c.width = size;
@@ -1664,15 +1884,10 @@
         ctx.stroke();
 
         ctx.fillStyle = '#ffffff';
-        var puffs = [
-          [50, 52, 22],
-          [34, 46, 10],
-          [66, 46, 10],
-          [38, 33, 9.5],
-          [50, 29, 10],
-          [62, 33, 9.5]
-        ];
-        puffs.forEach(function (p) {
+        [
+          [50, 52, 22], [34, 46, 10], [66, 46, 10],
+          [38, 33, 9.5], [50, 29, 10], [62, 33, 9.5]
+        ].forEach(function (p) {
           ctx.beginPath();
           ctx.arc(p[0] * s, p[1] * s, p[2] * s, 0, Math.PI * 2);
           ctx.fill();
@@ -1694,23 +1909,26 @@
       }
 
       function downloadIconPng(size, filename) {
-        var c = renderAppIconCanvas(size);
-        if (!c.toBlob) throw new Error('此瀏覽器不支援 canvas.toBlob 匯出 PNG');
-        c.toBlob(function (blob) {
-          if (!blob) {
-            showToast('產生 ' + filename + ' 失敗', 'error');
-            return;
+        return new Promise(function (resolve, reject) {
+          try {
+            var c = renderAppIconCanvas(size);
+            if (!c.toBlob) return reject(new Error('瀏覽器不支援 PNG 匯出'));
+            c.toBlob(function (blob) {
+              if (!blob) return reject(new Error('產生 ' + filename + ' 失敗'));
+              var url = URL.createObjectURL(blob);
+              var a = document.createElement('a');
+              a.href = url;
+              a.download = filename;
+              document.body.appendChild(a);
+              a.click();
+              document.body.removeChild(a);
+              setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+              resolve();
+            }, 'image/png');
+          } catch (e) {
+            reject(e);
           }
-          var url = URL.createObjectURL(blob);
-          var a = document.createElement('a');
-          a.href = url;
-          a.download = filename;
-          document.body.appendChild(a);
-          a.click();
-          document.body.removeChild(a);
-          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-          showToast('已下載 ' + filename);
-        }, 'image/png');
+        });
       }
 
       function getStaticManifestObject() {
@@ -1721,7 +1939,7 @@
           scope: './',
           display: 'standalone',
           theme_color: '#0f766e',
-          background_color: '#f8fafc',
+          background_color: '#f0fdfa',
           icons: [
             { src: './icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
             { src: './icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
@@ -1777,7 +1995,6 @@
           var btn = $('btnNativeInstall');
           if (btn) btn.classList.remove('hidden');
         });
-
         try {
           var isHttpsOrLocal = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
           if ('serviceWorker' in navigator && isHttpsOrLocal) {
@@ -1786,20 +2003,6 @@
         } catch (e) {
           console.warn('SW register skipped:', e);
         }
-      }
-
-      function openModal(id) {
-        var el = $(id);
-        if (!el) return;
-        el.classList.remove('hidden');
-        el.style.display = 'flex';
-      }
-
-      function closeModal(id) {
-        var el = $(id);
-        if (!el) return;
-        el.classList.add('hidden');
-        el.style.display = 'none';
       }
 
       async function readAudioDuration(file) {
@@ -1865,7 +2068,7 @@
         renderSegmentList();
         renderSingleEditor();
         renderMergedView();
-        showToast('已載入「' + entry.name + '」（' + formatTime(entry.durationSec) + '）');
+        showToast('已載入「' + entry.name + '」（' + formatTime(entry.durationSec) + '）', 'success');
       }
 
       function parseReplacementImport(text) {
@@ -1878,9 +2081,7 @@
         }
         return trimmed.split(/\r?\n/).map(function (line) {
           var m = line.split(/→|->|=>|\t|,/);
-          if (m.length >= 2) {
-            return { from: m[0].trim(), to: m[1].trim() };
-          }
+          if (m.length >= 2) return { from: m[0].trim(), to: m[1].trim() };
           return null;
         }).filter(Boolean);
       }
@@ -1901,13 +2102,14 @@
         saveState();
         renderReplaceChipCloud();
         renderMergedView();
-        showToast('已匯入 ' + incoming.length + ' 筆替換詞（' + (mode === 'overwrite' ? '覆蓋' : '合併') + '）');
+        showToast('已匯入 ' + incoming.length + ' 筆替換詞（' + (mode === 'overwrite' ? '覆蓋' : '合併') + '）', 'success');
       }
 
       function syncAllUI() {
         $('segmentMinutes').value = String(state.segmentMinutes || 15);
         $('overlapSeconds').value = String(state.overlapSeconds);
-        $('baseRulesInput').value = state.baseRules;
+        $('refineRulesInput').value = state.refineRules;
+        $('summaryRulesInput').value = state.summaryRules;
         updateApiStatusUI();
         updateModeUI();
         updateSideCard();
@@ -1921,9 +2123,17 @@
       }
 
       document.addEventListener('DOMContentLoaded', safeAction(function () {
+        closeAllModals();
         loadState();
         syncAllUI();
         initPwa();
+
+        // Toast 點擊立即關閉
+        $('toast').addEventListener('click', hideToast);
+        $('toastCloseBtn').addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          hideToast();
+        });
 
         document.querySelectorAll('.mode-btn').forEach(function (btn) {
           btn.addEventListener('click', safeAction(function () {
@@ -1937,6 +2147,14 @@
           }));
         });
 
+        document.querySelectorAll('.prompt-tab-btn').forEach(function (btn) {
+          btn.addEventListener('click', safeAction(function () {
+            state.activePromptTab = btn.getAttribute('data-prompt-tab') || 'refine';
+            renderPromptPreview();
+          }));
+        });
+
+        // 只有明確點擊按鈕才開啟 Modal
         $('btnOpenSettings').addEventListener('click', safeAction(function () { openModal('settingsModal'); }));
         $('btnApiStatus').addEventListener('click', safeAction(function () { openModal('settingsModal'); }));
         $('btnCloseSettings').addEventListener('click', safeAction(function () { closeModal('settingsModal'); }));
@@ -1950,10 +2168,7 @@
           }));
         });
         document.addEventListener('keydown', function (ev) {
-          if (ev.key === 'Escape') {
-            closeModal('settingsModal');
-            closeModal('installModal');
-          }
+          if (ev.key === 'Escape') closeAllModals();
         });
 
         $('audioFileInput').addEventListener('change', safeAction(async function (ev) {
@@ -1983,7 +2198,7 @@
           renderAudioFileList();
           renderSegmentList();
           renderSingleEditor();
-          showToast('已載入 95 分鐘範例音檔（共 ' + entry.segments.length + ' 段）');
+          showToast('已載入 95 分鐘範例音檔（共 ' + entry.segments.length + ' 段）', 'success');
         }));
 
         $('btnRecStart').addEventListener('click', safeAction(async function () {
@@ -2001,9 +2216,9 @@
             $('recDot').classList.add('hidden');
             $('recStatusLabel').textContent = '現場麥克風錄音';
             $('btnRecStart').disabled = false;
-            $('btnRecStart').className = 'px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm cursor-pointer';
+            $('btnRecStart').className = 'px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap';
             $('btnRecStop').disabled = true;
-            $('btnRecStop').className = 'px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed';
+            $('btnRecStop').className = 'px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed whitespace-nowrap';
             var blob = new Blob(recordChunks, { type: mediaRecorder.mimeType || 'audio/webm' });
             var ts = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
             addAudioBlobEntry(blob, '現場錄音_' + ts + '.webm');
@@ -2012,9 +2227,9 @@
           $('recDot').classList.remove('hidden');
           $('recStatusLabel').textContent = '錄音中…';
           $('btnRecStart').disabled = true;
-          $('btnRecStart').className = 'px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed';
+          $('btnRecStart').className = 'px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed whitespace-nowrap';
           $('btnRecStop').disabled = false;
-          $('btnRecStop').className = 'px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer';
+          $('btnRecStop').className = 'px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap';
           recordTimerInterval = setInterval(function () {
             recordSeconds++;
             $('recTimer').textContent = formatTime(recordSeconds);
@@ -2022,9 +2237,7 @@
         }));
 
         $('btnRecStop').addEventListener('click', safeAction(function () {
-          if (mediaRecorder && mediaRecorder.state !== 'inactive') {
-            mediaRecorder.stop();
-          }
+          if (mediaRecorder && mediaRecorder.state !== 'inactive') mediaRecorder.stop();
         }));
 
         $('audioFilesList').addEventListener('click', safeAction(function (ev) {
@@ -2041,7 +2254,7 @@
             renderSegmentList();
             renderSingleEditor();
             renderMergedView();
-            showToast('已切換使用中音檔');
+            showToast('已切換使用中音檔', 'success');
           } else if (act === 'remove') {
             state.audioFiles = state.audioFiles.filter(function (x) { return x.id !== id; });
             delete audioBlobMap[id];
@@ -2073,7 +2286,7 @@
           renderAudioFileList();
           renderSegmentList();
           renderSingleEditor();
-          showToast('已依 ' + state.segmentMinutes + ' 分鐘重新切片');
+          showToast('已依 ' + state.segmentMinutes + ' 分鐘重新切片', 'success');
         }));
 
         $('btnGoSegments').addEventListener('click', safeAction(function () { switchView('segments'); }));
@@ -2090,7 +2303,7 @@
           } else if (act === 'raw') {
             await transcribeSegmentRaw(idx);
           } else if (act === 'refine') {
-            await refineSegment(idx);
+            await refineSegment(idx, false);
           }
         }));
 
@@ -2106,7 +2319,7 @@
           var active = getActiveAudio();
           if (!active || !active.segments.length) return showToast('請先載入音檔', 'warn');
           for (var i = 0; i < active.segments.length; i++) {
-            if (active.segments[i].rawText.trim()) await refineSegment(i);
+            if (active.segments[i].rawText.trim()) await refineSegment(i, false);
           }
         }));
 
@@ -2126,27 +2339,49 @@
           var res = await getOrSliceSegmentWav(active, seg);
           if (!res) throw new Error('無法解碼此音檔進行切片（範例檔無真實音訊）');
           $('singleAudioPlayer').src = res.url;
-          showToast('本段切片已就緒，可按播放試聽！');
+          showToast('本段切片已就緒，可按播放試聽！', 'success');
         }));
 
         $('rawTextarea').addEventListener('input', safeAction(function () {
           var active = getActiveAudio();
           if (!active || !active.segments[state.activeSegmentIndex]) return;
-          active.segments[state.activeSegmentIndex].rawText = $('rawTextarea').value;
+          var seg = active.segments[state.activeSegmentIndex];
+          seg.rawText = $('rawTextarea').value;
           saveState();
-          $('rawWordCount').textContent = countChars($('rawTextarea').value) + ' 字';
+          $('rawWordCount').textContent = countChars(seg.rawText) + ' 字';
+          updateRetentionUI(seg);
         }));
 
         $('refinedTextarea').addEventListener('input', safeAction(function () {
           var active = getActiveAudio();
           if (!active || !active.segments[state.activeSegmentIndex]) return;
-          active.segments[state.activeSegmentIndex].refinedText = $('refinedTextarea').value;
+          var seg = active.segments[state.activeSegmentIndex];
+          seg.refinedText = $('refinedTextarea').value;
           saveState();
-          $('refinedWordCount').textContent = countChars($('refinedTextarea').value) + ' 字';
+          $('refinedWordCount').textContent = countChars(seg.refinedText) + ' 字';
+          updateRetentionUI(seg);
+        }));
+
+        $('optKeepTimeAnchorRefine').addEventListener('change', safeAction(function () {
+          state.keepTimeAnchorRefine = !!$('optKeepTimeAnchorRefine').checked;
+          saveState();
+          renderPromptPreview();
         }));
 
         $('btnSegTranscribeRaw').addEventListener('click', safeAction(async function () { await transcribeSegmentRaw(state.activeSegmentIndex); }));
-        $('btnSegRefine').addEventListener('click', safeAction(async function () { await refineSegment(state.activeSegmentIndex); }));
+        $('btnSegRefine').addEventListener('click', safeAction(async function () { await refineSegment(state.activeSegmentIndex, false); }));
+        $('btnRetryStrictRefine').addEventListener('click', safeAction(async function () { await refineSegment(state.activeSegmentIndex, true); }));
+        $('btnRestoreRawToRefined').addEventListener('click', safeAction(function () {
+          var active = getActiveAudio();
+          if (!active || !active.segments[state.activeSegmentIndex]) return;
+          var seg = active.segments[state.activeSegmentIndex];
+          seg.refinedText = seg.rawText;
+          saveState();
+          renderSingleEditor();
+          renderMergedView();
+          showToast('已將原始逐字稿完整還原至精修欄', 'success');
+        }));
+
         $('btnSegScanDup').addEventListener('click', safeAction(function () {
           var dups = scanDuplicateSentences($('rawTextarea').value);
           var box = $('dupScanAlert');
@@ -2169,7 +2404,7 @@
           saveState();
           renderSingleEditor();
           renderMergedView();
-          showToast('已套用硬性替換檢查！');
+          showToast('已套用硬性替換檢查！', 'success');
         }));
 
         ['mergeSourceMode', 'optKeepHeaders', 'optApplyReplace', 'optStripEndTime', 'optSmartDedup'].forEach(function (id) {
@@ -2187,13 +2422,13 @@
           var prompt = state.mode === 'spiritual'
             ? '請根據以下完整逐字稿產出 800～1,500 字內容總覽與每日屬靈實行重點：\n\n' + merged
             : '請根據以下完整逐字稿整理決議事項、待辦事項與待確認議題：\n\n' + merged;
-          state.summaryText[state.mode] = (await callGemini(buildRefineSystemPrompt(), prompt, null, {
+          state.summaryText[state.mode] = (await callGemini(buildSummarySystemPrompt(), prompt, null, {
             temperature: 0.2,
             maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
           })).trim();
           saveState();
           renderSummaryUI();
-          showToast('整場總結已完成！');
+          showToast('整場總結已完成！', 'success');
         }));
         $('summaryTextarea').addEventListener('input', safeAction(function () {
           state.summaryText[state.mode] = $('summaryTextarea').value;
@@ -2208,11 +2443,15 @@
         $('modelSelect').addEventListener('change', safeAction(saveApiSettings));
         $('rawTempInput').addEventListener('input', safeAction(saveApiSettings));
         $('optTimeAnchor').addEventListener('change', safeAction(saveApiSettings));
-        $('baseRulesInput').addEventListener('input', safeAction(function () {
-          state.baseRules = $('baseRulesInput').value;
+        $('refineRulesInput').addEventListener('input', safeAction(function () {
+          state.refineRules = $('refineRulesInput').value;
           saveState();
-          var pre = $('systemPromptPreview');
-          if (pre) pre.textContent = buildRefineSystemPrompt();
+          renderPromptPreview();
+        }));
+        $('summaryRulesInput').addEventListener('input', safeAction(function () {
+          state.summaryRules = $('summaryRulesInput').value;
+          saveState();
+          renderPromptPreview();
         }));
 
         $('btnToggleKey').addEventListener('click', safeAction(function () {
@@ -2231,7 +2470,7 @@
             resEl.className = 'text-xs mt-1.5 font-bold text-emerald-700';
             resEl.textContent = '連線成功！模型回應：' + r.trim().slice(0, 20);
           } catch (err) {
-            resEl.className = 'text-xs mt-1.5 font-bold text-rose-600';
+            resEl.className = 'text-xs mt-1.5 font-bold text-rose-600 break-words';
             resEl.textContent = '連線失敗：' + err.message;
           }
         }));
@@ -2287,11 +2526,7 @@
         }));
 
         $('btnBackupProject').addEventListener('click', safeAction(function () {
-          var data = {
-            version: APP_VERSION,
-            exportedAt: new Date().toISOString(),
-            state: state
-          };
+          var data = { version: APP_VERSION, exportedAt: new Date().toISOString(), state: state };
           downloadFile('小羊聽寫_專案備份_' + APP_VERSION + '.json', JSON.stringify(data, null, 2), 'application/json;charset=utf-8');
         }));
         $('restoreProjectInput').addEventListener('change', safeAction(async function (ev) {
@@ -2304,14 +2539,15 @@
           state.mode = src.mode === 'meeting' ? 'meeting' : 'spiritual';
           state.segmentMinutes = Number(src.segmentMinutes) || 15;
           state.overlapSeconds = Number(src.overlapSeconds) || 15;
-          state.baseRules = src.baseRules || DEFAULT_BASE_RULES;
+          state.refineRules = src.refineRules || src.baseRules || DEFAULT_REFINE_RULES;
+          state.summaryRules = src.summaryRules || DEFAULT_SUMMARY_RULES;
           state.replaceRules = Array.isArray(src.replaceRules) ? src.replaceRules : DEFAULT_REPLACE_RULES.slice();
           state.audioFiles = Array.isArray(src.audioFiles) ? src.audioFiles : [];
           state.activeAudioId = src.activeAudioId || (state.audioFiles[0] ? state.audioFiles[0].id : '');
           state.summaryText = src.summaryText || { spiritual: '', meeting: '' };
           saveState();
           syncAllUI();
-          showToast('專案備份還原成功！');
+          showToast('專案備份還原成功！', 'success');
         }));
 
         $('btnNativeInstall').addEventListener('click', safeAction(async function () {
@@ -2323,41 +2559,53 @@
         }));
 
         $('btnDlIndex').addEventListener('click', safeAction(function () {
-          var html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-          downloadFile('index.html', html, 'text/html;charset=utf-8');
-          showToast('已下載 index.html（' + APP_VERSION + '）');
+          downloadFile('index.html', '<!DOCTYPE html>\n' + document.documentElement.outerHTML, 'text/html;charset=utf-8');
+          showToast('已下載 index.html（' + APP_VERSION + '）', 'success');
         }));
-
         $('btnDlManifest').addEventListener('click', safeAction(function () {
           downloadFile('manifest.json', JSON.stringify(getStaticManifestObject(), null, 2), 'application/manifest+json;charset=utf-8');
-          showToast('已下載 manifest.json');
+          showToast('已下載 manifest.json', 'success');
         }));
-
         $('btnDlSw').addEventListener('click', safeAction(function () {
           downloadFile('sw.js', getServiceWorkerSource(), 'application/javascript;charset=utf-8');
-          showToast('已下載 sw.js（' + SW_CACHE_NAME + '）');
+          showToast('已下載 sw.js（' + SW_CACHE_NAME + '）', 'success');
+        }));
+        $('btnDlIcon192').addEventListener('click', safeAction(async function () {
+          await downloadIconPng(192, 'icon-192.png');
+          showToast('已下載 icon-192.png', 'success');
+        }));
+        $('btnDlIcon512').addEventListener('click', safeAction(async function () {
+          await downloadIconPng(512, 'icon-512.png');
+          showToast('已下載 icon-512.png', 'success');
         }));
 
-        $('btnDlIcon192').addEventListener('click', safeAction(function () {
-          downloadIconPng(192, 'icon-192.png');
-        }));
+        // 全部下載（保證在 finally 解除按鈕鎖定並自動關閉 Toast）
+        $('btnDlAllPwa').addEventListener('click', safeAction(async function () {
+          var btn = $('btnDlAllPwa');
+          btn.disabled = true;
+          try {
+            showToast('下載中 1/5：index.html', 'info', 4000);
+            downloadFile('index.html', '<!DOCTYPE html>\n' + document.documentElement.outerHTML, 'text/html;charset=utf-8');
+            await new Promise(function (r) { setTimeout(r, 350); });
 
-        $('btnDlIcon512').addEventListener('click', safeAction(function () {
-          downloadIconPng(512, 'icon-512.png');
-        }));
+            showToast('下載中 2/5：manifest.json', 'info', 4000);
+            downloadFile('manifest.json', JSON.stringify(getStaticManifestObject(), null, 2), 'application/manifest+json;charset=utf-8');
+            await new Promise(function (r) { setTimeout(r, 350); });
 
-        $('btnDlAllPwa').addEventListener('click', safeAction(function () {
-          var tasks = [
-            function () { $('btnDlIndex').click(); },
-            function () { $('btnDlManifest').click(); },
-            function () { $('btnDlSw').click(); },
-            function () { $('btnDlIcon192').click(); },
-            function () { $('btnDlIcon512').click(); }
-          ];
-          tasks.forEach(function (fn, i) {
-            setTimeout(safeAction(fn), i * 250);
-          });
-          showToast('正在依序下載全部 5 個 PWA 部署檔…');
+            showToast('下載中 3/5：sw.js', 'info', 4000);
+            downloadFile('sw.js', getServiceWorkerSource(), 'application/javascript;charset=utf-8');
+            await new Promise(function (r) { setTimeout(r, 350); });
+
+            showToast('下載中 4/5：icon-192.png', 'info', 4000);
+            await downloadIconPng(192, 'icon-192.png');
+            await new Promise(function (r) { setTimeout(r, 350); });
+
+            showToast('下載中 5/5：icon-512.png', 'info', 4000);
+            await downloadIconPng(512, 'icon-512.png');
+          } finally {
+            btn.disabled = false;
+            showToast('已完成 5 個部署檔下載（若瀏覽器攔截多檔，請改點下方個別按鈕）', 'success', 3500);
+          }
         }));
       }));
     })();
