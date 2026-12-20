@@ -10,7 +10,7 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
-  <title>小羊聽寫｜語音逐字稿精修 v1.4.4</title>
+  <title>小羊聽寫｜語音逐字稿精修 v1.4.5</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -49,8 +49,20 @@
     .animate-pulse-dot {
       animation: pulse-dot 1.2s ease-in-out infinite;
     }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid rgba(13,148,136,.55); outline-offset: 2px;
+    }
+    button:disabled { opacity: .55; cursor: not-allowed !important; }
+    @media (max-width: 640px) {
+      /* iOS Safari 對小於 16px 的輸入框會自動放大頁面 */
+      input, select, textarea { font-size: 16px !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-pulse-dot { animation: none; }
+      * { transition: none !important; }
+    }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.bottom-20{bottom:5rem}.left-1\/2{left:50%}.top-0{top:0px}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.z-\[70\]{z-index:70}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-56{max-height:14rem}.max-h-60{max-height:15rem}.max-h-\[90dvh\]{max-height:90dvh}.min-h-\[1rem\]{min-height:1rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-56{width:14rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.w-max{width:max-content}.min-w-0{min-width:0px}.min-w-\[140px\]{min-width:140px}.min-w-\[220px\]{min-width:220px}.min-w-\[95px\]{min-width:95px}.max-w-7xl{max-width:80rem}.max-w-\[140px\]{max-width:140px}.max-w-\[calc\(100\%-1\.5rem\)\]{max-width:calc(100% - 1.5rem)}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-x-5{column-gap:1.25rem}.gap-y-2\.5{row-gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110 / var(--tw-border-opacity, 1))}.border-teal-800{--tw-border-opacity:1;border-color:rgb(17 94 89 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50\/30{background-color:rgb(255 251 235 / 0.3)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.bg-teal-800{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.bg-teal-900{--tw-bg-opacity:1;background-color:rgb(19 78 74 / var(--tw-bg-opacity, 1))}.bg-teal-950\/60{background-color:rgb(4 47 46 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-400{--tw-gradient-to:#34d399 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-28{padding-bottom:7rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-100\/90{color:rgb(204 251 241 / 0.9)}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-950{--tw-text-opacity:1;color:rgb(4 47 46 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.accent-teal-600{accent-color:#0d9488}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-50\/40:hover{background-color:rgb(240 253 250 / 0.4)}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-800:hover{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/30:hover{background-color:rgb(255 255 255 / 0.3)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166 / var(--tw-ring-opacity, 1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-60:disabled{opacity:0.6}@media (min-width: 640px){.sm\:flex{display:flex}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-16{height:4rem}.sm\:h-6{height:1.5rem}.sm\:h-9{height:2.25rem}.sm\:w-6{width:1.5rem}.sm\:w-9{width:2.25rem}.sm\:max-w-\[260px\]{max-width:260px}.sm\:flex-1{flex:1 1 0%}.sm\:shrink-0{flex-shrink:0}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:bottom-6{bottom:1.5rem}.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:flex-col{flex-direction:column}.md\:pb-12{padding-bottom:3rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.bottom-20{bottom:5rem}.left-1\/2{left:50%}.top-0{top:0px}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.z-\[70\]{z-index:70}.col-span-full{grid-column:1 / -1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-56{max-height:14rem}.max-h-60{max-height:15rem}.max-h-\[90dvh\]{max-height:90dvh}.min-h-\[1rem\]{min-height:1rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-56{width:14rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.w-max{width:max-content}.min-w-0{min-width:0px}.min-w-\[140px\]{min-width:140px}.min-w-\[220px\]{min-width:220px}.min-w-\[95px\]{min-width:95px}.max-w-7xl{max-width:80rem}.max-w-\[140px\]{max-width:140px}.max-w-\[calc\(100\%-1\.5rem\)\]{max-width:calc(100% - 1.5rem)}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-x-5{column-gap:1.25rem}.gap-y-2\.5{row-gap:0.625rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110 / var(--tw-border-opacity, 1))}.border-teal-800{--tw-border-opacity:1;border-color:rgb(17 94 89 / var(--tw-border-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/30{background-color:rgb(255 251 235 / 0.3)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.bg-teal-800{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.bg-teal-900{--tw-bg-opacity:1;background-color:rgb(19 78 74 / var(--tw-bg-opacity, 1))}.bg-teal-950\/60{background-color:rgb(4 47 46 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-400{--tw-gradient-to:#34d399 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:0.25rem}.pb-28{padding-bottom:7rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-100\/90{color:rgb(204 251 241 / 0.9)}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-950{--tw-text-opacity:1;color:rgb(4 47 46 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.accent-teal-600{accent-color:#0d9488}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-100:hover{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-50\/40:hover{background-color:rgb(240 253 250 / 0.4)}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-800:hover{--tw-bg-opacity:1;background-color:rgb(17 94 89 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/30:hover{background-color:rgb(255 255 255 / 0.3)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166 / var(--tw-ring-opacity, 1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-60:disabled{opacity:0.6}@media (min-width: 640px){.sm\:flex{display:flex}.sm\:inline-flex{display:inline-flex}.sm\:hidden{display:none}.sm\:h-16{height:4rem}.sm\:h-6{height:1.5rem}.sm\:h-9{height:2.25rem}.sm\:w-6{width:1.5rem}.sm\:w-9{width:2.25rem}.sm\:max-w-\[260px\]{max-width:260px}.sm\:flex-1{flex:1 1 0%}.sm\:shrink-0{flex-shrink:0}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:bottom-6{bottom:1.5rem}.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:flex-col{flex-direction:column}.md\:pb-12{padding-bottom:3rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
 <body class="min-h-screen flex flex-col bg-slate-100 text-slate-900 overflow-x-hidden">
 
   <!-- 頂部固定導覽列（緊湊單列，適配 360px 手機不爆版） -->
@@ -74,7 +86,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-black tracking-tight truncate">小羊聽寫</h1>
-            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.4</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.5</span>
           </div>
           <button id="btnApiStatus" type="button" class="flex items-center gap-1.5 text-[11px] text-teal-100/90 hover:text-white cursor-pointer max-w-[140px] sm:max-w-[260px]">
             <span id="apiDot" class="w-2 h-2 rounded-full shrink-0 bg-emerald-400"></span>
@@ -141,7 +153,7 @@
           <span class="text-xs font-bold text-slate-500">目前音檔狀態</span>
           <span id="sideModeBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full border whitespace-nowrap bg-teal-50 text-teal-700 border-teal-200">聚會信息</span>
         </div>
-        <p id="sideFileName" class="text-sm font-black text-slate-900 truncate">尚未載入音檔</p>
+        <p id="sideFileName" class="text-sm font-black text-slate-900 truncate"></p>
         <div class="grid grid-cols-2 gap-2 pt-1">
           <div class="bg-slate-50 border border-slate-100 rounded-xl p-2 text-center">
             <p class="text-[10px] text-slate-500 font-semibold">總長度</p>
@@ -176,11 +188,11 @@
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            <label for="audioFileInput" class="block border-2 border-dashed border-slate-300 hover:border-teal-500 bg-slate-50 hover:bg-teal-50/40 rounded-2xl p-6 text-center transition cursor-pointer">
-              <input id="audioFileInput" type="file" accept=".mp3,.m4a,.wav,.aac,.ogg,audio/*" class="hidden">
+            <label id="dropZone" for="audioFileInput" class="block border-2 border-dashed border-slate-300 hover:border-teal-500 bg-slate-50 hover:bg-teal-50/40 rounded-2xl p-6 text-center transition cursor-pointer">
+              <input id="audioFileInput" type="file" multiple="" accept=".mp3,.m4a,.wav,.aac,.ogg,.webm,.flac,audio/*" class="hidden">
               <div class="w-12 h-12 mx-auto rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl mb-3">📁</div>
-              <p class="text-sm font-black text-slate-900">點擊上傳音檔（可重複新增多檔）</p>
-              <p class="text-xs text-slate-500 mt-1">支援 .mp3、.m4a、.wav、.aac、.ogg</p>
+              <p class="text-sm font-black text-slate-900">點擊上傳音檔（可一次選多檔，或拖放進來）</p>
+              <p class="text-xs text-slate-500 mt-1">支援 .mp3、.m4a、.wav、.aac、.ogg、.webm、.flac；音檔會保存在此瀏覽器，重新整理後仍可轉錄</p>
             </label>
 
             <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col items-center justify-center text-center gap-3">
@@ -205,7 +217,7 @@
               <h3 class="text-sm font-black text-slate-900">已載入語音檔清單 / 切換器</h3>
               <span id="audioFilesCount" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">0 個檔案</span>
             </div>
-            <div id="audioFilesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div class="col-span-full text-center py-6 text-xs text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl">尚未載入任何語音檔，請上傳檔案、現場錄音或點擊「載入範例（95 分鐘）」。</div></div>
+            <div id="audioFilesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-slate-100">
@@ -219,7 +231,7 @@
             </div>
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 min-w-0">
               <label for="overlapSeconds" class="block text-[11px] font-bold text-slate-500 mb-1">重疊緩衝（秒）</label>
-              <input id="overlapSeconds" type="number" min="0" max="60" value="15" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <input id="overlapSeconds" type="number" min="0" max="60" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
             </div>
             <div class="flex items-end">
               <button id="btnApplyReslice" type="button" class="w-full py-2.5 px-3 rounded-xl text-xs font-bold bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 cursor-pointer whitespace-nowrap">
@@ -248,10 +260,13 @@
             </div>
             <div class="flex flex-wrap gap-2">
               <button id="btnBatchRaw" type="button" class="px-3.5 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
-                一鍵產出全部原始稿
+                一鍵產出未完成原始稿
               </button>
               <button id="btnBatchRefine" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
-                ✨ 一鍵精修全部段落
+                ✨ 一鍵精修未完成段落
+              </button>
+              <button id="btnBatchCancel" type="button" class="hidden px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap">
+                停止批次
               </button>
             </div>
           </div>
@@ -271,7 +286,7 @@
             </div>
           </div>
 
-          <div id="segmentCardsList" class="grid grid-cols-1 lg:grid-cols-2 gap-3"><div class="col-span-full text-center py-8 text-xs text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl">尚無分段資料，請先至「錄音上傳」載入音檔或點擊範例。</div></div>
+          <div id="segmentCardsList" class="grid grid-cols-1 lg:grid-cols-2 gap-3"></div>
         </div>
       </section>
 
@@ -283,7 +298,7 @@
               <h2 class="text-lg sm:text-xl font-black text-slate-900">3. 單段逐字稿工作區</h2>
               <span id="singleStatusPill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 whitespace-nowrap">待處理</span>
             </div>
-            <div id="segmentPillBar" class="flex items-center gap-1.5 overflow-x-auto pb-1 custom-scroll"><span class="text-xs text-slate-400">尚無分段</span></div>
+            <div id="segmentPillBar" class="flex items-center gap-1.5 overflow-x-auto pb-1 custom-scroll"></div>
           </div>
 
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2.5">
@@ -411,7 +426,7 @@
             </label>
             <label class="inline-flex items-center gap-1.5 cursor-pointer">
               <input id="optSmartDedup" type="checkbox" checked="" class="w-4 h-4 rounded accent-teal-600">
-              <span>智慧去重（重複說明/提示只留一次）</span>
+              <span>智慧去重（去除重疊段重複文字與重複說明）</span>
             </label>
           </div>
 
@@ -457,15 +472,7 @@
                 <button type="button" data-prompt-tab="summary" class="prompt-tab-btn px-2.5 py-1 rounded-md text-[11px] font-bold cursor-pointer text-slate-600 hover:bg-slate-100">整場總結</button>
               </div>
             </div>
-            <pre id="systemPromptPreview" class="whitespace-pre-wrap text-[11px] leading-relaxed text-slate-600 font-mono bg-white border border-slate-200 rounded-xl p-3 max-h-60 overflow-y-auto custom-scroll">你是一位熟悉主恢復（The Lord's Recovery）用語、恢復本聖經及職事書報措辭的「逐字稿精修編輯」。
-1. 逐句精修、嚴禁摘要：本任務是「逐字逐句編輯單段逐字稿」，嚴禁摘要、濃縮、概括、刪除舉例／見證／經文引用／論述細節或合併成大綱。
-2. 保留篇幅：請保留原文約 85%～100% 的實質內容與字數，僅移除無意義口頭禪（如「嗯、啊、那個、呃、就是說」）、明顯結巴重複詞與環境雜音。
-3. 語言與排版：一律使用繁體中文，加上清楚的標點符號、分段與講員／發言者標記。
-4. 強制用字統一：所有「做」統一改為「作」；綱要中的「終點」或「重點」統一改為「中點」；經文與屬靈術語對齊恢復本聖經及職事書報。
-5. 不確定標記：若有不確定或聽不清之處，保留 [?? 疑似內容]，禁止自行刪除整句。
-6. 直接輸出精修後正文，不要加上任何開場白、結語或說明。
-
-【保留時間錨點】請保留原文中的 [MM:SS] 時間錨點，避免漏段。</pre>
+            <pre id="systemPromptPreview" class="whitespace-pre-wrap text-[11px] leading-relaxed text-slate-600 font-mono bg-white border border-slate-200 rounded-xl p-3 max-h-60 overflow-y-auto custom-scroll"></pre>
           </div>
         </div>
       </section>
@@ -496,7 +503,7 @@
 
   <!-- 單一底部非阻塞 Toast（不遮擋頂部導覽列與 Modal 關閉鈕，支援點擊關閉） -->
   <div id="toast" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-[70] max-w-[calc(100%-1.5rem)] w-max min-w-[220px] px-4 py-2.5 rounded-2xl shadow-xl text-xs font-bold text-white flex items-center justify-between gap-3 cursor-pointer transition-opacity duration-200 bg-teal-900" style="display: flex;" role="status" aria-live="polite">
-    <span id="toastText" class="leading-snug">下載中 1/5：index.html</span>
+    <span id="toastText" class="leading-snug"></span>
     <button id="toastCloseBtn" type="button" class="shrink-0 w-5 h-5 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center text-xs font-black leading-none cursor-pointer" aria-label="關閉提示">×</button>
   </div>
 
@@ -511,9 +518,9 @@
         <div class="min-w-0">
           <div class="flex items-center gap-2">
             <h3 id="settingsModalTitle" class="text-base font-black text-slate-900 truncate">設定與精修規則</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.4</span>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.5</span>
           </div>
-          <p class="text-[11px] text-slate-500 mt-0.5">2026-12-19｜API Key 僅存於本機 localStorage</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">2026-12-20｜API Key 僅存於本機 localStorage（以標頭傳送，不放網址）</p>
         </div>
         <button id="btnCloseSettings" type="button" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-base font-bold cursor-pointer shrink-0 flex items-center justify-center" aria-label="關閉設定視窗">×</button>
       </div>
@@ -551,7 +558,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200">
             <div class="min-w-0">
               <label for="rawTempInput" class="block text-xs font-bold text-slate-600 mb-1">階段一 Temperature（建議 0）</label>
-              <input id="rawTempInput" type="number" min="0" max="1" step="0.05" value="0" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <input id="rawTempInput" type="number" min="0" max="1" step="0.05" class="w-full bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-500">
               <p class="text-[10px] text-slate-500 mt-1">階段二精修自動分批 ≤1,800 字，鎖定 temp 0.1。</p>
             </div>
             <div class="flex items-center min-w-0">
@@ -607,7 +614,8 @@
             </select>
           </div>
 
-          <div id="replaceChipCloud" class="flex flex-wrap gap-1.5 max-h-56 overflow-y-auto custom-scroll p-2 bg-white border border-slate-200 rounded-xl"><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900"><button type="button" data-rep-action="edit" data-rep-idx="0" class="cursor-pointer hover:underline">做 → 作</button><button type="button" data-rep-action="del" data-rep-idx="0" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900"><button type="button" data-rep-action="edit" data-rep-idx="1" class="cursor-pointer hover:underline">終點 → 中點</button><button type="button" data-rep-action="del" data-rep-idx="1" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span><span class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-teal-50 border border-teal-200 text-[11px] font-bold text-teal-900"><button type="button" data-rep-action="edit" data-rep-idx="2" class="cursor-pointer hover:underline">重點 → 中點</button><button type="button" data-rep-action="del" data-rep-idx="2" class="text-teal-500 hover:text-rose-600 cursor-pointer font-black leading-none" aria-label="刪除">×</button></span></div>
+          <p class="text-[11px] text-amber-700 bg-amber-50 border border-amber-200 rounded-xl px-2.5 py-1.5">注意：這是「全文替換」，例如「做→作」也會改到「做事、做法」，「重點→中點」在工作會議模式也會套用；不需要時請刪除該筆或取消合併頁的「套用硬性替換」。</p>
+          <div id="replaceChipCloud" class="flex flex-wrap gap-1.5 max-h-56 overflow-y-auto custom-scroll p-2 bg-white border border-slate-200 rounded-xl"></div>
 
           <details class="text-xs">
             <summary class="font-bold text-teal-700 cursor-pointer select-none">＋ 批次貼上匯入（每行「舊詞→新詞」或 JSON）</summary>
@@ -623,7 +631,7 @@
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p class="text-xs font-black text-slate-900">專案備份與還原（.json）</p>
-            <p class="text-[11px] text-slate-500">含版本號 v1.4.4、所有分段逐字稿、總結與規則（不含 API Key）。</p>
+            <p class="text-[11px] text-slate-500">含版本號 v1.4.5、所有分段逐字稿、總結與規則（不含 API Key）。</p>
           </div>
           <div class="flex gap-2">
             <button id="btnBackupProject" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer whitespace-nowrap">匯出備份</button>
@@ -636,10 +644,10 @@
 
         <!-- 版本與更新紀錄 -->
         <div class="bg-teal-50/70 border border-teal-200 rounded-2xl p-3.5 text-xs text-teal-950 space-y-1">
-          <p class="font-black">小羊聽寫 v1.4.4（2026-12-19）</p>
-          <p>• 分離「階段二精修」與「整場總結」提示詞，新增自動分批（≤1,800 字）與字數保留率警示。</p>
-          <p>• Toast 移至底部並支援自動消失與點擊關閉。</p>
-          <p>• 修復設定視窗手機版「測試連線」按鈕溢出，且安裝視窗不再於啟動時自動彈出。</p>
+          <p class="font-black">小羊聽寫 v1.4.5（2026-12-19）</p>
+          <p>• 音檔改存瀏覽器 IndexedDB，重新整理後仍可試聽與轉錄；逐字稿儲存改為延遲合併寫入，減少打字卡頓。</p>
+          <p>• 批次處理自動跳過已完成段落、單段失敗不中斷整批，並可中途取消；重新切片不再把舊稿錯配到新時間範圍。</p>
+          <p>• 合併稿真正去除分段重疊處的重複文字；API Key 改以標頭傳送，逾時與截斷（MAX_TOKENS）會明確報錯。</p>
         </div>
       </div>
     </div>
@@ -652,7 +660,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-2">
             <h3 id="installModalTitle" class="text-base font-black text-slate-900 truncate">安裝「小羊聽寫」</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.4</span>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.5</span>
           </div>
           <p class="text-[11px] text-slate-500 mt-0.5">GitHub Pages 部署名：<code>lamb-transcribe</code>（正式靜態 PWA）</p>
         </div>
@@ -665,10 +673,10 @@
         </button>
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-          <p class="font-black text-slate-900">v1.4.4 修復重點（2026-12-19）</p>
-          <p>• 修復精修過度刪減：分離精修與總結 Prompt、自動分批（≤1,800 字）並加上保留率警告橫幅。</p>
-          <p>• 修復底部 Toast 提示卡住與手機版「測試連線」按鈕溢出。</p>
-          <p>• 安裝視窗僅在點擊「安裝」時開啟，不再於每次開啟 App 自動彈出。</p>
+          <p class="font-black text-slate-900">v1.4.5 修復重點（2026-12-20）</p>
+          <p>• 音檔持久保存（IndexedDB）、批次跳過已完成並可取消、合併去重疊。</p>
+          <p>• API Key 不再出現在網址；網路逾時自動重試，模型截斷不再被當成完成。</p>
+          <p>• 離線快取補上 Tailwind 與字型，斷網開啟不再變成無樣式頁面。</p>
         </div>
 
         <div class="space-y-2.5">
@@ -702,10 +710,10 @@
     (function () {
       'use strict';
 
-      var APP_VERSION = 'v1.4.4';
-      var BUILD_DATE = '2026-12-19';
-      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.4';
-      var STORAGE_KEY = 'lamb_transcribe_v144';
+      var APP_VERSION = 'v1.4.5';
+      var BUILD_DATE = '2026-12-20';
+      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.5';
+      var STORAGE_KEY = 'lamb_transcribe_v145';
       var API_KEY_STORAGE = 'stt_app_gemini_api_key';
       var MODEL_STORAGE = 'stt_app_gemini_model';
       var RAW_TEMP_STORAGE = 'stt_app_raw_temperature';
@@ -775,6 +783,15 @@
       var recordSeconds = 0;
       var recordTimerInterval = null;
       var toastTimer = null;
+      var saveTimer = null;
+      var saveQuotaWarned = false;
+      var busyKeys = {};
+      var batchRunning = false;
+      var batchCancelRequested = false;
+      var recordStartedAt = 0;
+      var recordStream = null;
+      var wakeLock = null;
+      var lastFocusedEl = null;
 
       function $(id) {
         return document.getElementById(id);
@@ -855,12 +872,19 @@
         showToast('系統訊息：' + msg, 'error', 4000);
       });
 
-      function copyText(text) {
+      async function copyText(text) {
         var val = String(text || '');
         if (!val.trim()) {
           showToast('目前沒有可複製的內容', 'warn');
           return;
         }
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(val);
+            showToast('已複製到剪貼簿', 'success');
+            return;
+          }
+        } catch (e) { /* 落到舊方法 */ }
         try {
           var ta = document.createElement('textarea');
           ta.value = val;
@@ -906,14 +930,137 @@
 
       function formatBytes(bytes) {
         var b = Number(bytes) || 0;
-        if (b <= 0) return '範例';
+        if (b <= 0) return '—';
         if (b < 1024) return b + ' B';
         if (b < 1024 * 1024) return (b / 1024).toFixed(1) + ' KB';
         return (b / (1024 * 1024)).toFixed(1) + ' MB';
       }
 
       function countChars(str) {
-        return String(str || '').replace(/\s+/g, '').length;
+        return Array.from(String(str || '').replace(/\s+/g, '')).length;
+      }
+
+      function numOr(v, fallback) {
+        var n = Number(v);
+        return isFinite(n) ? n : fallback;
+      }
+      function clampNum(v, lo, hi, fallback) {
+        return Math.max(lo, Math.min(hi, numOr(v, fallback)));
+      }
+
+      // ---------- IndexedDB：保存音檔本體（localStorage 存不了 Blob） ----------
+      var idbPromise = null;
+      function openIdb() {
+        if (idbPromise) return idbPromise;
+        idbPromise = new Promise(function (resolve, reject) {
+          if (!window.indexedDB) return reject(new Error('此瀏覽器不支援 IndexedDB'));
+          var req = indexedDB.open('lamb-transcribe', 1);
+          req.onupgradeneeded = function () {
+            if (!req.result.objectStoreNames.contains('audio')) req.result.createObjectStore('audio');
+          };
+          req.onsuccess = function () { resolve(req.result); };
+          req.onerror = function () { reject(req.error || new Error('IndexedDB 開啟失敗')); };
+        });
+        return idbPromise;
+      }
+      function idbOp(mode, fn) {
+        return openIdb().then(function (db) {
+          return new Promise(function (resolve, reject) {
+            var tx = db.transaction('audio', mode);
+            var req = fn(tx.objectStore('audio'));
+            tx.oncomplete = function () { resolve(req ? req.result : undefined); };
+            tx.onerror = function () { reject(tx.error || new Error('IndexedDB 操作失敗')); };
+            tx.onabort = function () { reject(tx.error || new Error('IndexedDB 操作中止')); };
+          });
+        });
+      }
+      function idbPutAudio(id, blob) { return idbOp('readwrite', function (s) { return s.put(blob, id); }); }
+      function idbGetAudio(id) { return idbOp('readonly', function (s) { return s.get(id); }); }
+      function idbDeleteAudio(id) { return idbOp('readwrite', function (s) { return s.delete(id); }); }
+      async function restoreAudioBlobs() {
+        var restored = 0;
+        for (var i = 0; i < state.audioFiles.length; i++) {
+          var item = state.audioFiles[i];
+          if (item.isDemo || audioBlobMap[item.id]) continue;
+          try {
+            var blob = await idbGetAudio(item.id);
+            if (blob) { audioBlobMap[item.id] = blob; restored++; }
+          } catch (e) { console.warn('restore audio failed', e); }
+        }
+        if (restored) { renderAudioFileList(); renderSingleEditor(); }
+        return restored;
+      }
+
+      // ---------- fetch 逾時（避免請求卡死永遠轉圈） ----------
+      async function fetchWithTimeout(url, options, timeoutMs) {
+        var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+        var timer = null;
+        var opts = Object.assign({}, options || {});
+        if (ctrl) {
+          opts.signal = ctrl.signal;
+          timer = setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, timeoutMs || 120000);
+        }
+        try {
+          return await fetch(url, opts);
+        } catch (e) {
+          if (e && e.name === 'AbortError') throw new Error('連線逾時（' + Math.round((timeoutMs || 120000) / 1000) + ' 秒），請檢查網路後重試');
+          throw e;
+        } finally {
+          if (timer) clearTimeout(timer);
+        }
+      }
+      function apiHeaders(extra) {
+        var h = Object.assign({}, extra || {});
+        h['x-goog-api-key'] = getApiKey();
+        return h;
+      }
+
+      // ---------- 資料正規化：舊版/備份檔缺欄位也不會讓畫面崩潰 ----------
+      function normalizeSegments(segs) {
+        if (!Array.isArray(segs)) return [];
+        return segs.map(function (s, i) {
+          s = (s && typeof s === 'object') ? s : {};
+          return {
+            index: numOr(s.index, i + 1),
+            startSec: Math.max(0, numOr(s.startSec, 0)),
+            endSec: Math.max(0, numOr(s.endSec, 0)),
+            status: s.status === 'error' ? 'error' : (s.status === 'done' ? 'done' : 'pending'),
+            rawText: typeof s.rawText === 'string' ? s.rawText : '',
+            refinedText: typeof s.refinedText === 'string' ? s.refinedText : ''
+          };
+        });
+      }
+      function normalizeAudioFiles(list) {
+        if (!Array.isArray(list)) return [];
+        return list.filter(function (x) { return x && typeof x === 'object'; }).map(function (x, i) {
+          return {
+            id: String(x.id || ('aud_restored_' + i)),
+            name: String(x.name || '未命名音檔'),
+            durationSec: Math.max(0, numOr(x.durationSec, 0)),
+            sizeBytes: Math.max(0, numOr(x.sizeBytes, 0)),
+            isDemo: !!x.isDemo,
+            segments: normalizeSegments(x.segments)
+          };
+        });
+      }
+      function normalizeReplaceRules(list) {
+        if (!Array.isArray(list)) return DEFAULT_REPLACE_RULES.slice();
+        var seen = {}, out = [];
+        list.forEach(function (r) {
+          if (!r || typeof r.from !== 'string' || !r.from) return;
+          if (seen[r.from]) return;
+          seen[r.from] = true;
+          out.push({ from: r.from, to: typeof r.to === 'string' ? r.to : '' });
+        });
+        return out;
+      }
+      function clearSlicedCacheFor(audioId) {
+        Object.keys(slicedWavCache).forEach(function (k) {
+          if (k.indexOf(audioId + '_') === 0) {
+            try { URL.revokeObjectURL(slicedWavCache[k].url); } catch (e) {}
+            delete slicedWavCache[k];
+          }
+        });
       }
 
       function getActiveAudio() {
@@ -940,7 +1087,13 @@
         }
       }
 
-      function saveState() {
+      function saveState(immediate) {
+        if (!immediate) {
+          if (saveTimer) clearTimeout(saveTimer);
+          saveTimer = setTimeout(function () { saveState(true); }, 400);
+          return;
+        }
+        if (saveTimer) { clearTimeout(saveTimer); saveTimer = null; }
         try {
           var payload = {
             version: APP_VERSION,
@@ -962,12 +1115,18 @@
           localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
         } catch (e) {
           console.warn('localStorage save failed:', e);
+          if (!saveQuotaWarned) {
+            saveQuotaWarned = true;
+            showToast('本機儲存空間不足，最新修改可能未保存！請立即到設定匯出專案備份', 'error', 8000);
+          }
         }
       }
+      function flushSave() { if (saveTimer) saveState(true); }
 
       function loadState() {
         try {
           var raw = localStorage.getItem(STORAGE_KEY) ||
+            localStorage.getItem('lamb_transcribe_v144') ||
             localStorage.getItem('lamb_transcribe_v143') ||
             localStorage.getItem('lamb_transcribe_v141') ||
             localStorage.getItem('lamb_transcribe_v140');
@@ -977,20 +1136,20 @@
               state.mode = parsed.mode === 'meeting' ? 'meeting' : 'spiritual';
               state.activeView = VIEWS.indexOf(parsed.activeView) >= 0 ? parsed.activeView : 'upload';
               state.segmentMinutes = [10, 15, 30].indexOf(Number(parsed.segmentMinutes)) >= 0 ? Number(parsed.segmentMinutes) : 15;
-              state.overlapSeconds = Math.max(0, Math.min(60, Number(parsed.overlapSeconds) || 15));
+              state.overlapSeconds = clampNum(parsed.overlapSeconds, 0, 60, 15);
               state.enableTimeAnchor = parsed.enableTimeAnchor !== false;
               state.keepTimeAnchorRefine = parsed.keepTimeAnchorRefine !== false;
               state.rawTemperature = (typeof parsed.rawTemperature === 'number' && isFinite(parsed.rawTemperature)) ? parsed.rawTemperature : 0;
-              state.refineRules = parsed.refineRules || DEFAULT_REFINE_RULES;
-              state.summaryRules = parsed.summaryRules || DEFAULT_SUMMARY_RULES;
-              state.replaceRules = Array.isArray(parsed.replaceRules) && parsed.replaceRules.length ? parsed.replaceRules : DEFAULT_REPLACE_RULES.slice();
-              state.audioFiles = Array.isArray(parsed.audioFiles) ? parsed.audioFiles : [];
+              state.refineRules = typeof parsed.refineRules === 'string' && parsed.refineRules ? parsed.refineRules : DEFAULT_REFINE_RULES;
+              state.summaryRules = typeof parsed.summaryRules === 'string' && parsed.summaryRules ? parsed.summaryRules : DEFAULT_SUMMARY_RULES;
+              state.replaceRules = Array.isArray(parsed.replaceRules) ? normalizeReplaceRules(parsed.replaceRules) : DEFAULT_REPLACE_RULES.slice();
+              state.audioFiles = normalizeAudioFiles(parsed.audioFiles);
               state.activeAudioId = parsed.activeAudioId || (state.audioFiles[0] ? state.audioFiles[0].id : '');
               state.activeSegmentIndex = Math.max(0, Number(parsed.activeSegmentIndex) || 0);
               if (parsed.summaryText && typeof parsed.summaryText === 'object') {
                 state.summaryText = {
-                  spiritual: parsed.summaryText.spiritual || '',
-                  meeting: parsed.summaryText.meeting || ''
+                  spiritual: typeof parsed.summaryText.spiritual === 'string' ? parsed.summaryText.spiritual : '',
+                  meeting: typeof parsed.summaryText.meeting === 'string' ? parsed.summaryText.meeting : ''
                 };
               }
             }
@@ -1032,7 +1191,8 @@
         }
         saveState();
         updateApiStatusUI();
-        renderSingleEditor();
+        var badge = $('rawTempBadge');
+        if (badge) badge.textContent = String(state.rawTemperature);
         renderPromptPreview();
       }
 
@@ -1047,15 +1207,20 @@
       function openModal(id) {
         var el = $(id);
         if (!el) return;
+        lastFocusedEl = document.activeElement;
         el.classList.remove('hidden');
         el.style.display = 'flex';
+        var closeBtn = el.querySelector('button[aria-label^="關閉"]');
+        if (closeBtn) closeBtn.focus();
       }
 
       function closeModal(id) {
         var el = $(id);
         if (!el) return;
+        var wasOpen = el.style.display !== 'none';
         el.classList.add('hidden');
         el.style.display = 'none';
+        if (wasOpen && lastFocusedEl && lastFocusedEl.focus) { try { lastFocusedEl.focus(); } catch (e) {} }
       }
 
       function closeAllModals() {
@@ -1132,11 +1297,18 @@
         var idx = 1;
         while (start < dur) {
           var end = Math.min(dur, start + segSec);
-          var prev = Array.isArray(prevSegs) ? prevSegs[idx - 1] : null;
+          var sSec = Math.max(0, idx === 1 ? 0 : start - ov);
+          var eSec = Math.ceil(end);
+          var prev = null;
+          if (Array.isArray(prevSegs)) {
+            for (var p = 0; p < prevSegs.length; p++) {
+              if (prevSegs[p].startSec === sSec && prevSegs[p].endSec === eSec) { prev = prevSegs[p]; break; }
+            }
+          }
           out.push({
             index: idx,
-            startSec: Math.max(0, idx === 1 ? 0 : start - ov),
-            endSec: Math.ceil(end),
+            startSec: sSec,
+            endSec: eSec,
             status: prev ? prev.status : 'pending',
             rawText: prev ? (prev.rawText || '') : '',
             refinedText: prev ? (prev.refinedText || '') : ''
@@ -1175,6 +1347,8 @@
                   (isAct ? '<span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-teal-700 text-white">使用中</span>' : '') +
                 '</div>' +
                 '<p class="text-[11px] font-mono text-slate-500 mt-1">' + formatTime(item.durationSec) + ' ・ ' + formatBytes(item.sizeBytes) + ' ・ ' + item.segments.length + ' 段</p>' +
+'<p class="text-[11px] font-bold mt-1 ' + (item.isDemo? 'text-slate-400': (audioBlobMap[item.id]? 'text-emerald-700': 'text-rose-600')) + '">' +
+(item.isDemo? '範例（無真實音訊）': (audioBlobMap[item.id]? '✓ 音檔已保存在此瀏覽器': '⚠ 本機無音檔，請重新上傳同一檔案才能轉錄')) + '</p>' +
               '</div>' +
               '<button type="button" data-audio-action="remove" data-audio-id="' + escapeHtml(item.id) + '" class="w-6 h-6 rounded-lg bg-white hover:bg-rose-50 border border-slate-200 text-slate-400 hover:text-rose-600 text-xs font-bold cursor-pointer shrink-0">×</button>' +
             '</div>' +
@@ -1233,9 +1407,9 @@
         return dups.slice(0, 5);
       }
 
-      function calcRetentionRate(rawText, refinedText) {
-        var rLen = String(rawText || '').trim().length;
-        var fLen = String(refinedText || '').trim().length;
+       function calcRetentionRate(rawText, refinedText) {
+var rLen = countChars(rawText);
+var fLen = countChars(refinedText);
         if (rLen <= 0 || fLen <= 0) return null;
         return Math.round((fLen / rLen) * 100);
       }
@@ -1304,8 +1478,8 @@
       }
 
       function updateRetentionUI(seg) {
-        var rawLen = String(seg.rawText || '').trim().length;
-        var refLen = String(seg.refinedText || '').trim().length;
+         var rawLen = countChars(seg.rawText);
+var refLen = countChars(seg.refinedText);
         var badge = $('retentionBadge');
         var banner = $('retentionWarningBanner');
         var warnText = $('retentionWarningText');
@@ -1394,14 +1568,15 @@
         else if (seg.rawText.trim()) { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'; pill.textContent = '已有原始稿'; }
         else { pill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 whitespace-nowrap'; pill.textContent = '待處理'; }
 
-        var cacheKey = active.id + '_' + seg.index;
-        var player = $('singleAudioPlayer');
-        if (slicedWavCache[cacheKey]) {
-          player.src = slicedWavCache[cacheKey].url;
-        } else {
-          player.removeAttribute('src');
-          player.load();
-        }
+         var cacheKey = active.id + '_' + seg.index + '_' + seg.startSec + '_' + seg.endSec;
+var player = $('singleAudioPlayer');
+var wantSrc = slicedWavCache[cacheKey]? slicedWavCache[cacheKey].url: '';
+if (wantSrc) {
+if (player.getAttribute('src')!== wantSrc) player.src = wantSrc;
+} else if (player.getAttribute('src')) {
+player.removeAttribute('src');
+player.load();
+}
       }
 
       function applyHardReplacements(text) {
@@ -1414,17 +1589,52 @@
         return out;
       }
 
-      function buildMergedTranscript() {
+      // 去除相鄰分段「重疊緩衝」造成的重複文字：
+// 把文字正規化（去空白/標點/時間錨點）後，找上一段結尾與下一段開頭的最長共同片段並切掉。
+function normWithMap(text) {
+var src = String(text || '');
+var norm = '', map = [], i = 0;
+while (i < src.length) {
+var anchor = /^\[\d{1,3}:\d{2}(:\d{2})?\]/.exec(src.slice(i, i + 12));
+if (anchor) { i += anchor[0].length; continue;}
+var ch = src[i];
+if (!/[\s，。！？、；：「」『』（）()\[\]…—·,.!?;:"'“”‘’-]/.test(ch)) {
+norm += ch.toLowerCase();
+map.push(i);
+}
+i++;
+}
+return { norm: norm, map: map};
+}
+function dedupeOverlap(prevText, nextText) {
+        var a = normWithMap(prevText), b = normWithMap(nextText);
+        var maxK = Math.min(800, a.norm.length, b.norm.length);
+        // 下一段開頭應出現在上一段結尾附近（容許上一段尾端多出幾個字/標點差異）
+        for (var k = maxK; k >= 10; k--) {
+          var head = b.norm.slice(0, k);
+          var idx = a.norm.lastIndexOf(head);
+          if (idx >= 0 && idx >= a.norm.length - k - 40) {
+            var cutAt = b.map[k - 1] + 1;
+            var rest = String(nextText).slice(cutAt).replace(/^[\s，。！？、；：,.!?;:]+/, '');
+            return { text: rest, removed: k };
+          }
+        }
+        return { text: nextText, removed: 0 };
+      }
+
+function buildMergedTranscript() {
         var active = getActiveAudio();
-        if (!active || !active.segments.length) return { text: '', removedLines: 0 };
+        if (!active || !active.segments.length) return { text: '', removedLines: 0, removedOverlapChars: 0 };
         var srcMode = $('mergeSourceMode').value;
         var keepHeaders = $('optKeepHeaders').checked;
         var doReplace = $('optApplyReplace').checked;
         var stripEnd = $('optStripEndTime').checked;
         var smartDedup = $('optSmartDedup').checked;
 
-        var seenBoilerplate = {};
-        var removedCount = 0;
+         var seenBoilerplate = {};
+var removedCount = 0;
+var removedOverlapChars = 0;
+var prevBody = '';
         var boilerplateRe = /^(以下是|好的，以下是|本段為|【說明】|【提示】|說明：|提示：|註：|備註：|（接續上段）|\[接續)/;
 
         var blocks = [];
@@ -1452,8 +1662,13 @@
             cleanedLines.push(line);
           });
 
-          var mergedBody = cleanedLines.join('\n').trim();
-          if (doReplace) mergedBody = applyHardReplacements(mergedBody);
+           var mergedBody = cleanedLines.join('\n').trim();
+if (smartDedup && prevBody) {
+var dd = dedupeOverlap(prevBody, mergedBody);
+if (dd.removed > 0) { mergedBody = dd.text.trim(); removedOverlapChars += dd.removed;}
+}
+prevBody = mergedBody;
+if (doReplace) mergedBody = applyHardReplacements(mergedBody);
           if (keepHeaders) {
             blocks.push('## 第 ' + seg.index + ' 段（' + formatTime(seg.startSec) + ' – ' + formatTime(seg.endSec) + '）\n\n' + mergedBody);
           } else {
@@ -1461,14 +1676,17 @@
           }
         });
 
-        return { text: blocks.join('\n\n'), removedLines: removedCount };
+        return { text: blocks.join('\n\n'), removedLines: removedCount, removedOverlapChars: removedOverlapChars };
       }
 
       function renderMergedView() {
         var res = buildMergedTranscript();
         $('mergedTextarea').value = res.text;
         $('mergedWordCount').textContent = '共 ' + countChars(res.text) + ' 字';
-        $('mergedDedupInfo').textContent = res.removedLines > 0 ? ('已精簡移除 ' + res.removedLines + ' 行重複說明/提示') : '';
+        var dedupNotes = [];
+if (res.removedOverlapChars > 0) dedupNotes.push('已去除分段重疊重複約 ' + res.removedOverlapChars + ' 字');
+if (res.removedLines > 0) dedupNotes.push('已移除 ' + res.removedLines + ' 行重複說明/提示');
+$('mergedDedupInfo').textContent = dedupNotes.join('；');
       }
 
       function renderPromptPreview() {
@@ -1540,13 +1758,17 @@
         writeStr(36, 'data');
         view.setUint32(40, outLen * 2, true);
 
-        var pos = 44;
-        for (var j = 0; j < outLen; j++) {
-          var srcIdx = Math.min(samples.length - 1, Math.floor(j * ratio));
-          var val = Math.max(-1, Math.min(1, samples[srcIdx]));
-          view.setInt16(pos, val < 0 ? val * 0x8000 : val * 0x7FFF, true);
-          pos += 2;
-        }
+         var pos = 44;
+for (var j = 0; j < outLen; j++) {
+// 區間平均降採樣，避免最近鄰取樣的混疊雜訊
+var from = Math.floor(j * ratio);
+var to = Math.min(samples.length, Math.max(from + 1, Math.floor((j + 1) * ratio)));
+var sum = 0;
+for (var s2 = from; s2 < to; s2++) sum += samples[s2];
+var val = Math.max(-1, Math.min(1, sum / (to - from)));
+view.setInt16(pos, val < 0? val * 0x8000: val * 0x7FFF, true);
+pos += 2;
+}
         return new Blob([buffer], { type: 'audio/wav' });
       }
 
@@ -1559,16 +1781,17 @@
         var ctx = new AudioCtx();
         try {
           var ab = await blob.arrayBuffer();
-          var buf = await ctx.decodeAudioData(ab);
-          decodedBufferMap[audioEntry.id] = buf;
-          return buf;
+           var buf = await ctx.decodeAudioData(ab);
+decodedBufferMap = {};
+decodedBufferMap[audioEntry.id] = buf;
+return buf;
         } finally {
           try { if (ctx && ctx.close) await ctx.close(); } catch (e) {}
         }
       }
 
-      async function getOrSliceSegmentWav(audioEntry, seg) {
-        var key = audioEntry.id + '_' + seg.index;
+       async function getOrSliceSegmentWav(audioEntry, seg) {
+var key = audioEntry.id + '_' + seg.index + '_' + seg.startSec + '_' + seg.endSec;
         if (slicedWavCache[key]) return slicedWavCache[key];
 
         var buf = await getDecodedAudioBuffer(audioEntry);
@@ -1585,10 +1808,17 @@
             mono[i] += chData[startSample + i] / chCount;
           }
         }
-        var wavBlob = encodeWav16kMono(mono, sr);
-        var url = URL.createObjectURL(wavBlob);
-        slicedWavCache[key] = { blob: wavBlob, url: url };
-        return slicedWavCache[key];
+         var wavBlob = encodeWav16kMono(mono, sr);
+var url = URL.createObjectURL(wavBlob);
+slicedWavCache[key] = { blob: wavBlob, url: url};
+var keys = Object.keys(slicedWavCache);
+while (keys.length > 3) {
+var oldKey = keys.shift();
+if (oldKey === key) continue;
+try { URL.revokeObjectURL(slicedWavCache[oldKey].url);} catch (e) {}
+delete slicedWavCache[oldKey];
+}
+return slicedWavCache[key];
       }
 
       function blobToBase64(blob) {
@@ -1605,54 +1835,62 @@
       }
 
       async function uploadToGeminiFilesApi(blob, mimeType, displayName) {
-        var apiKey = getApiKey();
-        var startRes = await fetch('https://generativelanguage.googleapis.com/upload/v1beta/files?key=' + apiKey, {
+        var startRes = await fetchWithTimeout('https://generativelanguage.googleapis.com/upload/v1beta/files', {
           method: 'POST',
-          headers: {
+          headers: apiHeaders({
             'X-Goog-Upload-Protocol': 'resumable',
             'X-Goog-Upload-Command': 'start',
             'X-Goog-Upload-Header-Content-Length': String(blob.size),
             'X-Goog-Upload-Header-Content-Type': mimeType,
             'Content-Type': 'application/json'
-          },
+          }),
           body: JSON.stringify({ file: { display_name: displayName } })
-        });
-        if (!startRes.ok) throw new Error('Files API 初始化失敗 (' + startRes.status + ')');
+        }, 60000);
+        if (!startRes.ok) throw new Error('Files API 初始化失敗 (' + startRes.status + ')：' + (await startRes.text()).slice(0, 200));
         var uploadUrl = startRes.headers.get('X-Goog-Upload-URL');
         if (!uploadUrl) throw new Error('無法取得 Files API 上傳網址');
 
-        var upRes = await fetch(uploadUrl, {
+        var upRes = await fetchWithTimeout(uploadUrl, {
           method: 'POST',
           headers: {
-            'Content-Length': String(blob.size),
             'X-Goog-Upload-Offset': '0',
             'X-Goog-Upload-Command': 'upload, finalize'
           },
           body: blob
-        });
-        if (!upRes.ok) throw new Error('Files API 上傳失敗 (' + upRes.status + ')');
+        }, 600000);
+        if (!upRes.ok) throw new Error('Files API 上傳失敗 (' + upRes.status + ')：' + (await upRes.text()).slice(0, 200));
         var upJson = await upRes.json();
         var fileObj = upJson.file || upJson;
+        if (!fileObj.name || String(fileObj.name).indexOf('files/') !== 0) throw new Error('Files API 回傳格式異常');
 
-        for (var tries = 0; tries < 20; tries++) {
+        var waitMs = 1500;
+        for (var tries = 0; tries < 30; tries++) {
           if (fileObj.state === 'ACTIVE') return fileObj;
           if (fileObj.state === 'FAILED') throw new Error('Gemini 音檔處理失敗');
-          await new Promise(function (r) { setTimeout(r, 2000); });
-          var pollRes = await fetch('https://generativelanguage.googleapis.com/v1beta/' + fileObj.name + '?key=' + apiKey);
+          await new Promise(function (r) { setTimeout(r, waitMs); });
+          waitMs = Math.min(8000, Math.round(waitMs * 1.4));
+          var pollRes = await fetchWithTimeout('https://generativelanguage.googleapis.com/v1beta/' + fileObj.name, {
+            headers: apiHeaders()
+          }, 30000);
           if (pollRes.ok) fileObj = await pollRes.json();
+          else if (pollRes.status === 404) throw new Error('上傳的音檔已失效，請重新轉錄本段');
         }
-        throw new Error('Gemini Files API 等待處理逾時');
+        throw new Error('Gemini Files API 等待處理逾時，請稍後重試本段');
       }
 
-      async function prepareAudioPart(audioEntry, seg) {
-        var sliced = null;
+       async function prepareAudioPart(audioEntry, seg) {
+if (audioEntry.isDemo) throw new Error('範例檔沒有真實音訊，請上傳實際音檔再轉錄');
+if (!audioBlobMap[audioEntry.id]) {
+throw new Error('本機已無此音檔（可能清除過瀏覽器資料），請重新上傳同一檔案；已完成的逐字稿不受影響');
+}
+var sliced = null;
         try {
           sliced = await getOrSliceSegmentWav(audioEntry, seg);
         } catch (e) {
           console.warn('Slice failed:', e);
         }
         if (!sliced) {
-          throw new Error('無法在瀏覽器解碼此音檔進行切片（範例檔無音訊或編碼不支援）');
+          throw new Error('無法在瀏覽器解碼此音檔進行切片（編碼不支援或檔案損壞），請改用 mp3/m4a/wav 再試');
         }
         var targetBlob = sliced.blob;
         var mime = targetBlob.type || 'audio/wav';
@@ -1670,7 +1908,7 @@
         if (!apiKey) throw new Error('請先於右上角「設定」填入 Gemini API Key');
         var selected = getModel();
         var model = (!audioPart && selected === 'gemini-transcribe-1') ? DEFAULT_MODEL : selected;
-        var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent?key=' + apiKey;
+        var url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent';
         var parts = [{ text: userPrompt }];
         if (audioPart) parts.push(audioPart);
         var o = opts || {};
@@ -1685,23 +1923,54 @@
 
         var lastErr = null;
         for (var attempt = 0; attempt <= 2; attempt++) {
-          var res = await fetch(url, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
+          var res;
+          try {
+            res = await fetchWithTimeout(url, {
+              method: 'POST',
+              headers: apiHeaders({ 'Content-Type': 'application/json' }),
+              body: JSON.stringify(payload)
+            }, audioPart ? 600000 : 300000);
+          } catch (netErr) {
+            lastErr = netErr;
+            if (attempt < 2) {
+              var waitNet = Math.pow(2, attempt + 1) * 1000;
+              showToast('連線中斷，' + (waitNet / 1000) + ' 秒後自動重試…', 'warn', waitNet + 500);
+              await new Promise(function (r) { setTimeout(r, waitNet); });
+              continue;
+            }
+            throw lastErr;
+          }
           if (res.ok) {
             var data = await res.json();
+            if (data.promptFeedback && data.promptFeedback.blockReason) {
+              throw new Error('內容被模型阻擋（' + data.promptFeedback.blockReason + '），本段未產出');
+            }
             var cand = data.candidates && data.candidates[0];
-            var text = cand && cand.content && cand.content.parts ? cand.content.parts.map(function (p) { return p.text || ''; }).join('') : '';
-            if (!text) throw new Error('模型回傳空白內容');
+            var text = cand && cand.content && cand.content.parts
+              ? cand.content.parts.filter(function (p) { return !p.thought; }).map(function (p) { return p.text || ''; }).join('')
+              : '';
+            if (cand && cand.finishReason === 'MAX_TOKENS') {
+              throw new Error('模型輸出被截斷（MAX_TOKENS），本段不算完成：請改用較短切片（10 分鐘）重轉');
+            }
+            if (cand && (cand.finishReason === 'SAFETY' || cand.finishReason === 'RECITATION')) {
+              throw new Error('模型中途停止（' + cand.finishReason + '），本段未產出');
+            }
+            if (!text.trim()) throw new Error('模型回傳空白內容');
             return text;
           }
           var errBody = await res.text();
-          lastErr = new Error('HTTP ' + res.status + '：' + errBody.slice(0, 120));
-          if ((res.status === 429 || res.status === 503) && attempt < 2) {
-            var waitMs = Math.pow(2, attempt + 1) * 1000;
-            showToast('遇 ' + res.status + '，' + (waitMs / 1000) + ' 秒後自動重試…', 'warn', waitMs + 500);
+          var errMsg = errBody.slice(0, 300);
+          try {
+            var parsedErr = JSON.parse(errBody);
+            if (parsedErr.error && parsedErr.error.message) errMsg = parsedErr.error.message;
+          } catch (e) {}
+          lastErr = new Error('HTTP ' + res.status + '：' + errMsg);
+          if ([429, 500, 502, 503, 504].indexOf(res.status) >= 0 && attempt < 2) {
+            var retryAfter = parseInt(res.headers.get('Retry-After'), 10);
+            var waitMs = isFinite(retryAfter) && retryAfter > 0
+              ? Math.min(60000, retryAfter * 1000)
+              : Math.pow(2, attempt + 1) * 1000;
+            showToast('遇 ' + res.status + '，' + Math.round(waitMs / 1000) + ' 秒後自動重試…', 'warn', waitMs + 500);
             await new Promise(function (r) { setTimeout(r, waitMs); });
             continue;
           }
@@ -1763,13 +2032,25 @@
             if (line.length <= maxChars) {
               buf = line;
             } else {
-              // 單行過長時再按標點切分
-              var pos = 0;
-              while (pos < line.length) {
-                chunks.push(line.slice(pos, pos + maxChars));
-                pos += maxChars;
-              }
-              buf = '';
+              // 單行過長：先依句末標點拆句再打包，避免切在句子中間
+              var sentences = line.match(/[^。！？!?；;]+[。！？!?；;]?/g) || [line];
+              sentences.forEach(function (sen) {
+                if ((buf.length + sen.length) <= maxChars) {
+                  buf += sen;
+                } else {
+                  if (buf) chunks.push(buf);
+                  if (sen.length <= maxChars) {
+                    buf = sen;
+                  } else {
+                    var pos = 0;
+                    while (pos < sen.length) {
+                      chunks.push(sen.slice(pos, pos + maxChars));
+                      pos += maxChars;
+                    }
+                    buf = '';
+                  }
+                }
+              });
             }
           }
         }
@@ -1778,10 +2059,16 @@
       }
 
       // 階段一：產出原始逐字稿
-      async function transcribeSegmentRaw(idx) {
+      async function transcribeSegmentRaw(idx, opts) {
         var active = getActiveAudio();
         if (!active || !active.segments[idx]) return;
         var seg = active.segments[idx];
+        var busyKey = active.id + '_' + idx + '_raw';
+        if (busyKeys[busyKey]) { showToast('第 ' + seg.index + ' 段正在轉錄中，請勿重複點擊', 'warn'); return; }
+        if (seg.rawText.trim() && !(opts && opts.skipConfirm)) {
+          if (!window.confirm('第 ' + seg.index + ' 段已有原始逐字稿，重新轉錄會覆蓋現有內容（含手動修改）。確定要重轉嗎？')) return;
+        }
+        busyKeys[busyKey] = true;
         seg.status = 'processing';
         renderSegmentList();
         renderSingleEditor();
@@ -1806,11 +2093,13 @@
           renderSegmentList();
           renderSingleEditor();
           throw err;
+        } finally {
+          delete busyKeys[busyKey];
         }
       }
 
       // 階段二：精修逐字稿（自動分批 <=1800字；嚴格重試 <=1200字；絕不覆蓋 rawText）
-      async function refineSegment(idx, isStrict) {
+      async function refineSegment(idx, isStrict, opts) {
         var active = getActiveAudio();
         if (!active || !active.segments[idx]) return;
         var seg = active.segments[idx];
@@ -1818,6 +2107,12 @@
           showToast('請先產出或貼上第 ' + seg.index + ' 段的原始逐字稿', 'warn');
           return;
         }
+        var busyKey = active.id + '_' + idx + '_refine';
+        if (busyKeys[busyKey]) { showToast('第 ' + seg.index + ' 段正在精修中，請勿重複點擊', 'warn'); return; }
+        if (seg.refinedText.trim() && !(opts && opts.skipConfirm)) {
+          if (!window.confirm('第 ' + seg.index + ' 段已有精修稿，重新精修會覆蓋現有內容（含手動修改）。確定嗎？')) return;
+        }
+        busyKeys[busyKey] = true;
         var maxChunk = isStrict ? 1200 : 1800;
         var chunks = splitTextIntoChunks(seg.rawText, maxChunk);
         var progEl = $('refineProgressText');
@@ -1829,6 +2124,7 @@
           var sysPrompt = buildRefineSystemPrompt(!!isStrict);
           var results = [];
           for (var c = 0; c < chunks.length; c++) {
+            if (batchCancelRequested) throw new Error('已取消批次處理');
             if (progEl) progEl.textContent = '精修中 ' + (c + 1) + '/' + chunks.length + '…';
             var userPrompt = '請依照精修規則，逐句精修以下逐字稿片段（第 ' + (c + 1) + '/' + chunks.length + ' 批）。嚴禁摘要或刪除論述細節，保留原文 85%～100% 實質內容與字數，直接輸出精修後正文：\n\n' + chunks[c];
             var out = await callGemini(sysPrompt, userPrompt, null, {
@@ -1847,18 +2143,20 @@
           renderMergedView();
 
           var rate = calcRetentionRate(seg.rawText, seg.refinedText);
-          if (rate !== null && rate < 75 && seg.rawText.length >= 300) {
+          if (rate !== null && rate < 75 && countChars(seg.rawText) >= 300) {
             showToast('注意：第 ' + seg.index + ' 段保留率僅 ' + rate + '%，建議檢視警告並重試', 'warn', 4500);
           } else {
             showToast('第 ' + seg.index + ' 段精修完成（保留率 ' + (rate || 100) + '%）！', 'success');
           }
         } catch (err) {
           if (progEl) progEl.textContent = '';
-          seg.status = 'error';
+          seg.status = (err && err.message === '已取消批次處理') ? 'pending' : 'error';
           saveState();
           renderSegmentList();
           renderSingleEditor();
           throw err;
+        } finally {
+          delete busyKeys[busyKey];
         }
       }
 
@@ -1973,8 +2271,10 @@
           "    e.respondWith(",
           "      fetch(e.request)",
           "        .then((res) => {",
-          "          const copy = res.clone();",
-          "          caches.open(CACHE_NAME).then((c) => c.put(e.request, copy)).catch(() => null);",
+          "          if (res && res.ok) {",
+          "            const copy = res.clone();",
+          "            caches.open(CACHE_NAME).then((c) => c.put(e.request, copy)).catch(() => null);",
+          "          }",
           "          return res;",
           "        })",
           "        .catch(() => caches.match(e.request).then((r) => r || caches.match('./index.html')))",
@@ -1982,7 +2282,16 @@
           "    return;",
           "  }",
           "  e.respondWith(",
-          "    caches.match(e.request).then((cached) => cached || fetch(e.request))",
+          "    caches.match(e.request).then((cached) => {",
+          "      const network = fetch(e.request).then((res) => {",
+          "        if (res && (res.ok || res.type === 'opaque')) {",
+          "          const copy = res.clone();",
+          "          caches.open(CACHE_NAME).then((c) => c.put(e.request, copy)).catch(() => null);",
+          "        }",
+          "        return res;",
+          "      }).catch(() => cached);",
+          "      return cached || network;",
+          "    })",
           "  );",
           "});"
         ].join('\n');
@@ -2011,12 +2320,25 @@
             var u = URL.createObjectURL(file);
             var a = document.createElement('audio');
             a.preload = 'metadata';
-            var timer = setTimeout(function () { URL.revokeObjectURL(u); resolve(0); }, 2500);
+            var timer = setTimeout(function () { URL.revokeObjectURL(u); resolve(0); }, 8000);
             a.onloadedmetadata = function () {
-              clearTimeout(timer);
-              var d = isFinite(a.duration) ? a.duration : 0;
-              URL.revokeObjectURL(u);
-              resolve(d);
+              if (isFinite(a.duration) && a.duration > 0) {
+                clearTimeout(timer);
+                var d = a.duration;
+                URL.revokeObjectURL(u);
+                resolve(d);
+              } else {
+                // webm 錄音常見 duration=Infinity，跳到尾端逼瀏覽器算出總長
+                a.ondurationchange = function () {
+                  if (isFinite(a.duration) && a.duration > 0) {
+                    clearTimeout(timer);
+                    var d2 = a.duration;
+                    URL.revokeObjectURL(u);
+                    resolve(d2);
+                  }
+                };
+                try { a.currentTime = Number.MAX_SAFE_INTEGER; } catch (e) {}
+              }
             };
             a.onerror = function () {
               clearTimeout(timer);
@@ -2029,6 +2351,7 @@
           }
         });
         if (dur > 0) return dur;
+        if (file.size > 80 * 1024 * 1024) return 0;
 
         try {
           var AudioCtx = window.AudioContext || window.webkitAudioContext;
@@ -2046,11 +2369,21 @@
         }
       }
 
-      async function addAudioBlobEntry(blob, name) {
+      async function addAudioBlobEntry(blob, name, opts) {
+        if (!blob || !blob.size) throw new Error('檔案是空的，請重新選擇');
         var id = 'aud_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
         audioBlobMap[id] = blob;
+        try {
+          await idbPutAudio(id, blob);
+        } catch (e) {
+          console.warn('idb put failed', e);
+          showToast('音檔無法保存到瀏覽器（空間不足？），重新整理後需重新上傳', 'warn', 6000);
+        }
         var dur = await readAudioDuration(blob);
-        if (!dur || dur <= 0) dur = 60;
+        if (!dur || dur <= 0) {
+          showToast('讀不到「' + name + '」的長度，暫以 1 分鐘估算；若編碼不支援，轉錄時會失敗', 'warn', 6000);
+          dur = 60;
+        }
         var entry = {
           id: id,
           name: name || '新錄音檔.wav',
@@ -2068,7 +2401,8 @@
         renderSegmentList();
         renderSingleEditor();
         renderMergedView();
-        showToast('已載入「' + entry.name + '」（' + formatTime(entry.durationSec) + '）', 'success');
+        if (!(opts && opts.quiet)) showToast('已載入「' + entry.name + '」（' + formatTime(entry.durationSec) + '）', 'success');
+        return entry;
       }
 
       function parseReplacementImport(text) {
@@ -2127,6 +2461,19 @@
         loadState();
         syncAllUI();
         initPwa();
+        restoreAudioBlobs().catch(function () {});
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'hidden') flushSave();
+        });
+        window.addEventListener('pagehide', flushSave);
+        window.addEventListener('beforeunload', function (ev) {
+          flushSave();
+          var recording = mediaRecorder && mediaRecorder.state !== 'inactive';
+          if (recording || batchRunning || Object.keys(busyKeys).length) {
+            ev.preventDefault();
+            ev.returnValue = '';
+          }
+        });
 
         // Toast 點擊立即關閉
         $('toast').addEventListener('click', hideToast);
@@ -2171,13 +2518,44 @@
           if (ev.key === 'Escape') closeAllModals();
         });
 
+        async function addFiles(fileList) {
+          var files = Array.prototype.slice.call(fileList || []);
+          if (!files.length) return;
+          var added = 0;
+          for (var i = 0; i < files.length; i++) {
+            try {
+              await addAudioBlobEntry(files[i], files[i].name, { quiet: files.length > 1 });
+              added++;
+            } catch (e) {
+              showToast('「' + files[i].name + '」載入失敗：' + e.message, 'error', 5000);
+            }
+          }
+          if (files.length > 1 && added) showToast('已載入 ' + added + ' 個音檔', 'success');
+        }
         $('audioFileInput').addEventListener('change', safeAction(async function (ev) {
           var input = ev.target;
-          var file = input.files && input.files[0];
+          var files = input.files;
           input.value = '';
-          if (!file) return;
-          await addAudioBlobEntry(file, file.name);
+          await addFiles(files);
         }));
+        var dropZone = $('dropZone');
+        if (dropZone) {
+          ['dragenter', 'dragover'].forEach(function (evt) {
+            dropZone.addEventListener(evt, function (ev) {
+              ev.preventDefault();
+              dropZone.classList.add('border-teal-500', 'bg-teal-50');
+            });
+          });
+          ['dragleave', 'drop'].forEach(function (evt) {
+            dropZone.addEventListener(evt, function (ev) {
+              ev.preventDefault();
+              dropZone.classList.remove('border-teal-500', 'bg-teal-50');
+            });
+          });
+          dropZone.addEventListener('drop', safeAction(async function (ev) {
+            await addFiles(ev.dataTransfer && ev.dataTransfer.files);
+          }));
+        }
 
         $('btnLoadDemo').addEventListener('click', safeAction(function () {
           var id = 'demo_95m_' + Date.now();
@@ -2202,38 +2580,69 @@
         }));
 
         $('btnRecStart').addEventListener('click', safeAction(async function () {
-          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
             throw new Error('此瀏覽器不支援麥克風錄音');
           }
-          var stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          if (mediaRecorder && mediaRecorder.state !== 'inactive') return;
+          var stream = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+          });
+          recordStream = stream;
           recordChunks = [];
           recordSeconds = 0;
-          mediaRecorder = new MediaRecorder(stream);
+          var mimeCandidates = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus', ''];
+          var mimeType = '';
+          for (var mi = 0; mi < mimeCandidates.length; mi++) {
+            if (!mimeCandidates[mi] || (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(mimeCandidates[mi]))) {
+              mimeType = mimeCandidates[mi];
+              break;
+            }
+          }
+          try {
+            mediaRecorder = mimeType ? new MediaRecorder(stream, { mimeType: mimeType }) : new MediaRecorder(stream);
+          } catch (e) {
+            stream.getTracks().forEach(function (tr) { tr.stop(); });
+            recordStream = null;
+            throw e;
+          }
           mediaRecorder.ondataavailable = function (e) { if (e.data && e.data.size > 0) recordChunks.push(e.data); };
+          mediaRecorder.onerror = function () { showToast('錄音發生錯誤，請檢查麥克風權限', 'error', 5000); };
           mediaRecorder.onstop = function () {
-            stream.getTracks().forEach(function (t) { t.stop(); });
+            stream.getTracks().forEach(function (tr) { tr.stop(); });
+            recordStream = null;
             clearInterval(recordTimerInterval);
+            if (wakeLock) { try { wakeLock.release(); } catch (e) {} wakeLock = null; }
             $('recDot').classList.add('hidden');
             $('recStatusLabel').textContent = '現場麥克風錄音';
             $('btnRecStart').disabled = false;
             $('btnRecStart').className = 'px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm cursor-pointer whitespace-nowrap';
             $('btnRecStop').disabled = true;
             $('btnRecStop').className = 'px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed whitespace-nowrap';
-            var blob = new Blob(recordChunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+            var type = mediaRecorder.mimeType || mimeType || 'audio/webm';
+            var ext = type.indexOf('mp4') >= 0 ? 'm4a' : (type.indexOf('ogg') >= 0 ? 'ogg' : 'webm');
+            var blob = new Blob(recordChunks, { type: type });
+            recordChunks = [];
             var ts = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
-            addAudioBlobEntry(blob, '現場錄音_' + ts + '.webm');
+            addAudioBlobEntry(blob, '現場錄音_' + ts + '.' + ext).catch(function (e) {
+              showToast('錄音儲存失敗：' + e.message, 'error', 6000);
+            });
           };
-          mediaRecorder.start();
+          mediaRecorder.start(1000);
+          recordStartedAt = Date.now();
+          if (navigator.wakeLock && navigator.wakeLock.request) {
+            navigator.wakeLock.request('screen').then(function (wl) { wakeLock = wl; }).catch(function () {});
+          }
           $('recDot').classList.remove('hidden');
-          $('recStatusLabel').textContent = '錄音中…';
+          $('recStatusLabel').textContent = '錄音中…（請勿鎖屏，鎖屏可能中斷錄音）';
           $('btnRecStart').disabled = true;
           $('btnRecStart').className = 'px-4 py-2 rounded-xl bg-slate-300 text-slate-500 text-xs font-bold cursor-not-allowed whitespace-nowrap';
           $('btnRecStop').disabled = false;
           $('btnRecStop').className = 'px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold cursor-pointer whitespace-nowrap';
+          $('recTimer').textContent = '00:00';
           recordTimerInterval = setInterval(function () {
-            recordSeconds++;
+            recordSeconds = Math.floor((Date.now() - recordStartedAt) / 1000);
             $('recTimer').textContent = formatTime(recordSeconds);
-          }, 1000);
+          }, 500);
         }));
 
         $('btnRecStop').addEventListener('click', safeAction(function () {
@@ -2256,9 +2665,14 @@
             renderMergedView();
             showToast('已切換使用中音檔', 'success');
           } else if (act === 'remove') {
+            var target = state.audioFiles.filter(function (x) { return x.id === id; })[0];
+            var hasText = target && target.segments.some(function (s) { return s.rawText.trim() || s.refinedText.trim(); });
+            if (hasText && !window.confirm('「' + target.name + '」已有逐字稿，移除會一併刪除逐字稿與本機保存的音檔。確定嗎？')) return;
             state.audioFiles = state.audioFiles.filter(function (x) { return x.id !== id; });
             delete audioBlobMap[id];
             delete decodedBufferMap[id];
+            clearSlicedCacheFor(id);
+            idbDeleteAudio(id).catch(function () {});
             if (state.activeAudioId === id) {
               state.activeAudioId = state.audioFiles[0] ? state.audioFiles[0].id : '';
               state.activeSegmentIndex = 0;
@@ -2274,11 +2688,22 @@
         }));
 
         $('btnApplyReslice').addEventListener('click', safeAction(function () {
-          state.segmentMinutes = parseInt($('segmentMinutes').value, 10) || 15;
-          state.overlapSeconds = Math.max(0, Math.min(60, parseInt($('overlapSeconds').value, 10) || 15));
+          var newMinutes = parseInt($('segmentMinutes').value, 10) || 15;
+          var newOverlap = clampNum(parseInt($('overlapSeconds').value, 10), 0, 60, 15);
           var active = getActiveAudio();
+          if (active && (newMinutes !== state.segmentMinutes || newOverlap !== state.overlapSeconds)) {
+            var hasText = active.segments.some(function (s) { return s.rawText.trim() || s.refinedText.trim(); });
+            if (hasText && !window.confirm('切片長度/重疊改變後，舊逐字稿的時間範圍對不上，將不會沿用到新分段（建議先匯出專案備份）。確定重新切片嗎？')) {
+              $('segmentMinutes').value = String(state.segmentMinutes);
+              $('overlapSeconds').value = String(state.overlapSeconds);
+              return;
+            }
+          }
+          state.segmentMinutes = newMinutes;
+          state.overlapSeconds = newOverlap;
           if (active) {
             active.segments = buildSegments(active.durationSec, state.segmentMinutes, state.overlapSeconds, active.segments);
+            clearSlicedCacheFor(active.id);
             state.activeSegmentIndex = 0;
           }
           saveState();
@@ -2307,20 +2732,76 @@
           }
         }));
 
+        function setBatchUI(running) {
+          batchRunning = running;
+          $('btnBatchRaw').disabled = running;
+          $('btnBatchRefine').disabled = running;
+          $('btnBatchCancel').classList.toggle('hidden', !running);
+        }
+        $('btnBatchCancel').addEventListener('click', safeAction(function () {
+          batchCancelRequested = true;
+          showToast('將在目前這段完成後停止批次…', 'warn', 4000);
+        }));
+
         $('btnBatchRaw').addEventListener('click', safeAction(async function () {
           var active = getActiveAudio();
           if (!active || !active.segments.length) return showToast('請先載入音檔', 'warn');
-          for (var i = 0; i < active.segments.length; i++) {
-            await transcribeSegmentRaw(i);
+          if (batchRunning) return;
+          var todo = active.segments.map(function (s, i) { return i; })
+            .filter(function (i) { return !active.segments[i].rawText.trim(); });
+          if (!todo.length) return showToast('全部段落都已有原始稿，沒有需要轉錄的段落', 'success');
+          batchCancelRequested = false;
+          setBatchUI(true);
+          var okCnt = 0, failList = [];
+          try {
+            for (var k = 0; k < todo.length; k++) {
+              if (batchCancelRequested) break;
+              var i = todo[k];
+              showToast('批次轉錄 ' + (k + 1) + '/' + todo.length + '：第 ' + active.segments[i].index + ' 段…', 'info', 60000);
+              try {
+                await transcribeSegmentRaw(i, { skipConfirm: true });
+                okCnt++;
+              } catch (e) {
+                failList.push('第 ' + active.segments[i].index + ' 段（' + e.message + '）');
+              }
+            }
+          } finally {
+            setBatchUI(false);
+            batchCancelRequested = false;
           }
+          showToast('批次轉錄結束：成功 ' + okCnt + ' 段' + (failList.length ? '，失敗 ' + failList.join('；') : ''),
+            failList.length ? 'warn' : 'success', 8000);
         }));
 
         $('btnBatchRefine').addEventListener('click', safeAction(async function () {
           var active = getActiveAudio();
           if (!active || !active.segments.length) return showToast('請先載入音檔', 'warn');
-          for (var i = 0; i < active.segments.length; i++) {
-            if (active.segments[i].rawText.trim()) await refineSegment(i, false);
+          if (batchRunning) return;
+          var todo = active.segments.map(function (s, i) { return i; })
+            .filter(function (i) { return active.segments[i].rawText.trim() && !active.segments[i].refinedText.trim(); });
+          if (!todo.length) return showToast('沒有「已有原始稿、尚未精修」的段落', 'success');
+          batchCancelRequested = false;
+          setBatchUI(true);
+          var okCnt = 0, failList = [];
+          try {
+            for (var k = 0; k < todo.length; k++) {
+              if (batchCancelRequested) break;
+              var i = todo[k];
+              showToast('批次精修 ' + (k + 1) + '/' + todo.length + '：第 ' + active.segments[i].index + ' 段…', 'info', 60000);
+              try {
+                await refineSegment(i, false, { skipConfirm: true });
+                okCnt++;
+              } catch (e) {
+                if (e.message === '已取消批次處理') break;
+                failList.push('第 ' + active.segments[i].index + ' 段（' + e.message + '）');
+              }
+            }
+          } finally {
+            setBatchUI(false);
+            batchCancelRequested = false;
           }
+          showToast('批次精修結束：成功 ' + okCnt + ' 段' + (failList.length ? '，失敗 ' + failList.join('；') : ''),
+            failList.length ? 'warn' : 'success', 8000);
         }));
 
         $('segmentPillBar').addEventListener('click', safeAction(function (ev) {
@@ -2337,7 +2818,7 @@
           var seg = active.segments[state.activeSegmentIndex];
           showToast('正在產生本段 16kHz 單聲道 WAV 切片…');
           var res = await getOrSliceSegmentWav(active, seg);
-          if (!res) throw new Error('無法解碼此音檔進行切片（範例檔無真實音訊）');
+          if (!res) throw new Error(active.isDemo ? '範例檔沒有真實音訊' : (!audioBlobMap[active.id] ? '本機已無此音檔，請重新上傳同一檔案' : '無法解碼此音檔進行切片（編碼不支援）'));
           $('singleAudioPlayer').src = res.url;
           showToast('本段切片已就緒，可按播放試聽！', 'success');
         }));
@@ -2419,10 +2900,26 @@
           var merged = buildMergedTranscript().text;
           if (!merged.trim()) return showToast('請先產出分段逐字稿', 'warn');
           showToast('正在產生整場總結…');
-          var prompt = state.mode === 'spiritual'
-            ? '請根據以下完整逐字稿產出 800～1,500 字內容總覽與每日屬靈實行重點：\n\n' + merged
-            : '請根據以下完整逐字稿整理決議事項、待辦事項與待確認議題：\n\n' + merged;
-          state.summaryText[state.mode] = (await callGemini(buildSummarySystemPrompt(), prompt, null, {
+          var ask = state.mode === 'spiritual'
+            ? '請根據以下完整逐字稿產出 800～1,500 字內容總覽與每日屬靈實行重點：'
+            : '請根據以下完整逐字稿整理決議事項、待辦事項與待確認議題：';
+          var sourceText = merged;
+          if (merged.length > 30000) {
+            // 超長逐字稿先分段摘記，再彙整，避免單次請求過大被截斷
+            var parts = splitTextIntoChunks(merged, 12000);
+            var notes = [];
+            for (var pi = 0; pi < parts.length; pi++) {
+              showToast('逐字稿較長，先整理第 ' + (pi + 1) + '/' + parts.length + ' 部分…', 'info', 60000);
+              notes.push((await callGemini('你是逐字稿整理助理。請忠實摘記這一部分的重點、經文引用、決議與待辦，不要遺漏具體事項，直接輸出繁體中文條列。',
+                '以下是完整逐字稿的第 ' + (pi + 1) + '/' + parts.length + ' 部分：\n\n' + parts[pi],
+                null, { temperature: 0.2, maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS })).trim());
+            }
+            sourceText = notes.join('\n\n');
+            ask = state.mode === 'spiritual'
+              ? '以下是完整逐字稿分段摘記，請彙整產出 800～1,500 字內容總覽與每日屬靈實行重點：'
+              : '以下是完整逐字稿分段摘記，請彙整整理決議事項、待辦事項與待確認議題：';
+          }
+          state.summaryText[state.mode] = (await callGemini(buildSummarySystemPrompt(), ask + '\n\n' + sourceText, null, {
             temperature: 0.2,
             maxOutputTokens: DEFAULT_MAX_OUTPUT_TOKENS
           })).trim();
@@ -2466,7 +2963,7 @@
           resEl.className = 'text-xs mt-1.5 text-slate-500';
           resEl.textContent = '測試連線中…';
           try {
-            var r = await callGemini('你是測試助手。', '請只回覆：OK', null, { temperature: 0, maxOutputTokens: 64 });
+            var r = await callGemini('你是測試助手。', '請只回覆：OK', null, { temperature: 0, maxOutputTokens: 256 });
             resEl.className = 'text-xs mt-1.5 font-bold text-emerald-700';
             resEl.textContent = '連線成功！模型回應：' + r.trim().slice(0, 20);
           } catch (err) {
@@ -2537,14 +3034,25 @@
           var src = parsed.state || parsed;
           if (!src || typeof src !== 'object') throw new Error('無效的備份檔格式');
           state.mode = src.mode === 'meeting' ? 'meeting' : 'spiritual';
-          state.segmentMinutes = Number(src.segmentMinutes) || 15;
-          state.overlapSeconds = Number(src.overlapSeconds) || 15;
-          state.refineRules = src.refineRules || src.baseRules || DEFAULT_REFINE_RULES;
-          state.summaryRules = src.summaryRules || DEFAULT_SUMMARY_RULES;
-          state.replaceRules = Array.isArray(src.replaceRules) ? src.replaceRules : DEFAULT_REPLACE_RULES.slice();
-          state.audioFiles = Array.isArray(src.audioFiles) ? src.audioFiles : [];
+          state.segmentMinutes = [10, 15, 30].indexOf(Number(src.segmentMinutes)) >= 0 ? Number(src.segmentMinutes) : 15;
+          state.overlapSeconds = clampNum(src.overlapSeconds, 0, 60, 15);
+          state.enableTimeAnchor = src.enableTimeAnchor !== false;
+          state.keepTimeAnchorRefine = src.keepTimeAnchorRefine !== false;
+          state.refineRules = typeof src.refineRules === 'string' && src.refineRules ? src.refineRules
+            : (typeof src.baseRules === 'string' && src.baseRules ? src.baseRules : DEFAULT_REFINE_RULES);
+          state.summaryRules = typeof src.summaryRules === 'string' && src.summaryRules ? src.summaryRules : DEFAULT_SUMMARY_RULES;
+          state.replaceRules = Array.isArray(src.replaceRules) ? normalizeReplaceRules(src.replaceRules) : DEFAULT_REPLACE_RULES.slice();
+          state.audioFiles = normalizeAudioFiles(src.audioFiles);
           state.activeAudioId = src.activeAudioId || (state.audioFiles[0] ? state.audioFiles[0].id : '');
-          state.summaryText = src.summaryText || { spiritual: '', meeting: '' };
+          state.activeSegmentIndex = Math.max(0, numOr(src.activeSegmentIndex, 0));
+          state.summaryText = (src.summaryText && typeof src.summaryText === 'object')
+            ? {
+                spiritual: typeof src.summaryText.spiritual === 'string' ? src.summaryText.spiritual : '',
+                meeting: typeof src.summaryText.meeting === 'string' ? src.summaryText.meeting : ''
+              }
+            : { spiritual: '', meeting: '' };
+          if ($('optTimeAnchor')) $('optTimeAnchor').checked = state.enableTimeAnchor;
+          if ($('optKeepTimeAnchorRefine')) $('optKeepTimeAnchorRefine').checked = state.keepTimeAnchorRefine;
           saveState();
           syncAllUI();
           showToast('專案備份還原成功！', 'success');
@@ -2558,8 +3066,28 @@
           $('btnNativeInstall').classList.add('hidden');
         }));
 
-        $('btnDlIndex').addEventListener('click', safeAction(function () {
-          downloadFile('index.html', '<!DOCTYPE html>\n' + document.documentElement.outerHTML, 'text/html;charset=utf-8');
+        async function getCleanIndexHtml() {
+          if (location.protocol === 'http:' || location.protocol === 'https:') {
+            try {
+              var res = await fetch(location.href, { cache: 'no-store' });
+              if (res.ok) return await res.text();
+            } catch (e) { /* 落到 clone 方式 */ }
+          }
+          var clone = document.documentElement.cloneNode(true);
+          clone.querySelectorAll('textarea').forEach(function (el) { el.textContent = ''; el.removeAttribute('value'); });
+          clone.querySelectorAll('input').forEach(function (el) { el.removeAttribute('value'); });
+          ['sideFileName', 'toastText', 'apiTestResult', 'systemPromptPreview'].forEach(function (id) {
+            var el = clone.querySelector('#' + id);
+            if (el) el.textContent = '';
+          });
+          ['audioFilesList', 'segmentCardsList', 'segmentPillBar', 'replaceChipCloud'].forEach(function (id) {
+            var el = clone.querySelector('#' + id);
+            if (el) el.innerHTML = '';
+          });
+          return '<!DOCTYPE html>\n' + clone.outerHTML;
+        }
+        $('btnDlIndex').addEventListener('click', safeAction(async function () {
+          downloadFile('index.html', await getCleanIndexHtml(), 'text/html;charset=utf-8');
           showToast('已下載 index.html（' + APP_VERSION + '）', 'success');
         }));
         $('btnDlManifest').addEventListener('click', safeAction(function () {
@@ -2585,7 +3113,7 @@
           btn.disabled = true;
           try {
             showToast('下載中 1/5：index.html', 'info', 4000);
-            downloadFile('index.html', '<!DOCTYPE html>\n' + document.documentElement.outerHTML, 'text/html;charset=utf-8');
+            downloadFile('index.html', await getCleanIndexHtml(), 'text/html;charset=utf-8');
             await new Promise(function (r) { setTimeout(r, 350); });
 
             showToast('下載中 2/5：manifest.json', 'info', 4000);
