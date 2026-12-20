@@ -10,7 +10,7 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
-  <title>小羊聽寫｜語音逐字稿精修 v1.4.5</title>
+  <title>小羊聽寫｜語音逐字稿精修 v1.4.6</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -86,7 +86,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-black tracking-tight truncate">小羊聽寫</h1>
-            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.5</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-teal-700 text-teal-100 border border-teal-600 shrink-0">v1.4.6</span>
           </div>
           <button id="btnApiStatus" type="button" class="flex items-center gap-1.5 text-[11px] text-teal-100/90 hover:text-white cursor-pointer max-w-[140px] sm:max-w-[260px]">
             <span id="apiDot" class="w-2 h-2 rounded-full shrink-0 bg-emerald-400"></span>
@@ -518,7 +518,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-2">
             <h3 id="settingsModalTitle" class="text-base font-black text-slate-900 truncate">設定與精修規則</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.5</span>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.6</span>
           </div>
           <p class="text-[11px] text-slate-500 mt-0.5">2026-12-20｜API Key 僅存於本機 localStorage（以標頭傳送，不放網址）</p>
         </div>
@@ -631,7 +631,7 @@
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p class="text-xs font-black text-slate-900">專案備份與還原（.json）</p>
-            <p class="text-[11px] text-slate-500">含版本號 v1.4.5、所有分段逐字稿、總結與規則（不含 API Key）。</p>
+            <p class="text-[11px] text-slate-500">含版本號 v1.4.6、所有分段逐字稿、總結與規則（不含 API Key）。</p>
           </div>
           <div class="flex gap-2">
             <button id="btnBackupProject" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer whitespace-nowrap">匯出備份</button>
@@ -644,7 +644,8 @@
 
         <!-- 版本與更新紀錄 -->
         <div class="bg-teal-50/70 border border-teal-200 rounded-2xl p-3.5 text-xs text-teal-950 space-y-1">
-          <p class="font-black">小羊聽寫 v1.4.5（2026-12-19）</p>
+          <p class="font-black">小羊聽寫 v1.4.6（2026-12-20）</p>
+          <p>• 修復 v1.4.5 無法載入語音檔：選檔後檔案清單被提前清空。載入時會顯示進度提示。</p>
           <p>• 音檔改存瀏覽器 IndexedDB，重新整理後仍可試聽與轉錄；逐字稿儲存改為延遲合併寫入，減少打字卡頓。</p>
           <p>• 批次處理自動跳過已完成段落、單段失敗不中斷整批，並可中途取消；重新切片不再把舊稿錯配到新時間範圍。</p>
           <p>• 合併稿真正去除分段重疊處的重複文字；API Key 改以標頭傳送，逾時與截斷（MAX_TOKENS）會明確報錯。</p>
@@ -660,7 +661,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-2">
             <h3 id="installModalTitle" class="text-base font-black text-slate-900 truncate">安裝「小羊聽寫」</h3>
-            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.5</span>
+            <span class="text-[11px] font-mono font-bold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200 shrink-0">v1.4.6</span>
           </div>
           <p class="text-[11px] text-slate-500 mt-0.5">GitHub Pages 部署名：<code>lamb-transcribe</code>（正式靜態 PWA）</p>
         </div>
@@ -673,7 +674,7 @@
         </button>
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-          <p class="font-black text-slate-900">v1.4.5 修復重點（2026-12-20）</p>
+          <p class="font-black text-slate-900">v1.4.6 修復重點（2026-12-20）</p>
           <p>• 音檔持久保存（IndexedDB）、批次跳過已完成並可取消、合併去重疊。</p>
           <p>• API Key 不再出現在網址；網路逾時自動重試，模型截斷不再被當成完成。</p>
           <p>• 離線快取補上 Tailwind 與字型，斷網開啟不再變成無樣式頁面。</p>
@@ -710,10 +711,10 @@
     (function () {
       'use strict';
 
-      var APP_VERSION = 'v1.4.5';
+      var APP_VERSION = 'v1.4.6';
       var BUILD_DATE = '2026-12-20';
-      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.5';
-      var STORAGE_KEY = 'lamb_transcribe_v145';
+      var SW_CACHE_NAME = 'lamb-transcribe-v1.4.6';
+      var STORAGE_KEY = 'lamb_transcribe_v146';
       var API_KEY_STORAGE = 'stt_app_gemini_api_key';
       var MODEL_STORAGE = 'stt_app_gemini_model';
       var RAW_TEMP_STORAGE = 'stt_app_raw_temperature';
@@ -1126,6 +1127,7 @@
       function loadState() {
         try {
           var raw = localStorage.getItem(STORAGE_KEY) ||
+            localStorage.getItem('lamb_transcribe_v145') ||
             localStorage.getItem('lamb_transcribe_v144') ||
             localStorage.getItem('lamb_transcribe_v143') ||
             localStorage.getItem('lamb_transcribe_v141') ||
@@ -2374,12 +2376,20 @@ var sliced = null;
         var id = 'aud_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
         audioBlobMap[id] = blob;
         try {
-          await idbPutAudio(id, blob);
+          await Promise.race([
+            idbPutAudio(id, blob),
+            new Promise(function (_, reject) {
+              setTimeout(function () { reject(new Error('保存逾時')); }, 20000);
+            })
+          ]);
         } catch (e) {
           console.warn('idb put failed', e);
           showToast('音檔無法保存到瀏覽器（空間不足？），重新整理後需重新上傳', 'warn', 6000);
         }
-        var dur = await readAudioDuration(blob);
+        var dur = await Promise.race([
+          readAudioDuration(blob),
+          new Promise(function (resolve) { setTimeout(function () { resolve(0); }, 30000); })
+        ]);
         if (!dur || dur <= 0) {
           showToast('讀不到「' + name + '」的長度，暫以 1 分鐘估算；若編碼不支援，轉錄時會失敗', 'warn', 6000);
           dur = 60;
@@ -2520,21 +2530,27 @@ var sliced = null;
 
         async function addFiles(fileList) {
           var files = Array.prototype.slice.call(fileList || []);
-          if (!files.length) return;
+          if (!files.length) {
+            showToast('沒有選到檔案，請再點一次上傳區選擇音檔', 'warn');
+            return;
+          }
+          showToast('載入音檔中（共 ' + files.length + ' 個），大檔案需要一點時間…', 'info', 60000);
           var added = 0;
           for (var i = 0; i < files.length; i++) {
             try {
               await addAudioBlobEntry(files[i], files[i].name, { quiet: files.length > 1 });
               added++;
             } catch (e) {
-              showToast('「' + files[i].name + '」載入失敗：' + e.message, 'error', 5000);
+              showToast('「' + files[i].name + '」載入失敗：' + e.message, 'error', 6000);
             }
           }
-          if (files.length > 1 && added) showToast('已載入 ' + added + ' 個音檔', 'success');
+          if (added && files.length > 1) showToast('已載入 ' + added + ' 個音檔', 'success');
+          else if (!added) showToast('音檔載入失敗，請確認檔案格式（mp3/m4a/wav）後再試', 'error', 6000);
         }
         $('audioFileInput').addEventListener('change', safeAction(async function (ev) {
           var input = ev.target;
-          var files = input.files;
+          // input.files 是即時清單，必須先複製再清空，否則選到的檔案會一起被清掉
+          var files = Array.prototype.slice.call(input.files || []);
           input.value = '';
           await addFiles(files);
         }));
