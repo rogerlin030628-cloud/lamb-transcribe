@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lamb-transcribe-v1.4.6';
+const CACHE_NAME = 'lamb-transcribe-v1.4.7';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(
